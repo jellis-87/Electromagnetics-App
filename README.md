@@ -60,7 +60,7 @@ Each CI run also uploads a simulator build, `ECE343-simulator-<commit>`, under t
 
 ## Content format
 
-Text fields hold inline TeX in `$...$` and display TeX in `$$...$$`. Answer `label`/`value` and glossary `symbol`/`units`/`equation` fields are TeX without delimiters. Every glossary term has a display `equation`, and many have a `figure`, the name of an SVG diagram. Both live in `tools/glossary_extra.py`, and the diagrams are drawn by `tools/glossary_figs.py`. `build_web.py` puts each diagram used into `figures` in the content bundle. Pages render math with MathJax 3 (SVG output), loaded from the bundled copy when offline.
+Text fields hold inline TeX in `$...$` and display TeX in `$$...$$`. Answer `label`/`value` and glossary `symbol`/`units`/`equation` fields are TeX without delimiters. Every glossary term has a display `equation`, and many have a `figure`, the name of an SVG diagram. Both live in `tools/glossary_extra.py`, and the diagrams are drawn by `tools/glossary_figs.py`. `build_web.py` puts each diagram used into `figures` in the content bundle. About 100 practice problems also get a setup diagram from `tools/problem_figs.py`, keyed by problem id. Each one shows only the values the problem gives and marks the unknowns with "?". Pages render math with MathJax 3 (SVG output), loaded from the bundled copy when offline.
 
 Each practice problem has `prompt`, `hints`, `steps`, `answers`, `topics`, an optional `note` (used where the course key looks wrong), and `widget`, the id of the widget that explores it.
 

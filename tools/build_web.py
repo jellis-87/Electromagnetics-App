@@ -38,6 +38,13 @@ import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import glossary_figs
 used = sorted({t["figure"] for t in data["terms"] if t.get("figure")})
 data["figures"] = {k: glossary_figs.build(k) for k in used}
+# Setup diagrams for practice problems (tools/problem_figs.py)
+import problem_figs
+for p in data["problems"]:
+    svg = problem_figs.build(p["id"])
+    if svg:
+        p["figure"] = "prob-" + p["id"]; data["figures"][p["figure"]] = svg
+assert set(problem_figs.IDS) <= {p["id"] for p in data["problems"]}, set(problem_figs.IDS) - {p["id"] for p in data["problems"]}
 
 blob = json.dumps(data, ensure_ascii=False)
 page = os.path.join(ROOT, "web", "widgets.html")
