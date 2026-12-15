@@ -23,7 +23,7 @@ def source(f,x,yt,yb,vs=None,rs=None,step=False):
     if vs: f.text(x-16,m,vs,"k",11,"end",it=False)
     if rs:
         f.line(x,yt,x+8,yt,"k",1.6); f.poly([(x+8,yt)]+[(x+11+4*i,yt-5 if i%2==0 else yt+5) for i in range(6)]+[(x+34,yt)],"k",1.4,close=False)
-        f.text(x+22,yt-14,rs,"k",11,it=False); return x+34
+        f.line(x,yb,x+34,yb,"k",2); f.text(x+22,yt-14,rs,"k",11,it=False); return x+34
     return x
 def line2(f,x0,x1,yt=55,yb=95,c="k",w=2): f.line(x0,yt,x1,yt,c,w); f.line(x0,yb,x1,yb,c,w)
 def dim(f,x0,x1,y,label,c="u"):
@@ -32,7 +32,7 @@ def vdim(f,x,y0,y1,label,c="u",anchor="start"):
     f.arrow(x,(y0+y1)/2,x,y0,c,1.2,5); f.arrow(x,(y0+y1)/2,x,y1,c,1.2,5); f.text(x+(6 if anchor=="start" else -6),(y0+y1)/2,label,c,12,anchor,it=False)
 def charge(f,x,y,label,pos=True,r=10):
     f.circle(x,y,r,"m" if pos else "b",1.6,"m" if pos else "b",0.3); f.text(x,y+r+10,label,"k",11,it=False)
-def tline(f,Z0,ZL,length=None,gen=None,zin=False,end=None,ask_zl=False):
+def tline(f,Z0,ZL,length=None,gen=None,zin=False,end=None,ask_zl=False,note=None):
     """Generator (optional), a line of impedance Z0 and length, and a load."""
     x0=24
     if gen: x0=source(f,22,55,95,gen[0],gen[1])
@@ -41,18 +41,20 @@ def tline(f,Z0,ZL,length=None,gen=None,zin=False,end=None,ask_zl=False):
     elif end=="short": f.line(200,55,200,95,"k",3); f.text(206,75,"short","k",11,"start",it=False)
     else: load_box(f,200,55,95,ZL)
     if length: dim(f,x0,200,118,length)
+    if note: f.text((x0+200)/2,126,note,"k",11,it=False)
+    if zin and gen: f.arrow(x0+30,40,x0+8,40,"b",1.6,6); f.text(x0+34,40,"Z_{in} = ?","b",11,"start",it=False); zin=False
     if zin: f.arrow(x0+26,40,x0+4,40,"b",1.6,6); f.line(x0+2,44,x0+2,52,"b",1); f.text(x0+30,40,"Z_{in} = ?","b",11,"start",it=False)
 
 # ---------------- calculus ----------------
 @pf("calculus-11")
 def _(f):
-    f.line(130,15,130,135,"b",3); f.text(140,20,"L","b",12,"start"); f.text(140,130,"−L","b",12,"start"); f.text(120,40,"ρ_{ℓ}","b",13,"end")
-    f.dot(220,75); f.line(130,75,220,75,"u",1,"4 3"); f.text(175,64,"a","k",13); f.text(226,75,"P","k",13,"start")
-    f.line(130,40,220,75,"u",1,"2 3"); f.text(122,75,"dz at z","u",11,"end",it=False)
+    f.line(130,15,130,135,"b",3); f.text(140,20,"z = L","b",12,"start",it=False); f.text(140,130,"z = −L","b",12,"start",it=False); f.text(120,110,"ρ_{ℓ}","b",13,"end")
+    f.dot(220,75); f.line(130,75,220,75,"u",1,"4 3"); f.text(175,84,"a","k",13); f.text(226,75,"P","k",13,"start"); f.text(122,75,"z = 0","u",10,"end",it=False)
+    f.line(130,34,130,46,"y",6); f.line(130,40,220,75,"u",1,"2 3"); f.text(122,40,"dz at z","y",11,"end",it=False); f.text(180,48,"R","u",12)
 @pf("calculus-13")
 def _(f):
     cx,cy=110,75; f.circle(cx,cy,60,"b",1.6,"b",0.12); f.circle(cx,cy,34,"m",1.2); f.circle(cx,cy,40,"m",1.2)
-    f.line(cx,cy,cx+60,cy,"k",1.2); f.text(cx+30,cy+10,"a = 10 cm","k",11,it=False); f.text(cx-22,cy-44,"dr","m",12)
+    f.line(cx,cy,cx+46,cy+38.5,"k",1.2); f.text(cx+52,cy+52,"a = 10 cm","k",11,"start",it=False); f.text(cx-22,cy-44,"dr","m",12)
     f.text(240,50,"ρ_{s} = r C/m²","b",12,"end",it=False); f.text(240,72,"dA = 2πr dr","m",12,"end",it=False); f.text(240,94,"Q = ?","k",12,"end",it=False)
 @pf("calculus-14","electrostatics-12")
 def _(f,labels=None):
@@ -64,7 +66,7 @@ def _cap(f,area,gap,eps,note=None,vlabel=None):
     vdim(f,38,35,115,gap,"u","end"); f.text(130,22,area,"k",11,it=False); f.text(130,75,eps,"g",12,it=False)
     if vlabel: f.text(222,75,vlabel,"k",11,"start",it=False)
     if note: f.text(130,135,note,"u",11,it=False)
-PF["electrostatics-12"]=lambda f:_cap(f,"A = 4 cm²","0.5 mm","ε_{r}","C = ?")
+PF["electrostatics-12"]=lambda f:_cap(f,"A = 4 cm²","0.5 mm","ε_{r} = 4","C, Q, E, energy = ?","10 V")
 PF["electrostatics-16"]=lambda f:_cap(f,"","d = ?","air: 3 MV/m","",None) or f.text(225,75,"1 kV","k",12,"start",it=False)
 PF["time-varying-08"]=lambda f:_cap(f,"A = 1 cm²","1 mm","air","I_{d} = ?") or f.text(222,75,"v(t)","k",12,"start",it=False)
 @pf("electrostatics-15")
@@ -76,11 +78,12 @@ def _(f):
 def wire(f,length,diam,extra=None,label="",c="u"):
     f.ellipse(40,75,10,22,"k",1.6); f.line(40,53,210,53,"k",1.6); f.line(40,97,210,97,"k",1.6); f.path("M210,53 A10,22 0 0 1 210,97","k",1.6)
     f.poly([(40,53),(210,53),(210,97),(40,97)],c,0.1,c,0.12)
-    dim(f,40,210,118,length); f.line(24,53,24,97,"k",1); f.text(18,75,diam,"k",11,"end",it=False)
+    if length: dim(f,40,210,118,length)
+    f.line(24,53,24,97,"k",1); f.text(18,75,diam,"k",11,"end",it=False)
     if extra: f.arrow(90,75,160,75,"y",2.2); f.text(125,64,extra,"y",12,it=False)
     if label: f.text(130,30,label,"k",11,it=False)
 PF["conductors-01"]=lambda f:wire(f,"ℓ = 100 m","1 mm","","copper, σ = 5.8×10⁷ S/m   R = ?")
-PF["conductors-02"]=lambda f:wire(f,"","2 mm","I = 2 A","aluminium, σ = 3.5×10⁷ S/m   J, E = ?")
+PF["conductors-02"]=lambda f:wire(f,"1 km: voltage drop = ?","2 mm","I = 2 A","aluminium, σ = 3.5×10⁷ S/m   J, E = ?")
 PF["conductors-03"]=lambda f:wire(f,"","","I = 1 A","copper, A = 1 mm²   drift speed = ?")
 PF["conductors-09"]=lambda f:wire(f,"","","I = 10 A","R = 0.5 Ω   P = ?")
 @pf("conductors-08")
@@ -92,27 +95,30 @@ def _(f):
 def _(f):
     cx,cy=70,75; f.circle(cx,cy,48,"k",1.6)
     for r in range(4,48,6): f.circle(cx,cy,r,"y",1,"y",0.06)
-    f.line(cx,cy,cx+48,cy,"k",1); f.text(cx+24,cy+10,"a = 1 mm","k",10,it=False)
+    f.line(cx,cy,cx+48,cy,"k",1.2); f.text(cx,cy+62,"a = 1 mm","k",11,it=False)
     f.line(140,120,240,120,"u",1); f.line(140,120,140,20,"u",1); f.line(140,30,230,120,"y",2.2); f.text(146,26,"J_{0}","y",12,"start"); f.text(232,132,"r = a","u",11,"end",it=False); f.text(190,60,"J(r)","y",12,it=False)
-def coax(f,a,b,inner="",outer="",pts=(),fill="g",note="",y0=40,dy=22):
-    cx,cy=80,75; f.circle(cx,cy,58,"k",3); f.circle(cx,cy,58,fill,0.1,fill,0.15); f.circle(cx,cy,18,"k",1.6,"u",0.5)
-    f.line(cx,cy,cx+18*0.7,cy-18*0.7,"k",1); f.text(cx+14,cy-22,a,"k",10,"start",it=False)
-    f.line(cx,cy,cx-58*0.7,cy+58*0.7,"k",1); f.text(cx-30,cy+34,b,"k",10,"end",it=False)
-    for r,lab in pts: f.dot(cx+r,cy,"m",3); f.text(cx+r,cy+12,lab,"m",10,it=False)
-    y=y0
-    for t in (inner,outer,note):
-        if t: f.text(160,y,t,"k",11,"start",it=False); y+=dy
-PF["conductors-06"]=lambda f:coax(f,"a = 1 mm","b = 4 mm","σ = 10⁻⁴ S/m","G′, R (1 m) = ?")
-PF["electrostatics-13"]=lambda f:coax(f,"0.5 mm","2 mm","polyethylene","C′ = ?")
-PF["magnetostatics-08"]=lambda f:coax(f,"1 mm","4 mm","inner: 5 A, uniform","outer: 5 A return",((9,"0.5"),(40,"3"),(72,"6 mm")),"u","H = ? at each dot",22,20)
-PF["trig-11"]=lambda f:coax(f,"a = 1 mm","b = 3.5 mm","dielectric area = ?")
+def coax(f,a,b,inner="",outer="",pts=(),fill="g",note="",y0=None,dy=20):
+    """Coax cross-section. a (blue) and b (magenta) are both drawn from the centre."""
+    cx,cy,ra,rb=80,75,22,58
+    f.circle(cx,cy,rb,fill,0.1,fill,0.15); f.circle(cx,cy,rb,"k",3); f.circle(cx,cy,ra,"k",1.6,"u",0.5)
+    for i,(r,lab) in enumerate(pts): f.dot(cx-r,cy,"y",3); f.text(cx-r,cy-12 if i==0 else cy+12,lab,"y",10,it=False)
+    t=math.radians(-35); f.arrow(cx,cy,cx+(rb-1.5)*math.cos(t),cy-(rb-1.5)*math.sin(t),"m",1.6,6)
+    f.arrow(cx,cy,cx,cy-ra+1,"b",1.8,5); f.dot(cx,cy,"k",2.5)
+    f.text(cx+6,cy-12,"a","b",13,"start"); f.text(cx+26,cy+32,"b","m",13)
+    lines=[(f"a = {a}","b"),(f"b = {b}","m")]+[(x,"k") for x in (inner,outer,note) if x]
+    y=y0 if y0 is not None else 75-(len(lines)-1)*dy/2
+    for txt,c in lines: f.text(150,y,txt,c,11,"start",it=False); y+=dy
+PF["conductors-06"]=lambda f:coax(f,"1 mm","4 mm","σ = 10⁻⁴ S/m","G′, R (1 m) = ?")
+PF["electrostatics-13"]=lambda f:coax(f,"0.5 mm","2 mm","polyethylene, ε_{r} = 2.25","C′ = ?")
+PF["magnetostatics-08"]=lambda f:coax(f,"1 mm","4 mm","inner: 5 A, uniform","outer: 5 A return",((11,"0.5"),(46,"3"),(70,"6 mm")),"u","H = ? at each dot")
+PF["trig-11"]=lambda f:coax(f,"1 mm","3.5 mm","dielectric area = ?")
 
 # ---------------- electrostatics ----------------
 @pf("electrostatics-01")
 def _(f):
     pr=proj((120,100),28); axes3(f,pr,2.6)
     a=pr(1,2,0); b=pr(-1,0,2); f.line(*a,*b,"u",1,"4 3")
-    charge(f,*a,"2 nC (1, 2, 0)",True,8); charge(f,*b,"−5 nC (−1, 0, 2)",False,8); f.text(220,30,"F on 2 nC = ?","b",12,"end",it=False)
+    charge(f,*a,"2 nC (1, 2, 0)",True,8); charge(f,*b,"−5 nC (−1, 0, 2)",False,8); f.text(255,110,"F on −5 nC = ?","k",11,"end",it=False)
 @pf("electrostatics-02")
 def _(f):
     f.line(20,110,240,110,"u",1); f.line(130,140,130,15,"u",1); f.text(236,122,"x","u",12); f.text(138,18,"y","u",12,"start")
@@ -134,6 +140,7 @@ def _(f):
     f.line(110,10,110,140,"m",3); f.text(116,14,"ρ_{ℓ}","m",13,"start")
     f.ellipse(110,40,45,10,"g",1.4,"4 3"); f.ellipse(110,110,45,10,"g",1.4,"4 3"); f.line(65,40,65,110,"g",1.4,"4 3"); f.line(155,40,155,110,"g",1.4,"4 3")
     f.line(110,75,155,75,"k",1); f.text(132,66,"r","k",12); f.text(160,110,"Gaussian cylinder","g",11,"start",it=False); f.text(170,75,"E = ?","k",12,"start",it=False)
+    f.text(170,30,"ρ_{ℓ} = 10 nC/m","m",11,"start",it=False); f.text(170,50,"r = 50 cm","k",11,"start",it=False)
 @pf("electrostatics-06")
 def _(f):
     cx,cy=100,75; f.circle(cx,cy,45,"m",1.6,"m",0.15); f.text(cx,cy-30,"ρ_{v} = 2 μC/m³","m",10,it=False)
@@ -142,19 +149,20 @@ def _(f):
     f.text(240,40,"E = ? at each dot","k",11,"end",it=False)
 @pf("electrostatics-09")
 def _(f):
-    charge(f,40,75,"3 nC fixed",True,10); f.dot(220,75,"b",5); f.dot(90,75,"b",5); f.arrow(212,62,100,62,"b",1.6,6)
-    f.text(220,92,"−2 nC at 20 cm","b",10,"end",it=False); f.text(92,92,"5 cm","b",10,"start",it=False); f.text(155,50,"W = ?","k",12,it=False)
+    charge(f,40,60,"3 nC, fixed",True,10); f.dot(220,60,"b",5); f.circle(90,60,5,"b",1.4,dash="2 2"); f.arrow(212,46,100,46,"b",1.6,6)
+    f.text(220,76,"−2 nC","b",11,it=False); f.text(155,32,"W = ?","k",12,it=False)
+    f.line(40,92,40,132,"u",1); dim(f,40,90,100,"5 cm"); dim(f,40,220,124,"20 cm")
 @pf("electrostatics-10")
 def _(f):
     f.poly([(20,75),(240,75),(240,145),(20,145)],"g",0.5,"g",0.15); f.line(20,75,240,75,"k",2)
-    f.text(30,20,"medium 1: ε_{r1} = 2","k",11,"start",it=False); f.text(30,132,"medium 2: ε_{r2} = 8","k",11,"start",it=False)
+    f.text(30,20,"medium 1: ε_{r1} = 2","k",11,"start",it=False); f.text(236,134,"medium 2: ε_{r2} = 8","k",11,"end",it=False)
     f.arrow(120,75,160,18,"b",2.2); f.text(166,22,"E_{1} = (2, −3, 5)","b",11,"start",it=False); f.line(120,10,120,140,"u",1,"4 3")
-    f.arrow(120,75,170,118,"m",2.2,7); f.text(176,118,"E_{2} = ?","m",11,"start",it=False); f.text(236,86,"z = 0","u",10,"end",it=False)
+    f.arrow(70,128,140,104,"m",2.2,7); f.text(146,104,"E_{2} = ?","m",11,"start",it=False); f.text(236,86,"z = 0","u",10,"end",it=False)
 @pf("electrostatics-11")
 def _(f):
     f.poly([(20,90),(240,90),(240,140),(20,140)],"u",1.6,"u",0.3); f.text(130,118,"conductor","k",11,it=False)
     for x in range(50,230,40): f.arrow(x,88,x,40,"b",1.8,6)
-    f.text(130,25,"E = 500 V/m (air)","b",11,it=False); f.text(236,100,"ρ_{s} = ?","k",12,"end",it=False)
+    f.text(130,25,"E = 500 V/m (air)","b",11,it=False); f.text(236,104,"ρ_{s} = ?","k",12,"end",it=False)
 @pf("electrostatics-14")
 def _(f):
     cx,cy=100,75; f.circle(cx,cy,64,"k",2.4); f.circle(cx,cy,32,"k",2.4,"u",0.3)
@@ -207,7 +215,7 @@ def solenoid(f,length,turns,note,radius=None):
     for x in range(50,216,12): f.ellipse(x,70,6,30,"b",1.4)
     dim(f,50,214,118,length); f.text(132,20,turns,"b",11,it=False); f.text(132,142,note,"k",11,it=False)
     if radius: f.line(228,70,228,40,"k",1); f.text(234,55,radius,"k",10,"start",it=False)
-PF["magnetostatics-07"]=lambda f:solenoid(f,"25 cm","500 turns, 2 A","H, B = ? (air, then iron)")
+PF["magnetostatics-07"]=lambda f:solenoid(f,"25 cm","500 turns, 2 A","H, B = ? (air core, then iron with μ_{r} = 200)")
 PF["magnetostatics-11"]=lambda f:solenoid(f,"25 cm","500 turns, r = 1 cm, air core","L, energy = ?")
 @pf("magnetostatics-09")
 def _(f):
@@ -243,13 +251,13 @@ def _(f):
     f.line(160,30,160,120,"b",4); f.arrow(165,75,215,75,"y",2.2); f.text(220,75,"4 m/s","y",11,"start",it=False)
     for x in range(55,150,28):
         for y in (55,95): f.text(x,y,"×","m",14,it=False)
-    f.text(30,135,"B = 0.3 T into page","m",11,"start",it=False); vdim(f,150,35,115,"0.5 m","b","end"); f.text(236,135,"V_{emf} = ?","k",12,"end",it=False)
+    f.text(30,135,"B = 0.3 T into page","m",11,"start",it=False); vdim(f,150,35,115,"0.5 m","b","end"); f.text(250,135,"V_{emf}, I, F, P = ?","k",11,"end",it=False); f.text(24,75,"R = 2 Ω","k",11,"end",it=False)
 @pf("time-varying-03")
 def _(f):
     f.line(40,20,40,130,"u",3); f.line(220,20,220,130,"u",3); f.text(32,75,"N","k",14,"end",it=False); f.text(228,75,"S","k",14,"start",it=False)
     for y in (40,75,110): f.arrow(50,y,210,y,"m",1.2,6)
     f.ellipse(130,75,22,50,"b",2.4); f.arc(130,75,64,70,110,"k",1.4,True); f.text(130,8,"60 rev/s","k",11,it=False)
-    f.text(130,142,"100 turns, 100 cm², B = 0.5 T","k",10,it=False)
+    f.text(130,142,"100 turns, 100 cm², B = 0.5 T: peak and rms EMF = ?","k",10,it=False)
 @pf("time-varying-04")
 def _(f):
     f.ellipse(130,95,70,22,"b",2.2)
@@ -305,14 +313,14 @@ PF["tline-05"]=lambda f:tline(f,"Z₀ = 50 Ω","72 + j42 Ω","1.5λ",zin=True)
 PF["tline-06"]=lambda f:tline(f,"Z₀ = 50 Ω","25 + j25 Ω","ℓ = 0 … 0.45λ",zin=True)
 PF["tline-07"]=lambda f:tline(f,"Z₀ = 75 Ω, VF 0.55",None,"13 cm, 900 MHz",zin=True,end="open")
 PF["tline-11"]=lambda f:tline(f,"Z₀ = 50 Ω","40 + j70 Ω","0.18λ",zin=True)
-PF["tline-12"]=lambda f:tline(f,"Z₀ = 50 Ω, u_{p} = 0.7c",None,"ℓ = ? for +j100 Ω",end="short")
+PF["tline-12"]=lambda f:tline(f,"Z₀ = 50 Ω, u_{p} = 0.7c",None,"ℓ = ? for +j100 Ω at 2.4 GHz",end="short")
 PF["tline-13"]=lambda f:tline(f,"Z₀ = 50 Ω",None,"ℓ = ? for 2 pF at 1 GHz",end="open")
-PF["tline-14"]=lambda f:tline(f,"Z₀ = 50 Ω","25 − j40 Ω","0.35λ",gen=("12 V","50 Ω"))
-PF["tline-15"]=lambda f:tline(f,"Z₀ = 50 Ω","150 Ω","0.2λ",gen=("20 V","75 Ω"))
-PF["reflection-01"]=lambda f:tline(f,"Z₀ = 60 Ω","20 Ω","V₀⁺ = 7 mV∠180°")
-PF["reflection-02"]=lambda f:tline(f,"Z₀ = 72 Ω","60 Ω","Γ_{L}, VSWR = ?")
-PF["reflection-04"]=lambda f:tline(f,"Z₀ = 75 Ω","30 + j45 Ω","d_{max}, d_{min} = ?")
-PF["reflection-05"]=lambda f:tline(f,"Z₀ = 50 Ω","100 − j100 Ω","V₀⁺ = 4 V∠30°")
+PF["tline-14"]=lambda f:tline(f,"Z₀ = 50 Ω","25 − j40 Ω","0.35λ",gen=("12 V","50 Ω"),zin=True)
+PF["tline-15"]=lambda f:tline(f,"Z₀ = 50 Ω","150 Ω","0.2λ",gen=("20 V","75 Ω"),zin=True)
+PF["reflection-01"]=lambda f:tline(f,"Z₀ = 60 Ω","20 Ω",note="incident V₀⁺ = 7 mV∠180°   V₀⁻ = ?")
+PF["reflection-02"]=lambda f:tline(f,"Z₀ = 72 Ω","60 Ω",note="Γ_{L}, VSWR = ?")
+PF["reflection-04"]=lambda f:tline(f,"Z₀ = 75 Ω","30 + j45 Ω",note="d_{max}, d_{min} = ?")
+PF["reflection-05"]=lambda f:tline(f,"Z₀ = 50 Ω","100 − j100 Ω",note="V₀⁺ = 4 V∠30°:  V₀⁻, V_{L} = ?")
 @pf("reflection-03")
 def _(f):
     tline(f,"Z₀ = 50 Ω","20 − j35 Ω"); f.line(80,48,80,102,"b",1.4,"4 3"); f.text(80,40,"z = −0.3λ: Z = ?","b",11,it=False); f.text(200,118,"z = 0","u",10,it=False)
@@ -382,14 +390,14 @@ def _(f):
     f.line(220,50,220,100,"b",4); f.line(40,75,220,50,"u",1,"3 3"); f.line(40,75,220,100,"u",1,"3 3"); dim(f,40,220,125,"10 m")
     f.text(228,75,"1 m²","b",11,"start",it=False); f.text(130,30,"Ω = ?, fraction = ?","k",11,it=False)
 def point3(f,lab,R,th,ph,ask="(x, y, z) = ?"):
-    pr=lambda x,y,z:(95+1.2*(y-0.25*x),105-1.2*(z-0.35*x)); axes3(f,pr,62)
+    pr=lambda x,y,z:(95+1.2*(y-0.28*x),105-1.2*(z-0.2*x)); axes3(f,pr,62)
     t,p=math.radians(th),math.radians(ph); x,y,z=R*math.sin(t)*math.cos(p),R*math.sin(t)*math.sin(p),R*math.cos(t)
     o=pr(0,0,0); q=pr(x,y,z); b=pr(x,y,0); f.line(*o,*q,"b",2); f.line(*o,*b,"u",1,"3 3"); f.line(*b,*q,"u",1,"3 3"); f.dot(*q,"y")
     a1=[pr(18*math.sin(t*i/20)*math.cos(p),18*math.sin(t*i/20)*math.sin(p),18*math.cos(t*i/20)) for i in range(21)]; f.poly(a1,"g",1.4,close=False)
     a2=[pr(14*math.cos(p*i/20),14*math.sin(p*i/20),0) for i in range(21)]; f.poly(a2,"m",1.4,close=False)
     f.text(255,20,lab,"k",11,"end",it=False); f.text(255,140,ask,"k",11,"end",it=False)
-PF["trig-14"]=lambda f:point3(f,"R = 2, θ = 60°, φ = 30°",70,60,30)
-PF["vectors-04"]=lambda f:point3(f,"R = 4, θ = 60°, φ = 150°",70,60,150,"(x, y, z), r = ?")
+PF["trig-14"]=lambda f:point3(f,"R = 2, θ = 60°, φ = 30°",90,60,30)
+PF["vectors-04"]=lambda f:point3(f,"R = 4, θ = 60°, φ = 150°",80,60,150,"(x, y, z), r = ?")
 @pf("vectors-03")
 def _(f):
     pr=proj((95,110),11); axes3(f,pr,6.5)
@@ -418,7 +426,7 @@ def _(f):
     X=lambda x:40+x*150; Y=lambda y:130-y*55
     f.poly([(X(0),Y(0)),(X(1),Y(2))],"b",2,close=False); f.poly([(X(i/40),Y(2*(i/40)**2)) for i in range(41)],"m",2,close=False)
     f.dot(X(0),Y(0)); f.dot(X(1),Y(2)); f.text(X(1)+6,Y(2),"(1, 2)","k",11,"start",it=False)
-    f.text(X(0.45),Y(1.15),"(a) y = 2x","b",11,"end",it=False); f.text(X(0.75),Y(0.6),"(b) y = 2x²","m",11,"start",it=False)
+    f.text(236,64,"F = x̂ y + ŷ x","k",11,"end",it=False); f.text(X(0.45),Y(1.15),"(a) y = 2x","b",11,"end",it=False); f.text(X(0.75),Y(0.6),"(b) y = 2x²","m",11,"start",it=False)
 @pf("vectors-14")
 def _(f):
     cx,cy,r=110,85,60; f.circle(cx,cy,r,"u",1.2); f.ellipse(cx,cy,r,14,"u",1,"3 3")
@@ -430,6 +438,7 @@ def _(f):
 def _(f):
     pr=proj((85,108),1.0)
     def P3(r,p,z): return pr(r*55*math.cos(p),r*55*math.sin(p),z*25)
+    f.line(*P3(0,0,0),*P3(0,0,3.8),"u",1,"4 3"); zt=P3(0,0,3.8); f.text(zt[0],zt[1]-8,"z","u",12); f.line(*P3(0,0,0),*P3(1,0,0),"u",1,"4 3"); f.line(*P3(0,0,0),*P3(1,math.pi/2,0),"u",1,"4 3")
     for z in (0,3):
         for r in (1,2): f.poly([P3(r,math.pi/2*i/20,z) for i in range(21)],"k",1.4,close=False)
         for p in (0,math.pi/2): f.line(*P3(1,p,z),*P3(2,p,z),"k",1.4)
