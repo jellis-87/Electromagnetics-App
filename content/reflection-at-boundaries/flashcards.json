@@ -1,6 +1,6 @@
 {
  "unit": "Reflection at boundaries",
- "format": "Text with inline TeX in $...$ and display TeX in $$...$$. Glossary symbol and units fields are TeX without delimiters.",
+ "format": "Text with inline TeX in $...$ and display TeX in $$...$$. Glossary symbol, units and equation fields are TeX without delimiters; figure names a diagram in tools/glossary_figs.py.",
  "cards": [
   {
    "id": "card-boundaries-01",

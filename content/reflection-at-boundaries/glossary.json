@@ -1,6 +1,6 @@
 {
  "unit": "Reflection at boundaries",
- "format": "Text with inline TeX in $...$ and display TeX in $$...$$. Glossary symbol and units fields are TeX without delimiters.",
+ "format": "Text with inline TeX in $...$ and display TeX in $$...$$. Glossary symbol, units and equation fields are TeX without delimiters; figure names a diagram in tools/glossary_figs.py.",
  "terms": [
   {
    "term": "Reflection coefficient",
@@ -10,7 +10,9 @@
    "widget": "normalinc",
    "topics": [
     "boundaries"
-   ]
+   ],
+   "equation": "\\Gamma=\\frac{E_0^r}{E_0^i}=\\frac{\\eta_2-\\eta_1}{\\eta_2+\\eta_1}\\ \\text{(normal incidence)}",
+   "figure": "normal"
   },
   {
    "term": "Transmission coefficient",
@@ -20,7 +22,9 @@
    "widget": "normalinc",
    "topics": [
     "boundaries"
-   ]
+   ],
+   "equation": "\\tau=\\frac{E_0^t}{E_0^i}=\\frac{2\\eta_2}{\\eta_2+\\eta_1}=1+\\Gamma",
+   "figure": "normal"
   },
   {
    "term": "Reflectivity",
@@ -30,7 +34,8 @@
    "widget": "normalinc",
    "topics": [
     "boundaries"
-   ]
+   ],
+   "equation": "R=\\frac{S^r_{\\mathrm{av}}}{S^i_{\\mathrm{av}}}=|\\Gamma|^2"
   },
   {
    "term": "Transmissivity",
@@ -40,7 +45,8 @@
    "widget": "normalinc",
    "topics": [
     "boundaries"
-   ]
+   ],
+   "equation": "T=\\frac{S^t_{\\mathrm{av}}}{S^i_{\\mathrm{av}}}=|\\tau|^2\\frac{\\eta_1}{\\eta_2}=1-R\\ \\text{(lossless)}"
   },
   {
    "term": "Refractive index",
@@ -50,7 +56,8 @@
    "widget": "oblique",
    "topics": [
     "boundaries"
-   ]
+   ],
+   "equation": "n=\\frac{c}{u_p}=\\sqrt{\\mu_r\\varepsilon_r}"
   },
   {
    "term": "Antireflection coating",
@@ -60,17 +67,21 @@
    "widget": "normalinc",
    "topics": [
     "boundaries"
-   ]
+   ],
+   "equation": "d=\\frac{\\lambda_2}{4},\\qquad\\eta_2=\\sqrt{\\eta_1\\eta_3}\\quad\\left(n_2=\\sqrt{n_1n_3}\\right)",
+   "figure": "arcoat"
   },
   {
    "term": "Snell's law",
    "symbol": "",
    "units": "",
-   "definition": "$n_1\\sin\\theta_i=n_2\\sin\\theta_t$, with $\\theta_r=\\theta_i$.",
+   "definition": "How a wave bends when it crosses into a medium with a different refractive index. The reflected angle equals the incident angle.",
    "widget": "oblique",
    "topics": [
     "boundaries"
-   ]
+   ],
+   "equation": "\\theta_r=\\theta_i,\\qquad n_1\\sin\\theta_i=n_2\\sin\\theta_t",
+   "figure": "snell"
   },
   {
    "term": "Plane of incidence",
@@ -80,7 +91,9 @@
    "widget": "oblique",
    "topics": [
     "boundaries"
-   ]
+   ],
+   "equation": "\\text{contains }\\hat{\\mathbf{k}}_i\\text{ and }\\hat{\\mathbf{n}}",
+   "figure": "snell"
   },
   {
    "term": "Perpendicular polarization",
@@ -90,7 +103,9 @@
    "widget": "oblique",
    "topics": [
     "boundaries"
-   ]
+   ],
+   "equation": "\\Gamma_\\perp=\\frac{\\eta_2\\cos\\theta_i-\\eta_1\\cos\\theta_t}{\\eta_2\\cos\\theta_i+\\eta_1\\cos\\theta_t}",
+   "figure": "perp"
   },
   {
    "term": "Parallel polarization",
@@ -100,7 +115,9 @@
    "widget": "oblique",
    "topics": [
     "boundaries"
-   ]
+   ],
+   "equation": "\\Gamma_\\parallel=\\frac{\\eta_2\\cos\\theta_t-\\eta_1\\cos\\theta_i}{\\eta_2\\cos\\theta_t+\\eta_1\\cos\\theta_i}",
+   "figure": "par"
   },
   {
    "term": "Critical angle",
@@ -110,7 +127,9 @@
    "widget": "oblique",
    "topics": [
     "boundaries"
-   ]
+   ],
+   "equation": "\\theta_c=\\sin^{-1}\\frac{n_2}{n_1}\\quad(n_1>n_2)",
+   "figure": "tir"
   },
   {
    "term": "Total internal reflection",
@@ -120,7 +139,9 @@
    "widget": "oblique",
    "topics": [
     "boundaries"
-   ]
+   ],
+   "equation": "\\theta_i>\\theta_c\\ \\Rightarrow\\ |\\Gamma|=1",
+   "figure": "tir"
   },
   {
    "term": "Brewster angle",
@@ -130,7 +151,9 @@
    "widget": "oblique",
    "topics": [
     "boundaries"
-   ]
+   ],
+   "equation": "\\theta_B=\\tan^{-1}\\frac{n_2}{n_1}\\qquad\\text{(parallel polarization)}",
+   "figure": "snell"
   },
   {
    "term": "Optical fibre",
@@ -140,7 +163,9 @@
    "widget": "oblique",
    "topics": [
     "boundaries"
-   ]
+   ],
+   "equation": "\\sin\\theta_a=\\frac{1}{n_0}\\sqrt{n_f^2-n_c^2}",
+   "figure": "fibre"
   }
  ]
 }

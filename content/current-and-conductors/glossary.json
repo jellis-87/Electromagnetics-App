@@ -1,6 +1,6 @@
 {
  "unit": "Current and conductors",
- "format": "Text with inline TeX in $...$ and display TeX in $$...$$. Glossary symbol and units fields are TeX without delimiters.",
+ "format": "Text with inline TeX in $...$ and display TeX in $$...$$. Glossary symbol, units and equation fields are TeX without delimiters; figure names a diagram in tools/glossary_figs.py.",
  "terms": [
   {
    "term": "Current density",
@@ -10,7 +10,9 @@
    "widget": "wire",
    "topics": [
     "conductors"
-   ]
+   ],
+   "equation": "I=\\int_S\\mathbf{J}\\cdot d\\mathbf{s},\\qquad\\mathbf{J}=\\rho_v\\mathbf{u}\\quad[\\mathrm{A/m^2}]",
+   "figure": "bar"
   },
   {
    "term": "Conductivity",
@@ -20,7 +22,8 @@
    "widget": "wire",
    "topics": [
     "conductors"
-   ]
+   ],
+   "equation": "\\mathbf{J}=\\sigma\\mathbf{E}\\quad[\\mathrm{S/m}]"
   },
   {
    "term": "Resistivity",
@@ -30,7 +33,8 @@
    "widget": "wire",
    "topics": [
     "conductors"
-   ]
+   ],
+   "equation": "\\rho=\\frac{1}{\\sigma}\\quad[\\Omega\\,\\mathrm{m}]"
   },
   {
    "term": "Mobility",
@@ -40,7 +44,8 @@
    "widget": "wire",
    "topics": [
     "conductors"
-   ]
+   ],
+   "equation": "\\mathbf{u}_e=-\\mu_e\\mathbf{E},\\quad\\mathbf{u}_h=\\mu_h\\mathbf{E},\\qquad\\sigma=(N_e\\mu_e+N_h\\mu_h)e"
   },
   {
    "term": "Drift velocity",
@@ -50,27 +55,30 @@
    "widget": "wire",
    "topics": [
     "conductors"
-   ]
+   ],
+   "equation": "\\mathbf{u}_e=-\\mu_e\\mathbf{E},\\qquad\\mathbf{J}=\\rho_v\\mathbf{u}"
   },
   {
    "term": "Conduction current",
    "symbol": "",
    "units": "",
-   "definition": "Current due to charges drifting through a conductor under an applied field, $\\mathbf{J}=\\sigma\\mathbf{E}$.",
+   "definition": "Current due to charges drifting through a conductor under an applied field.",
    "widget": "wire",
    "topics": [
     "conductors"
-   ]
+   ],
+   "equation": "\\mathbf{J}=\\sigma\\mathbf{E}"
   },
   {
    "term": "Convection current",
    "symbol": "",
    "units": "",
-   "definition": "Current due to charge moving through a region without a conductor, such as an electron beam: $\\mathbf{J}=\\rho_v\\mathbf{u}$.",
+   "definition": "Current due to charge moving through a region without a conductor, such as an electron beam.",
    "widget": null,
    "topics": [
     "conductors"
-   ]
+   ],
+   "equation": "\\mathbf{J}=\\rho_v\\mathbf{u}"
   },
   {
    "term": "Resistance",
@@ -80,7 +88,9 @@
    "widget": "wire",
    "topics": [
     "conductors"
-   ]
+   ],
+   "equation": "R=\\frac{V}{I}=\\frac{-\\int\\mathbf{E}\\cdot d\\mathbf{l}}{\\int\\sigma\\mathbf{E}\\cdot d\\mathbf{s}}\\qquad R=\\frac{\\ell}{\\sigma A}\\ \\text{(uniform bar)}",
+   "figure": "bar"
   },
   {
    "term": "Joule's law",
@@ -90,7 +100,8 @@
    "widget": "wire",
    "topics": [
     "conductors"
-   ]
+   ],
+   "equation": "P=\\int_V\\mathbf{E}\\cdot\\mathbf{J}\\,dv=I^2R"
   },
   {
    "term": "Continuity equation",
@@ -100,7 +111,8 @@
    "widget": null,
    "topics": [
     "conductors"
-   ]
+   ],
+   "equation": "\\nabla\\cdot\\mathbf{J}=-\\frac{\\partial\\rho_v}{\\partial t},\\qquad\\oint_S\\mathbf{J}\\cdot d\\mathbf{s}=-\\frac{dQ}{dt}"
   },
   {
    "term": "Semiconductor",
@@ -110,7 +122,8 @@
    "widget": "wire",
    "topics": [
     "conductors"
-   ]
+   ],
+   "equation": "\\sigma=(N_e\\mu_e+N_h\\mu_h)e"
   }
  ]
 }

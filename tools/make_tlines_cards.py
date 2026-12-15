@@ -1,6 +1,6 @@
 import json,os,sys
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-from lib import roman
+from lib import roman, gloss
 D=lambda s:"$$"+s+"$$"
 G=[
 ("Transmission line","","","A pair of conductors that guides an electromagnetic wave from a source to a load. Treat a connection as a line, not a wire, when its length is a noticeable fraction of a wavelength (rule of thumb: $\\ell>\\lambda/10$).","waves"),
@@ -45,7 +45,7 @@ def tags(spec,n):
     assert sorted(out)==list(range(1,n+1)), sorted(set(range(1,n+1))-set(out))
     return out
 GT=tags({"phasors":"4","tline":"1-10,16-17,19-20","reflection":"11-15,31","matching":"18,21,26","smith":"22-25","transients":"27-30"},len(G))
-glossary=[{"term":t,"symbol":s,"units":u,"definition":d,"widget":w,"topics":GT[i+1]} for i,(t,s,u,d,w) in enumerate(G)]
+glossary=[gloss("transmission-lines",{"term":t,"symbol":s,"units":u,"definition":d,"widget":w,"topics":GT[i+1]}) for i,(t,s,u,d,w) in enumerate(G)]
 C=[
 ("When must you treat a connection as a transmission line instead of a simple wire?","When its length is a significant fraction of a wavelength, roughly $\\ell>\\lambda/10$. Then voltage and current change along the line.","concept"),
 ("What four per-unit-length parameters describe a line?","$R'$ (Ω/m), $L'$ (H/m), $G'$ (S/m), and $C'$ (F/m)","concept"),

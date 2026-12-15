@@ -10,7 +10,9 @@
    "widget": "waves",
    "topics": [
     "tline"
-   ]
+   ],
+   "equation": "\\ell>\\frac{\\lambda}{10}\\ \\Rightarrow\\ \\text{treat it as a line}",
+   "figure": "tline"
   },
   {
    "term": "Lumped-element model",
@@ -20,38 +22,45 @@
    "widget": "params",
    "topics": [
     "tline"
-   ]
+   ],
+   "equation": "R'\\Delta z,\\quad L'\\Delta z\\ \\text{(series)},\\qquad G'\\Delta z,\\quad C'\\Delta z\\ \\text{(shunt)}",
+   "figure": "ladder"
   },
   {
    "term": "Telegrapher's equations",
    "symbol": "",
    "units": "",
-   "definition": "The pair of equations from KVL and KCL on one lumped section:$$-\\frac{\\partial v}{\\partial z}=R'i+L'\\frac{\\partial i}{\\partial t},\\qquad -\\frac{\\partial i}{\\partial z}=G'v+C'\\frac{\\partial v}{\\partial t}$$",
+   "definition": "The pair of equations from KVL and KCL on one lumped section.",
    "widget": null,
    "topics": [
     "tline"
-   ]
+   ],
+   "equation": "-\\frac{\\partial v}{\\partial z}=R'i+L'\\frac{\\partial i}{\\partial t},\\qquad -\\frac{\\partial i}{\\partial z}=G'v+C'\\frac{\\partial v}{\\partial t}",
+   "figure": "ladder"
   },
   {
    "term": "Phasor",
    "symbol": "\\tilde V",
    "units": "\\mathrm{V}",
-   "definition": "A complex number holding a sinusoid's amplitude and phase: $v(t)=\\mathrm{Re}\\{\\tilde V e^{j\\omega t}\\}$.",
+   "definition": "A complex number holding a sinusoid's amplitude and phase.",
    "widget": "phasor",
    "topics": [
     "phasors",
     "tline"
-   ]
+   ],
+   "equation": "v(t)=\\mathrm{Re}\\{\\tilde Ve^{j\\omega t}\\},\\qquad\\tilde V=V_me^{j\\phi}=V_m\\angle\\phi",
+   "figure": "polar"
   },
   {
    "term": "Propagation constant",
    "symbol": "\\gamma=\\alpha+j\\beta",
    "units": "\\mathrm{m}^{-1}",
-   "definition": "Its real part sets attenuation and its imaginary part sets the phase change per meter.$$\\gamma=\\sqrt{(R'+j\\omega L')(G'+j\\omega C')}$$",
+   "definition": "Its real part sets attenuation and its imaginary part sets the phase change per meter.",
    "widget": "params",
    "topics": [
     "tline"
-   ]
+   ],
+   "equation": "\\gamma=\\sqrt{(R'+j\\omega L')(G'+j\\omega C')}"
   },
   {
    "term": "Attenuation constant",
@@ -61,7 +70,8 @@
    "widget": "params",
    "topics": [
     "tline"
-   ]
+   ],
+   "equation": "\\alpha=\\mathrm{Re}\\{\\gamma\\},\\qquad\\alpha\\ [\\mathrm{dB/m}]=8.686\\,\\alpha\\ [\\mathrm{Np/m}]"
   },
   {
    "term": "Phase constant",
@@ -71,7 +81,8 @@
    "widget": "params",
    "topics": [
     "tline"
-   ]
+   ],
+   "equation": "\\beta=\\mathrm{Im}\\{\\gamma\\}=\\frac{2\\pi}{\\lambda}=\\omega\\sqrt{L'C'}\\ \\text{(lossless)}"
   },
   {
    "term": "Phase velocity",
@@ -81,7 +92,8 @@
    "widget": "calc",
    "topics": [
     "tline"
-   ]
+   ],
+   "equation": "u_p=\\frac{\\omega}{\\beta}=f\\lambda=\\frac{1}{\\sqrt{L'C'}}=\\frac{c}{\\sqrt{\\varepsilon_r}}"
   },
   {
    "term": "Velocity factor",
@@ -91,27 +103,32 @@
    "widget": "bounce",
    "topics": [
     "tline"
-   ]
+   ],
+   "equation": "\\frac{u_p}{c}=\\frac{1}{\\sqrt{\\varepsilon_r}}"
   },
   {
    "term": "Characteristic impedance",
    "symbol": "Z_0",
    "units": "\\Omega",
-   "definition": "Ratio of voltage to current for a single traveling wave. It is not a resistance you can measure with an ohmmeter.$$Z_0=\\sqrt{\\frac{R'+j\\omega L'}{G'+j\\omega C'}}\\;\\xrightarrow{\\text{lossless}}\\;\\sqrt{\\frac{L'}{C'}}$$",
+   "definition": "Ratio of voltage to current for a single traveling wave. It is not a resistance you can measure with an ohmmeter.",
    "widget": "params",
    "topics": [
     "tline"
-   ]
+   ],
+   "equation": "Z_0=\\sqrt{\\frac{R'+j\\omega L'}{G'+j\\omega C'}}\\;\\xrightarrow{\\text{lossless}}\\;\\sqrt{\\frac{L'}{C'}}",
+   "figure": "tline"
   },
   {
    "term": "Reflection coefficient",
    "symbol": "\\Gamma",
    "units": "",
-   "definition": "Ratio of reflected to incident voltage. $|\\Gamma|\\le1$ for passive loads.$$\\Gamma_L=\\frac{Z_L-Z_0}{Z_L+Z_0},\\qquad \\Gamma(d)=\\Gamma_Le^{-j2\\beta d}$$",
+   "definition": "Ratio of reflected to incident voltage. $|\\Gamma|\\le1$ for passive loads.",
    "widget": "waves",
    "topics": [
     "reflection"
-   ]
+   ],
+   "equation": "\\Gamma_L=\\frac{Z_L-Z_0}{Z_L+Z_0},\\qquad \\Gamma(d)=\\Gamma_Le^{-j2\\beta d}",
+   "figure": "tline"
   },
   {
    "term": "Transmission coefficient",
@@ -121,7 +138,8 @@
    "widget": "calc",
    "topics": [
     "reflection"
-   ]
+   ],
+   "equation": "\\tau=\\frac{\\tilde V_L}{V_0^+}=1+\\Gamma_L"
   },
   {
    "term": "Standing wave",
@@ -131,17 +149,21 @@
    "widget": "waves",
    "topics": [
     "reflection"
-   ]
+   ],
+   "equation": "\\begin{aligned}|\\tilde V(d)|=|V_0^+|\\big[&1+|\\Gamma|^2\\\\&+2|\\Gamma|\\cos(2\\beta d-\\theta_r)\\big]^{1/2}\\end{aligned}",
+   "figure": "standing"
   },
   {
    "term": "VSWR",
    "symbol": "S",
    "units": "",
-   "definition": "Voltage standing wave ratio. It ranges from $1$ (matched) to $\\infty$ (open, short, or pure reactance).$$S=\\frac{|V|_{\\mathrm{max}}}{|V|_{\\mathrm{min}}}=\\frac{1+|\\Gamma|}{1-|\\Gamma|}$$",
+   "definition": "Voltage standing wave ratio. It ranges from $1$ (matched) to $\\infty$ (open, short, or pure reactance).",
    "widget": "waves",
    "topics": [
     "reflection"
-   ]
+   ],
+   "equation": "S=\\frac{|V|_{\\mathrm{max}}}{|V|_{\\mathrm{min}}}=\\frac{1+|\\Gamma|}{1-|\\Gamma|}",
+   "figure": "standing"
   },
   {
    "term": "Return loss",
@@ -151,17 +173,20 @@
    "widget": "calc",
    "topics": [
     "reflection"
-   ]
+   ],
+   "equation": "RL=-20\\log_{10}|\\Gamma|\\ \\ \\mathrm{dB}"
   },
   {
    "term": "Input impedance",
    "symbol": "Z_{\\mathrm{in}}",
    "units": "\\Omega",
-   "definition": "Impedance seen looking into a line of length $\\ell$:$$Z_{\\mathrm{in}}=Z_0\\,\\frac{Z_L+jZ_0\\tan\\beta\\ell}{Z_0+jZ_L\\tan\\beta\\ell}$$",
+   "definition": "Impedance seen looking into a line of length $\\ell$.",
    "widget": "calc",
    "topics": [
     "tline"
-   ]
+   ],
+   "equation": "Z_{\\mathrm{in}}=Z_0\\,\\frac{Z_L+jZ_0\\tan\\beta\\ell}{Z_0+jZ_L\\tan\\beta\\ell}",
+   "figure": "zin"
   },
   {
    "term": "Half-wave line",
@@ -171,7 +196,8 @@
    "widget": "smith",
    "topics": [
     "tline"
-   ]
+   ],
+   "equation": "\\ell=n\\frac{\\lambda}{2}\\ \\Rightarrow\\ Z_{\\mathrm{in}}=Z_L"
   },
   {
    "term": "Quarter-wave transformer",
@@ -181,7 +207,9 @@
    "widget": "calc",
    "topics": [
     "matching"
-   ]
+   ],
+   "equation": "Z_{\\mathrm{in}}=\\frac{Z_1^2}{Z_L},\\qquad Z_1=\\sqrt{Z_0R_L}\\ \\text{for a match}",
+   "figure": "qwt"
   },
   {
    "term": "Shorted stub",
@@ -191,7 +219,9 @@
    "widget": "smith",
    "topics": [
     "tline"
-   ]
+   ],
+   "equation": "Z_{\\mathrm{in}}^{sc}=jZ_0\\tan\\beta\\ell",
+   "figure": "stubs"
   },
   {
    "term": "Open stub",
@@ -201,7 +231,9 @@
    "widget": "smith",
    "topics": [
     "tline"
-   ]
+   ],
+   "equation": "Z_{\\mathrm{in}}^{oc}=-jZ_0\\cot\\beta\\ell",
+   "figure": "stubs"
   },
   {
    "term": "Impedance matching",
@@ -211,7 +243,8 @@
    "widget": "stub",
    "topics": [
     "matching"
-   ]
+   ],
+   "equation": "Z_{\\mathrm{in}}=Z_0\\ \\Rightarrow\\ \\Gamma=0,\\quad S=1"
   },
   {
    "term": "Smith chart",
@@ -221,17 +254,21 @@
    "widget": "smith",
    "topics": [
     "smith"
-   ]
+   ],
+   "equation": "\\Gamma=\\frac{z-1}{z+1},\\qquad z=r+jx",
+   "figure": "smith"
   },
   {
    "term": "Normalized impedance",
    "symbol": "z=Z/Z_0",
    "units": "",
-   "definition": "Impedance divided by $Z_0$, used on the Smith chart:$$z=\\frac{1+\\Gamma}{1-\\Gamma}$$",
+   "definition": "Impedance divided by $Z_0$, used on the Smith chart.",
    "widget": "smith",
    "topics": [
     "smith"
-   ]
+   ],
+   "equation": "z=\\frac{1+\\Gamma}{1-\\Gamma}",
+   "figure": "smith"
   },
   {
    "term": "Admittance",
@@ -241,7 +278,8 @@
    "widget": "smith",
    "topics": [
     "smith"
-   ]
+   ],
+   "equation": "Y=\\frac1Z=G+jB,\\qquad y=\\frac{Y}{Y_0}=\\frac{1-\\Gamma}{1+\\Gamma}"
   },
   {
    "term": "Wavelengths toward generator",
@@ -251,7 +289,9 @@
    "widget": "smith",
    "topics": [
     "smith"
-   ]
+   ],
+   "equation": "\\Gamma(d)=\\Gamma_Le^{-j2\\beta d}:\\ \\text{one turn when }d=\\frac{\\lambda}{2}",
+   "figure": "smith"
   },
   {
    "term": "Single-stub tuner",
@@ -261,7 +301,9 @@
    "widget": "stub",
    "topics": [
     "matching"
-   ]
+   ],
+   "equation": "y(d)=1+jb,\\qquad y_{\\text{stub}}=-jb\\ \\Rightarrow\\ y_{\\mathrm{in}}=1",
+   "figure": "stubtuner"
   },
   {
    "term": "Transient",
@@ -271,17 +313,20 @@
    "widget": "bounce",
    "topics": [
     "transients"
-   ]
+   ],
+   "equation": "V_1^+=\\frac{V_gZ_0}{R_g+Z_0},\\qquad V_\\infty=\\frac{V_gR_L}{R_g+R_L}"
   },
   {
    "term": "One-way delay",
    "symbol": "T",
    "units": "\\mathrm{s}",
-   "definition": "Time for a wave to travel the line once: $T=\\dfrac{\\ell}{u_p}$.",
+   "definition": "Time for a wave to travel the line once.",
    "widget": "bounce",
    "topics": [
     "transients"
-   ]
+   ],
+   "equation": "T=\\frac{\\ell}{u_p}",
+   "figure": "bounce"
   },
   {
    "term": "Bounce (lattice) diagram",
@@ -291,17 +336,20 @@
    "widget": "bounce",
    "topics": [
     "transients"
-   ]
+   ],
+   "equation": "V_1^+,\\ \\ \\Gamma_LV_1^+,\\ \\ \\Gamma_g\\Gamma_LV_1^+,\\ \\ \\Gamma_g\\Gamma_L^2V_1^+,\\ \\ldots",
+   "figure": "bounce"
   },
   {
    "term": "Source reflection coefficient",
    "symbol": "\\Gamma_s",
    "units": "",
-   "definition": "Applied to each wave that returns to the source:$$\\Gamma_s=\\frac{R_s-Z_0}{R_s+Z_0}$$",
+   "definition": "Applied to each wave that returns to the source.",
    "widget": "bounce",
    "topics": [
     "transients"
-   ]
+   ],
+   "equation": "\\Gamma_s=\\frac{R_s-Z_0}{R_s+Z_0}"
   },
   {
    "term": "Vector network analyzer",
@@ -311,7 +359,8 @@
    "widget": null,
    "topics": [
     "reflection"
-   ]
+   ],
+   "equation": "S_{11}=\\frac{V_1^-}{V_1^+}=\\Gamma_{\\mathrm{in}},\\qquad S_{21}=\\frac{V_2^-}{V_1^+}"
   }
  ]
 }

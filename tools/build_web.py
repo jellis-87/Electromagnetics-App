@@ -33,6 +33,12 @@ for p in data["problems"]:
 for t in data["topics"]:
     t["counts"] = {k: sum(t["id"] in x["topics"] for x in data[k]) for k in ("cards", "problems", "terms", "quiz")}
 
+# Glossary diagrams, drawn once each and shared by every term that uses them
+import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import glossary_figs
+used = sorted({t["figure"] for t in data["terms"] if t.get("figure")})
+data["figures"] = {k: glossary_figs.build(k) for k in used}
+
 blob = json.dumps(data, ensure_ascii=False)
 page = os.path.join(ROOT, "web", "widgets.html")
 s = open(page).read()

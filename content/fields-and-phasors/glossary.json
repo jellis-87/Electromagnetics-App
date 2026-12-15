@@ -1,6 +1,6 @@
 {
  "unit": "Fields and phasors",
- "format": "Text with inline TeX in $...$ and display TeX in $$...$$. Glossary symbol and units fields are TeX without delimiters.",
+ "format": "Text with inline TeX in $...$ and display TeX in $$...$$. Glossary symbol, units and equation fields are TeX without delimiters; figure names a diagram in tools/glossary_figs.py.",
  "terms": [
   {
    "term": "Scalar field",
@@ -10,7 +10,8 @@
    "widget": null,
    "topics": [
     "phasors"
-   ]
+   ],
+   "equation": "V=V(x,y,z)"
   },
   {
    "term": "Vector field",
@@ -20,7 +21,8 @@
    "widget": null,
    "topics": [
     "phasors"
-   ]
+   ],
+   "equation": "\\mathbf{E}(x,y,z)=\\hat{\\mathbf{x}}E_x+\\hat{\\mathbf{y}}E_y+\\hat{\\mathbf{z}}E_z"
   },
   {
    "term": "Electric field intensity",
@@ -30,7 +32,8 @@
    "widget": null,
    "topics": [
     "phasors"
-   ]
+   ],
+   "equation": "\\mathbf{E}=\\frac{\\mathbf{F}}{q}\\quad[\\mathrm{V/m}]"
   },
   {
    "term": "Electric flux density",
@@ -40,7 +43,8 @@
    "widget": null,
    "topics": [
     "phasors"
-   ]
+   ],
+   "equation": "\\mathbf{D}=\\varepsilon\\mathbf{E}=\\varepsilon_0\\mathbf{E}+\\mathbf{P}\\quad[\\mathrm{C/m^2}]"
   },
   {
    "term": "Magnetic flux density",
@@ -50,7 +54,8 @@
    "widget": null,
    "topics": [
     "phasors"
-   ]
+   ],
+   "equation": "\\mathbf{F}=q\\mathbf{u}\\times\\mathbf{B},\\qquad\\mathbf{B}=\\mu\\mathbf{H}\\quad[\\mathrm{T}=\\mathrm{Wb/m^2}]"
   },
   {
    "term": "Magnetic field intensity",
@@ -60,7 +65,8 @@
    "widget": null,
    "topics": [
     "phasors"
-   ]
+   ],
+   "equation": "\\mathbf{H}=\\frac{\\mathbf{B}}{\\mu}\\quad[\\mathrm{A/m}]"
   },
   {
    "term": "Permittivity",
@@ -70,7 +76,8 @@
    "widget": "travel",
    "topics": [
     "phasors"
-   ]
+   ],
+   "equation": "\\varepsilon=\\varepsilon_r\\varepsilon_0,\\qquad\\varepsilon_0=8.854\\times10^{-12}\\ \\mathrm{F/m}"
   },
   {
    "term": "Permeability",
@@ -80,7 +87,8 @@
    "widget": "travel",
    "topics": [
     "phasors"
-   ]
+   ],
+   "equation": "\\mu=\\mu_r\\mu_0,\\qquad\\mu_0=4\\pi\\times10^{-7}\\ \\mathrm{H/m}"
   },
   {
    "term": "Conductivity",
@@ -90,7 +98,8 @@
    "widget": null,
    "topics": [
     "phasors"
-   ]
+   ],
+   "equation": "\\mathbf{J}=\\sigma\\mathbf{E}\\quad[\\mathrm{S/m}]"
   },
   {
    "term": "Constitutive relations",
@@ -100,7 +109,8 @@
    "widget": null,
    "topics": [
     "phasors"
-   ]
+   ],
+   "equation": "\\mathbf{D}=\\varepsilon\\mathbf{E},\\qquad\\mathbf{B}=\\mu\\mathbf{H},\\qquad\\mathbf{J}=\\sigma\\mathbf{E}"
   },
   {
    "term": "Angular frequency",
@@ -110,17 +120,20 @@
    "widget": "phasor",
    "topics": [
     "phasors"
-   ]
+   ],
+   "equation": "\\omega=2\\pi f=\\frac{2\\pi}{T}\\quad[\\mathrm{rad/s}]"
   },
   {
    "term": "Wavelength",
    "symbol": "\\lambda",
    "units": "\\mathrm{m}",
-   "definition": "Distance between crests of a wave at one instant: $\\lambda=\\dfrac{u_p}{f}=\\dfrac{2\\pi}{\\beta}$.",
+   "definition": "Distance between crests of a wave at one instant.",
    "widget": "travel",
    "topics": [
     "phasors"
-   ]
+   ],
+   "equation": "\\lambda=\\frac{u_p}{f}=\\frac{2\\pi}{\\beta}",
+   "figure": "wavelength"
   },
   {
    "term": "Traveling wave",
@@ -130,7 +143,9 @@
    "widget": "travel",
    "topics": [
     "phasors"
-   ]
+   ],
+   "equation": "y(z,t)=A\\cos(\\omega t-\\beta z+\\phi_0),\\qquad u_p=\\frac{\\omega}{\\beta}=f\\lambda",
+   "figure": "travel"
   },
   {
    "term": "Euler's identity",
@@ -140,7 +155,9 @@
    "widget": "phasor",
    "topics": [
     "phasors"
-   ]
+   ],
+   "equation": "e^{j\\theta}=\\cos\\theta+j\\sin\\theta",
+   "figure": "polar"
   },
   {
    "term": "Polar form",
@@ -150,7 +167,9 @@
    "widget": "phasor",
    "topics": [
     "phasors"
-   ]
+   ],
+   "equation": "z=x+jy=|z|e^{j\\theta},\\qquad|z|=\\sqrt{x^2+y^2},\\quad\\theta=\\operatorname{atan2}(y,x)",
+   "figure": "polar"
   },
   {
    "term": "Sinusoidal steady state",
@@ -160,7 +179,8 @@
    "widget": "phasor",
    "topics": [
     "phasors"
-   ]
+   ],
+   "equation": "v(t)=V_m\\cos(\\omega t+\\phi)=\\mathrm{Re}\\{\\tilde Ve^{j\\omega t}\\},\\qquad\\frac{d}{dt}\\to j\\omega"
   },
   {
    "term": "Electromagnetic spectrum",
@@ -170,7 +190,8 @@
    "widget": null,
    "topics": [
     "phasors"
-   ]
+   ],
+   "equation": "c=f\\lambda=3\\times10^8\\ \\mathrm{m/s}"
   }
  ]
 }

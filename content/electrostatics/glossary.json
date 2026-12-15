@@ -1,6 +1,6 @@
 {
  "unit": "Electrostatics",
- "format": "Text with inline TeX in $...$ and display TeX in $$...$$. Glossary symbol and units fields are TeX without delimiters.",
+ "format": "Text with inline TeX in $...$ and display TeX in $$...$$. Glossary symbol, units and equation fields are TeX without delimiters; figure names a diagram in tools/glossary_figs.py.",
  "terms": [
   {
    "term": "Coulomb's law",
@@ -10,7 +10,9 @@
    "widget": "charges",
    "topics": [
     "electrostatics"
-   ]
+   ],
+   "equation": "\\mathbf{F}_{21}=\\frac{q_1q_2}{4\\pi\\varepsilon_0R_{12}^2}\\,\\hat{\\mathbf{R}}_{12}",
+   "figure": "coulomb"
   },
   {
    "term": "Point charge",
@@ -20,7 +22,9 @@
    "widget": "charges",
    "topics": [
     "electrostatics"
-   ]
+   ],
+   "equation": "\\mathbf{E}=\\frac{Q}{4\\pi\\varepsilon R^2}\\,\\hat{\\mathbf{R}},\\qquad V=\\frac{Q}{4\\pi\\varepsilon R}",
+   "figure": "radial"
   },
   {
    "term": "Line charge density",
@@ -30,7 +34,8 @@
    "widget": "gauss",
    "topics": [
     "electrostatics"
-   ]
+   ],
+   "equation": "\\rho_\\ell=\\frac{dQ}{d\\ell}\\ [\\mathrm{C/m}],\\qquad\\mathbf{E}_{\\text{infinite line}}=\\hat{\\mathbf{r}}\\frac{\\rho_\\ell}{2\\pi\\varepsilon r}"
   },
   {
    "term": "Surface charge density",
@@ -40,7 +45,8 @@
    "widget": "gauss",
    "topics": [
     "electrostatics"
-   ]
+   ],
+   "equation": "\\rho_s=\\frac{dQ}{ds}\\ [\\mathrm{C/m^2}],\\qquad\\mathbf{E}_{\\text{infinite sheet}}=\\hat{\\mathbf{z}}\\frac{\\rho_s}{2\\varepsilon}"
   },
   {
    "term": "Volume charge density",
@@ -50,7 +56,8 @@
    "widget": "gauss",
    "topics": [
     "electrostatics"
-   ]
+   ],
+   "equation": "\\rho_v=\\frac{dQ}{dv}\\ [\\mathrm{C/m^3}],\\qquad Q=\\int_V\\rho_v\\,dv"
   },
   {
    "term": "Superposition",
@@ -60,7 +67,8 @@
    "widget": "charges",
    "topics": [
     "electrostatics"
-   ]
+   ],
+   "equation": "\\mathbf{E}=\\sum_i\\frac{q_i(\\mathbf{R}-\\mathbf{R}_i)}{4\\pi\\varepsilon|\\mathbf{R}-\\mathbf{R}_i|^3}"
   },
   {
    "term": "Gauss's law",
@@ -70,7 +78,9 @@
    "widget": "gauss",
    "topics": [
     "electrostatics"
-   ]
+   ],
+   "equation": "\\oint_S\\mathbf{D}\\cdot d\\mathbf{s}=Q_{\\mathrm{enc}},\\qquad\\nabla\\cdot\\mathbf{D}=\\rho_v",
+   "figure": "gauss"
   },
   {
    "term": "Gaussian surface",
@@ -80,7 +90,9 @@
    "widget": "gauss",
    "topics": [
     "electrostatics"
-   ]
+   ],
+   "equation": "D_R\\cdot4\\pi R^2=Q\\ \\Rightarrow\\ \\mathbf{D}=\\hat{\\mathbf{R}}\\frac{Q}{4\\pi R^2}",
+   "figure": "gauss"
   },
   {
    "term": "Electric potential",
@@ -90,7 +102,8 @@
    "widget": "charges",
    "topics": [
     "electrostatics"
-   ]
+   ],
+   "equation": "V(P)=-\\int_\\infty^P\\mathbf{E}\\cdot d\\mathbf{l},\\qquad\\mathbf{E}=-\\nabla V"
   },
   {
    "term": "Equipotential surface",
@@ -100,7 +113,9 @@
    "widget": "charges",
    "topics": [
     "electrostatics"
-   ]
+   ],
+   "equation": "V(x,y,z)=\\text{const},\\qquad\\mathbf{E}\\perp\\text{surface}",
+   "figure": "equip"
   },
   {
    "term": "Electric field line",
@@ -110,7 +125,9 @@
    "widget": "charges",
    "topics": [
     "electrostatics"
-   ]
+   ],
+   "equation": "\\frac{dx}{E_x}=\\frac{dy}{E_y}=\\frac{dz}{E_z}",
+   "figure": "dipolefield"
   },
   {
    "term": "Electric dipole",
@@ -120,17 +137,20 @@
    "widget": "charges",
    "topics": [
     "electrostatics"
-   ]
+   ],
+   "equation": "V=\\frac{\\mathbf{p}\\cdot\\hat{\\mathbf{R}}}{4\\pi\\varepsilon_0R^2}=\\frac{p\\cos\\theta}{4\\pi\\varepsilon_0R^2},\\qquad\\mathbf{E}=\\frac{p}{4\\pi\\varepsilon_0R^3}\\left(\\hat{\\mathbf{R}}\\,2\\cos\\theta+\\hat{\\boldsymbol{\\theta}}\\sin\\theta\\right)",
+   "figure": "dipolefield"
   },
   {
    "term": "Poisson's equation",
    "symbol": "",
    "units": "",
-   "definition": "$\\nabla^2V=-\\rho_v/\\varepsilon$. Reduces to Laplace's equation, $\\nabla^2V=0$, where there is no charge.",
+   "definition": "Relates the potential to the charge density that creates it. Reduces to Laplace's equation where there is no charge.",
    "widget": null,
    "topics": [
     "electrostatics"
-   ]
+   ],
+   "equation": "\\nabla^2V=-\\frac{\\rho_v}{\\varepsilon},\\qquad\\nabla^2V=0\\ \\text{(Laplace)}"
   },
   {
    "term": "Conductor",
@@ -140,7 +160,8 @@
    "widget": null,
    "topics": [
     "electrostatics"
-   ]
+   ],
+   "equation": "\\mathbf{E}_{\\text{inside}}=0,\\qquad V=\\text{const},\\qquad D_n=\\rho_s\\ \\text{at the surface}"
   },
   {
    "term": "Dielectric",
@@ -150,17 +171,20 @@
    "widget": "boundary",
    "topics": [
     "electrostatics"
-   ]
+   ],
+   "equation": "\\mathbf{D}=\\varepsilon_0\\mathbf{E}+\\mathbf{P}=\\varepsilon_0(1+\\chi_e)\\mathbf{E}=\\varepsilon_r\\varepsilon_0\\mathbf{E}",
+   "figure": "capdiel"
   },
   {
    "term": "Polarization",
    "symbol": "\\mathbf{P}",
    "units": "\\mathrm{C/m^2}",
-   "definition": "Dipole moment per unit volume in a dielectric: $\\mathbf{D}=\\varepsilon_0\\mathbf{E}+\\mathbf{P}$.",
+   "definition": "Dipole moment per unit volume in a dielectric.",
    "widget": "boundary",
    "topics": [
     "electrostatics"
-   ]
+   ],
+   "equation": "\\mathbf{P}=\\varepsilon_0\\chi_e\\mathbf{E},\\qquad\\mathbf{D}=\\varepsilon_0\\mathbf{E}+\\mathbf{P}"
   },
   {
    "term": "Dielectric strength",
@@ -170,7 +194,8 @@
    "widget": "capacitor",
    "topics": [
     "electrostatics"
-   ]
+   ],
+   "equation": "E<E_{ds},\\qquad E_{ds,\\text{air}}\\approx3\\ \\mathrm{MV/m}"
   },
   {
    "term": "Electrostatic boundary conditions",
@@ -180,7 +205,9 @@
    "widget": "boundary",
    "topics": [
     "electrostatics"
-   ]
+   ],
+   "equation": "E_{1t}=E_{2t},\\qquad\\hat{\\mathbf{n}}_2\\cdot(\\mathbf{D}_1-\\mathbf{D}_2)=\\rho_s",
+   "figure": "ebound"
   },
   {
    "term": "Capacitance",
@@ -190,7 +217,9 @@
    "widget": "capacitor",
    "topics": [
     "electrostatics"
-   ]
+   ],
+   "equation": "C=\\frac{Q}{V}=\\frac{\\oint\\varepsilon\\mathbf{E}\\cdot d\\mathbf{s}}{-\\int\\mathbf{E}\\cdot d\\mathbf{l}},\\qquad C_{\\text{parallel plate}}=\\frac{\\varepsilon A}{d}",
+   "figure": "capacitor"
   },
   {
    "term": "Electrostatic energy",
@@ -200,7 +229,8 @@
    "widget": "capacitor",
    "topics": [
     "electrostatics"
-   ]
+   ],
+   "equation": "W_e=\\frac12\\int_V\\varepsilon E^2\\,dv=\\frac12CV^2"
   },
   {
    "term": "Image method",
@@ -210,7 +240,9 @@
    "widget": "charges",
    "topics": [
     "electrostatics"
-   ]
+   ],
+   "equation": "\\begin{aligned}&Q\\ \\text{at}\\ z=h\\ \\text{above ground}\\\\\\to\\ &Q\\ \\text{at}\\ z=h\\ \\text{and}\\ -Q\\ \\text{at}\\ z=-h\\end{aligned}",
+   "figure": "image"
   }
  ]
 }

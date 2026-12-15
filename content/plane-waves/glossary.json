@@ -1,6 +1,6 @@
 {
  "unit": "Plane waves",
- "format": "Text with inline TeX in $...$ and display TeX in $$...$$. Glossary symbol and units fields are TeX without delimiters.",
+ "format": "Text with inline TeX in $...$ and display TeX in $$...$$. Glossary symbol, units and equation fields are TeX without delimiters; figure names a diagram in tools/glossary_figs.py.",
  "terms": [
   {
    "term": "Uniform plane wave",
@@ -10,7 +10,9 @@
    "widget": "planewave",
    "topics": [
     "plane-waves"
-   ]
+   ],
+   "equation": "\\tilde{\\mathbf{E}}(z)=\\hat{\\mathbf{x}}E_0e^{-jkz},\\qquad\\tilde{\\mathbf{H}}=\\frac{1}{\\eta}\\hat{\\mathbf{k}}\\times\\tilde{\\mathbf{E}}",
+   "figure": "tem"
   },
   {
    "term": "TEM wave",
@@ -20,7 +22,9 @@
    "widget": "planewave",
    "topics": [
     "plane-waves"
-   ]
+   ],
+   "equation": "\\mathbf{E}\\perp\\mathbf{H}\\perp\\hat{\\mathbf{k}},\\qquad\\tilde{\\mathbf{H}}=\\frac{1}{\\eta}\\hat{\\mathbf{k}}\\times\\tilde{\\mathbf{E}}",
+   "figure": "tem"
   },
   {
    "term": "Wavenumber",
@@ -30,7 +34,8 @@
    "widget": "planewave",
    "topics": [
     "plane-waves"
-   ]
+   ],
+   "equation": "k=\\omega\\sqrt{\\mu\\varepsilon}=\\frac{2\\pi}{\\lambda}=\\frac{\\omega}{u_p}"
   },
   {
    "term": "Intrinsic impedance",
@@ -40,7 +45,8 @@
    "widget": "planewave",
    "topics": [
     "plane-waves"
-   ]
+   ],
+   "equation": "\\eta=\\frac{E}{H}=\\sqrt{\\frac{\\mu}{\\varepsilon}},\\qquad\\eta_0=\\sqrt{\\frac{\\mu_0}{\\varepsilon_0}}\\approx377\\ \\Omega"
   },
   {
    "term": "Propagation constant",
@@ -50,17 +56,20 @@
    "widget": "planewave",
    "topics": [
     "plane-waves"
-   ]
+   ],
+   "equation": "\\gamma=\\alpha+j\\beta=j\\omega\\sqrt{\\mu\\varepsilon_c},\\qquad\\varepsilon_c=\\varepsilon-j\\frac{\\sigma}{\\omega}"
   },
   {
    "term": "Attenuation constant",
    "symbol": "\\alpha",
    "units": "\\mathrm{Np/m}",
-   "definition": "Rate at which the field amplitude decays, $e^{-\\alpha z}$.",
+   "definition": "Rate at which the field amplitude decays.",
    "widget": "planewave",
    "topics": [
     "plane-waves"
-   ]
+   ],
+   "equation": "|\\mathbf{E}(z)|=E_0e^{-\\alpha z}\\qquad\\alpha\\approx\\frac{\\sigma}{2}\\sqrt{\\frac{\\mu}{\\varepsilon}}\\ \\text{(low loss)}\\qquad\\alpha\\approx\\sqrt{\\pi f\\mu\\sigma}\\ \\text{(good conductor)}",
+   "figure": "skin"
   },
   {
    "term": "Phase constant",
@@ -70,7 +79,8 @@
    "widget": "planewave",
    "topics": [
     "plane-waves"
-   ]
+   ],
+   "equation": "\\beta=\\frac{2\\pi}{\\lambda}=\\frac{\\omega}{u_p}"
   },
   {
    "term": "Skin depth",
@@ -80,7 +90,9 @@
    "widget": "skindepth",
    "topics": [
     "plane-waves"
-   ]
+   ],
+   "equation": "\\delta_s=\\frac{1}{\\alpha}\\approx\\frac{1}{\\sqrt{\\pi f\\mu\\sigma}}",
+   "figure": "skin"
   },
   {
    "term": "Surface resistance",
@@ -90,7 +102,8 @@
    "widget": "skindepth",
    "topics": [
     "plane-waves"
-   ]
+   ],
+   "equation": "R_s=\\frac{1}{\\sigma\\delta_s}=\\sqrt{\\frac{\\pi f\\mu}{\\sigma}}\\quad[\\Omega]"
   },
   {
    "term": "Poynting vector",
@@ -100,7 +113,9 @@
    "widget": "planewave",
    "topics": [
     "plane-waves"
-   ]
+   ],
+   "equation": "\\mathbf{S}=\\mathbf{E}\\times\\mathbf{H},\\qquad\\mathbf{S}_{\\mathrm{av}}=\\tfrac12\\mathrm{Re}\\{\\tilde{\\mathbf{E}}\\times\\tilde{\\mathbf{H}}^*\\}=\\hat{\\mathbf{k}}\\frac{|E_0|^2}{2\\eta}\\ \\text{(lossless)}",
+   "figure": "tem"
   },
   {
    "term": "Neper",
@@ -110,7 +125,8 @@
    "widget": "planewave",
    "topics": [
     "plane-waves"
-   ]
+   ],
+   "equation": "\\text{loss in Np}=\\alpha z,\\qquad1\\ \\mathrm{Np}=20\\log_{10}e\\ \\mathrm{dB}=8.686\\ \\mathrm{dB}"
   },
   {
    "term": "Dispersion",
@@ -120,7 +136,8 @@
    "widget": null,
    "topics": [
     "plane-waves"
-   ]
+   ],
+   "equation": "u_p=\\frac{\\omega}{\\beta(\\omega)}\\ne\\text{const}"
   },
   {
    "term": "Good conductor (waves)",
@@ -130,7 +147,8 @@
    "widget": "skindepth",
    "topics": [
     "plane-waves"
-   ]
+   ],
+   "equation": "\\alpha=\\beta\\approx\\sqrt{\\pi f\\mu\\sigma},\\qquad\\eta_c\\approx(1+j)\\frac{\\alpha}{\\sigma}"
   },
   {
    "term": "Low-loss dielectric (waves)",
@@ -140,7 +158,8 @@
    "widget": "planewave",
    "topics": [
     "plane-waves"
-   ]
+   ],
+   "equation": "\\alpha\\approx\\frac{\\sigma}{2}\\sqrt{\\frac{\\mu}{\\varepsilon}},\\qquad\\beta\\approx\\omega\\sqrt{\\mu\\varepsilon},\\qquad\\eta_c\\approx\\sqrt{\\frac{\\mu}{\\varepsilon}}"
   }
  ]
 }

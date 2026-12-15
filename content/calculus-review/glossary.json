@@ -1,6 +1,6 @@
 {
  "unit": "Calculus review",
- "format": "Text with inline TeX in $...$ and display TeX in $$...$$. Glossary symbol and units fields are TeX without delimiters.",
+ "format": "Text with inline TeX in $...$ and display TeX in $$...$$. Glossary symbol, units and equation fields are TeX without delimiters; figure names a diagram in tools/glossary_figs.py.",
  "terms": [
   {
    "term": "Derivative",
@@ -10,7 +10,9 @@
    "widget": "calcviz",
    "topics": [
     "calculus"
-   ]
+   ],
+   "equation": "f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}",
+   "figure": "tangent"
   },
   {
    "term": "Partial derivative",
@@ -20,27 +22,30 @@
    "widget": "partials",
    "topics": [
     "calculus"
-   ]
+   ],
+   "equation": "\\frac{\\partial f}{\\partial x}=\\lim_{h\\to0}\\frac{f(x+h,y)-f(x,y)}{h}"
   },
   {
    "term": "Chain rule",
    "symbol": "",
    "units": "",
-   "definition": "$\\frac{d}{dx}f(g(x))=f'(g(x))\\,g'(x)$.",
+   "definition": "How to differentiate a function of a function: the derivative of the outside, evaluated at the inside, times the derivative of the inside.",
    "widget": null,
    "topics": [
     "calculus"
-   ]
+   ],
+   "equation": "\\frac{d}{dx}f\\big(g(x)\\big)=f'\\big(g(x)\\big)\\,g'(x)"
   },
   {
    "term": "Product rule",
    "symbol": "",
    "units": "",
-   "definition": "$(fg)'=f'g+fg'$.",
+   "definition": "How to differentiate a product of two functions.",
    "widget": null,
    "topics": [
     "calculus"
-   ]
+   ],
+   "equation": "(fg)'=f'g+fg'"
   },
   {
    "term": "Antiderivative",
@@ -50,17 +55,21 @@
    "widget": "calcviz",
    "topics": [
     "calculus"
-   ]
+   ],
+   "equation": "F'(x)=f(x)",
+   "figure": "family"
   },
   {
    "term": "Indefinite integral",
    "symbol": "\\int f\\,dx",
    "units": "",
-   "definition": "The family of all antiderivatives, $F(x)+C$.",
+   "definition": "The family of all antiderivatives.",
    "widget": "calcviz",
    "topics": [
     "calculus"
-   ]
+   ],
+   "equation": "\\int f(x)\\,dx=F(x)+C",
+   "figure": "family"
   },
   {
    "term": "Partial fractions",
@@ -70,7 +79,8 @@
    "widget": null,
    "topics": [
     "calculus"
-   ]
+   ],
+   "equation": "\\frac{1}{x^2-1}=\\frac12\\left(\\frac{1}{x-1}-\\frac{1}{x+1}\\right)"
   },
   {
    "term": "Definite integral",
@@ -80,7 +90,9 @@
    "widget": "calcviz",
    "topics": [
     "calculus"
-   ]
+   ],
+   "equation": "\\int_a^bf(x)\\,dx=F(b)-F(a)",
+   "figure": "area"
   },
   {
    "term": "Riemann sum",
@@ -90,17 +102,20 @@
    "widget": "calcviz",
    "topics": [
     "calculus"
-   ]
+   ],
+   "equation": "\\int_a^bf(x)\\,dx=\\lim_{n\\to\\infty}\\sum_{i=1}^nf(x_i)\\,\\Delta x,\\qquad\\Delta x=\\frac{b-a}{n}",
+   "figure": "riemann"
   },
   {
    "term": "Integration by parts",
    "symbol": "",
    "units": "",
-   "definition": "$\\int u\\,dv=uv-\\int v\\,du$: trades one integral for an easier one.",
+   "definition": "Trades one integral for an easier one. Pick $u$ by LIATE: logs, inverse trig, algebraic, trig, exponential.",
    "widget": null,
    "topics": [
     "calculus"
-   ]
+   ],
+   "equation": "\\int u\\,dv=uv-\\int v\\,du"
   },
   {
    "term": "Substitution",
@@ -110,7 +125,8 @@
    "widget": null,
    "topics": [
     "calculus"
-   ]
+   ],
+   "equation": "\\int f\\big(g(x)\\big)g'(x)\\,dx=\\int f(u)\\,du,\\qquad u=g(x)"
   },
   {
    "term": "Gradient",
@@ -120,7 +136,9 @@
    "widget": "partials",
    "topics": [
     "calculus"
-   ]
+   ],
+   "equation": "\\nabla f=\\hat{\\mathbf{x}}\\frac{\\partial f}{\\partial x}+\\hat{\\mathbf{y}}\\frac{\\partial f}{\\partial y}+\\hat{\\mathbf{z}}\\frac{\\partial f}{\\partial z}",
+   "figure": "gradient"
   },
   {
    "term": "Total differential",
@@ -130,7 +148,8 @@
    "widget": "partials",
    "topics": [
     "calculus"
-   ]
+   ],
+   "equation": "df=\\frac{\\partial f}{\\partial x}dx+\\frac{\\partial f}{\\partial y}dy+\\frac{\\partial f}{\\partial z}dz"
   },
   {
    "term": "Jacobian",
@@ -140,7 +159,8 @@
    "widget": null,
    "topics": [
     "calculus"
-   ]
+   ],
+   "equation": "dx\\,dy=r\\,dr\\,d\\phi,\\qquad dx\\,dy\\,dz=R^2\\sin\\theta\\,dR\\,d\\theta\\,d\\phi"
   },
   {
    "term": "Taylor series",
@@ -150,7 +170,8 @@
    "widget": null,
    "topics": [
     "calculus"
-   ]
+   ],
+   "equation": "\\begin{aligned}f(x)=f(a)&+f'(a)(x-a)\\\\&+\\tfrac12f''(a)(x-a)^2+\\cdots\\end{aligned}"
   }
  ]
 }

@@ -80,8 +80,28 @@ def roman(o):
     return o
 
 # ---- writing one content unit (used by the make_<topic>.py generators) ----
-FMT_CARDS="Text with inline TeX in $...$ and display TeX in $$...$$. Glossary symbol and units fields are TeX without delimiters."
+FMT_CARDS="Text with inline TeX in $...$ and display TeX in $$...$$. Glossary symbol, units and equation fields are TeX without delimiters; figure names a diagram in tools/glossary_figs.py."
 FMT_PROBLEMS="Text with inline TeX in $...$ and display TeX in $$...$$. Answer label and value fields are TeX without delimiters."
+def gloss(folder,x):
+    """Adds the display equation and diagram for a glossary term (tools/glossary_extra.py).
+    A display equation written at the end of a definition moves to the equation field."""
+    import glossary_extra as GX, re
+    x=dict(x); a=x["term"]
+    x["definition"]=GX.lookup(GX.DEF,folder,a) or x["definition"]
+    eq=GX.lookup(GX.EQ,folder,a)
+    m=re.search(r"\$\$(.+?)\$\$\s*$",x["definition"],re.S)
+    if m and not eq:
+        eq=m.group(1); d=x["definition"][:m.start()].rstrip().rstrip(":")
+        x["definition"]=d if d[-1:] in ".?!" else d+"."
+    if eq:
+        x["equation"]=eq
+        # drop a trailing inline copy of the same equation (": $...$.")
+        n=lambda t:re.sub(r"\\[,;!]|\\dfrac|\\frac|\s|[{}]","",t).replace("dV","dv")
+        m=re.search(r"[:,]\s*\$([^$]+)\$\.?$",x["definition"])
+        if m and n(m.group(1)) in n(eq) and not x["definition"][:m.start()].endswith("$"): x["definition"]=x["definition"][:m.start()].rstrip()+"."
+    fg=GX.lookup(GX.FIG,folder,a)
+    if fg: x["figure"]=fg
+    return x
 def write_unit(folder,unit,cards,terms,problems):
     """cards: (front, back, kind, topics); terms: (term, symbol, units, definition, widget, topics);
     problems: dicts with a topics list. Ids are numbered per primary topic."""
@@ -92,7 +112,7 @@ def write_unit(folder,unit,cards,terms,problems):
     def nid(prefix,t):
         n[(prefix,t)]=n.get((prefix,t),0)+1; return f"{prefix}{t}-{n[(prefix,t)]:02d}"
     C=[{"id":nid("card-",t[0]),"front":f,"back":b,"kind":k,"topics":t} for f,b,k,t in cards]
-    T=[{"term":a,"symbol":s,"units":u,"definition":d,"widget":w,"topics":t} for a,s,u,d,w,t in terms]
+    T=[gloss(folder,{"term":a,"symbol":s,"units":u,"definition":d,"widget":w,"topics":t}) for a,s,u,d,w,t in terms]
     P=[]
     for p in problems:
         p=dict(p); p.setdefault("widget",None); t=p.pop("topics"); p["id"]=nid("",t[0]); p["topics"]=t

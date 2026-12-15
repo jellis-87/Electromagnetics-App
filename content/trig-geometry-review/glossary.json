@@ -1,6 +1,6 @@
 {
  "unit": "Trigonometry and geometry review",
- "format": "Text with inline TeX in $...$ and display TeX in $$...$$. Glossary symbol and units fields are TeX without delimiters.",
+ "format": "Text with inline TeX in $...$ and display TeX in $$...$$. Glossary symbol, units and equation fields are TeX without delimiters; figure names a diagram in tools/glossary_figs.py.",
  "terms": [
   {
    "term": "Radian",
@@ -10,7 +10,9 @@
    "widget": "unitcircle",
    "topics": [
     "trig"
-   ]
+   ],
+   "equation": "\\theta=\\frac{s}{r},\\qquad 2\\pi\\ \\text{rad}=360^\\circ,\\qquad 1\\ \\text{rad}\\approx57.3^\\circ",
+   "figure": "radian"
   },
   {
    "term": "Unit circle",
@@ -20,7 +22,9 @@
    "widget": "unitcircle",
    "topics": [
     "trig"
-   ]
+   ],
+   "equation": "x=\\cos\\theta,\\quad y=\\sin\\theta,\\quad x^2+y^2=1",
+   "figure": "unitcircle"
   },
   {
    "term": "Reference angle",
@@ -30,7 +34,9 @@
    "widget": "unitcircle",
    "topics": [
     "trig"
-   ]
+   ],
+   "equation": "\\theta_{\\text{ref}}=\\begin{cases}\\theta & \\text{QI}\\\\ 180^\\circ-\\theta & \\text{QII}\\\\ \\theta-180^\\circ & \\text{QIII}\\\\ 360^\\circ-\\theta & \\text{QIV}\\end{cases}",
+   "figure": "refangle"
   },
   {
    "term": "Hypotenuse",
@@ -40,27 +46,33 @@
    "widget": "triangle",
    "topics": [
     "trig"
-   ]
+   ],
+   "equation": "c=\\sqrt{a^2+b^2},\\qquad\\sin\\theta=\\frac{\\text{opp}}{c},\\quad\\cos\\theta=\\frac{\\text{adj}}{c}",
+   "figure": "righttri"
   },
   {
    "term": "Law of cosines",
    "symbol": "",
    "units": "",
-   "definition": "$c^2=a^2+b^2-2ab\\cos C$, for any triangle.",
+   "definition": "Relates the three sides of any triangle to one of its angles. With $C=90^\\circ$ it reduces to Pythagoras.",
    "widget": "triangle",
    "topics": [
     "trig"
-   ]
+   ],
+   "equation": "c^2=a^2+b^2-2ab\\cos C",
+   "figure": "triangle"
   },
   {
    "term": "Law of sines",
    "symbol": "",
    "units": "",
-   "definition": "$a/\\sin A=b/\\sin B=c/\\sin C$, for any triangle.",
+   "definition": "In any triangle, each side is proportional to the sine of the opposite angle.",
    "widget": "triangle",
    "topics": [
     "trig"
-   ]
+   ],
+   "equation": "\\frac{a}{\\sin A}=\\frac{b}{\\sin B}=\\frac{c}{\\sin C}",
+   "figure": "triangle"
   },
   {
    "term": "atan2",
@@ -70,7 +82,9 @@
    "widget": "unitcircle",
    "topics": [
     "trig"
-   ]
+   ],
+   "equation": "\\theta=\\tan^{-1}\\frac{y}{x}\\ \\ (x>0)\\qquad\\theta=\\tan^{-1}\\frac{y}{x}\\pm180^\\circ\\ \\ (x<0)",
+   "figure": "atan2"
   },
   {
    "term": "Phase shift",
@@ -80,7 +94,9 @@
    "widget": "unitcircle",
    "topics": [
     "trig"
-   ]
+   ],
+   "equation": "\\cos(\\omega t+\\phi)=\\cos\\!\\big(\\omega(t+\\phi/\\omega)\\big),\\qquad\\Delta t=\\frac{\\phi}{\\omega}",
+   "figure": "phaseshift"
   },
   {
    "term": "Arc length",
@@ -90,7 +106,9 @@
    "widget": null,
    "topics": [
     "trig"
-   ]
+   ],
+   "equation": "s=r\\theta,\\qquad A_{\\text{sector}}=\\tfrac12r^2\\theta",
+   "figure": "radian"
   },
   {
    "term": "Solid angle",
@@ -100,7 +118,9 @@
    "widget": null,
    "topics": [
     "trig"
-   ]
+   ],
+   "equation": "\\Omega=\\frac{A}{R^2}=\\iint\\sin\\theta\\,d\\theta\\,d\\phi,\\qquad\\Omega_{\\text{sphere}}=4\\pi\\ \\text{sr}",
+   "figure": "solidangle"
   },
   {
    "term": "Steradian",
@@ -110,7 +130,9 @@
    "widget": null,
    "topics": [
     "trig"
-   ]
+   ],
+   "equation": "1\\ \\text{sr}:\\ A=R^2\\ \\text{on a sphere of radius }R",
+   "figure": "solidangle"
   },
   {
    "term": "Hyperbolic functions",
@@ -120,7 +142,8 @@
    "widget": null,
    "topics": [
     "trig"
-   ]
+   ],
+   "equation": "\\cosh x=\\frac{e^x+e^{-x}}{2}\\qquad\\sinh x=\\frac{e^x-e^{-x}}{2}\\qquad\\tanh x=\\frac{\\sinh x}{\\cosh x}"
   },
   {
    "term": "Similar triangles",
@@ -130,7 +153,9 @@
    "widget": "triangle",
    "topics": [
     "trig"
-   ]
+   ],
+   "equation": "\\frac{a}{a'}=\\frac{b}{b'}=\\frac{c}{c'}",
+   "figure": "similar"
   },
   {
    "term": "Complementary angles",
@@ -140,7 +165,9 @@
    "widget": "unitcircle",
    "topics": [
     "trig"
-   ]
+   ],
+   "equation": "\\alpha+\\beta=90^\\circ,\\qquad\\sin\\alpha=\\cos\\beta",
+   "figure": "righttri"
   }
  ]
 }

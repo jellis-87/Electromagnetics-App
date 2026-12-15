@@ -1,6 +1,6 @@
 {
  "unit": "Vector calculus",
- "format": "Text with inline TeX in $...$ and display TeX in $$...$$. Glossary symbol and units fields are TeX without delimiters.",
+ "format": "Text with inline TeX in $...$ and display TeX in $$...$$. Glossary symbol, units and equation fields are TeX without delimiters; figure names a diagram in tools/glossary_figs.py.",
  "terms": [
   {
    "term": "Unit vector",
@@ -10,17 +10,21 @@
    "widget": "coords",
    "topics": [
     "vectors"
-   ]
+   ],
+   "equation": "\\hat{\\mathbf{a}}=\\frac{\\mathbf{A}}{|\\mathbf{A}|},\\qquad|\\hat{\\mathbf{a}}|=1",
+   "figure": "unitvec"
   },
   {
    "term": "Position vector",
    "symbol": "\\mathbf{R}",
    "units": "\\mathrm{m}",
-   "definition": "The vector from the origin to a point: $\\mathbf{R}=\\hat{\\mathbf{x}}x+\\hat{\\mathbf{y}}y+\\hat{\\mathbf{z}}z$.",
+   "definition": "The vector from the origin to a point.",
    "widget": "coords",
    "topics": [
     "vectors"
-   ]
+   ],
+   "equation": "\\mathbf{R}=\\hat{\\mathbf{x}}x+\\hat{\\mathbf{y}}y+\\hat{\\mathbf{z}}z,\\qquad|\\mathbf{R}|=\\sqrt{x^2+y^2+z^2}",
+   "figure": "posvec"
   },
   {
    "term": "Distance vector",
@@ -30,7 +34,9 @@
    "widget": "coords",
    "topics": [
     "vectors"
-   ]
+   ],
+   "equation": "\\mathbf{R}_{12}=\\mathbf{R}_2-\\mathbf{R}_1,\\qquad\\hat{\\mathbf{R}}_{12}=\\frac{\\mathbf{R}_{12}}{|\\mathbf{R}_{12}|}",
+   "figure": "distvec"
   },
   {
    "term": "Dot product",
@@ -40,7 +46,9 @@
    "widget": null,
    "topics": [
     "vectors"
-   ]
+   ],
+   "equation": "\\mathbf{A}\\cdot\\mathbf{B}=|\\mathbf{A}||\\mathbf{B}|\\cos\\theta\\qquad\\mathbf{A}\\cdot\\mathbf{B}=A_xB_x+A_yB_y+A_zB_z",
+   "figure": "dot"
   },
   {
    "term": "Cross product",
@@ -50,7 +58,9 @@
    "widget": null,
    "topics": [
     "vectors"
-   ]
+   ],
+   "equation": "\\mathbf{A}\\times\\mathbf{B}=\\begin{vmatrix}\\hat{\\mathbf{x}}&\\hat{\\mathbf{y}}&\\hat{\\mathbf{z}}\\\\A_x&A_y&A_z\\\\B_x&B_y&B_z\\end{vmatrix},\\qquad|\\mathbf{A}\\times\\mathbf{B}|=|\\mathbf{A}||\\mathbf{B}|\\sin\\theta",
+   "figure": "cross"
   },
   {
    "term": "Cartesian coordinates",
@@ -60,7 +70,9 @@
    "widget": "coords",
    "topics": [
     "vectors"
-   ]
+   ],
+   "equation": "\\mathbf{A}=\\hat{\\mathbf{x}}A_x+\\hat{\\mathbf{y}}A_y+\\hat{\\mathbf{z}}A_z",
+   "figure": "cart"
   },
   {
    "term": "Cylindrical coordinates",
@@ -70,7 +82,9 @@
    "widget": "coords",
    "topics": [
     "vectors"
-   ]
+   ],
+   "equation": "x=r\\cos\\phi,\\quad y=r\\sin\\phi,\\quad z=z;\\qquad r=\\sqrt{x^2+y^2},\\quad\\phi=\\operatorname{atan2}(y,x)",
+   "figure": "cyl"
   },
   {
    "term": "Spherical coordinates",
@@ -80,7 +94,9 @@
    "widget": "coords",
    "topics": [
     "vectors"
-   ]
+   ],
+   "equation": "x=R\\sin\\theta\\cos\\phi\\qquad y=R\\sin\\theta\\sin\\phi\\qquad z=R\\cos\\theta",
+   "figure": "sph"
   },
   {
    "term": "Differential length",
@@ -90,7 +106,9 @@
    "widget": "diffel",
    "topics": [
     "vectors"
-   ]
+   ],
+   "equation": "d\\mathbf{l}=\\hat{\\mathbf{x}}\\,dx+\\hat{\\mathbf{y}}\\,dy+\\hat{\\mathbf{z}}\\,dz\\qquad d\\mathbf{l}=\\hat{\\mathbf{r}}\\,dr+\\hat{\\boldsymbol{\\phi}}\\,r\\,d\\phi+\\hat{\\mathbf{z}}\\,dz\\qquad d\\mathbf{l}=\\hat{\\mathbf{R}}\\,dR+\\hat{\\boldsymbol{\\theta}}\\,R\\,d\\theta+\\hat{\\boldsymbol{\\phi}}\\,R\\sin\\theta\\,d\\phi",
+   "figure": "dvol"
   },
   {
    "term": "Differential surface",
@@ -100,7 +118,9 @@
    "widget": "diffel",
    "topics": [
     "vectors"
-   ]
+   ],
+   "equation": "d\\mathbf{s}_z=\\hat{\\mathbf{z}}\\,dx\\,dy,\\qquad d\\mathbf{s}_r=\\hat{\\mathbf{r}}\\,r\\,d\\phi\\,dz,\\qquad d\\mathbf{s}_R=\\hat{\\mathbf{R}}\\,R^2\\sin\\theta\\,d\\theta\\,d\\phi",
+   "figure": "dvol"
   },
   {
    "term": "Differential volume",
@@ -110,7 +130,9 @@
    "widget": "diffel",
    "topics": [
     "vectors"
-   ]
+   ],
+   "equation": "dv=dx\\,dy\\,dz\\qquad dv=r\\,dr\\,d\\phi\\,dz\\qquad dv=R^2\\sin\\theta\\,dR\\,d\\theta\\,d\\phi",
+   "figure": "dvol"
   },
   {
    "term": "Line integral",
@@ -120,7 +142,8 @@
    "widget": null,
    "topics": [
     "vectors"
-   ]
+   ],
+   "equation": "\\int_C\\mathbf{A}\\cdot d\\mathbf{l},\\qquad\\oint_C\\mathbf{A}\\cdot d\\mathbf{l}\\ \\text{(circulation)}"
   },
   {
    "term": "Flux",
@@ -130,7 +153,9 @@
    "widget": "divcurl",
    "topics": [
     "vectors"
-   ]
+   ],
+   "equation": "\\Psi=\\int_S\\mathbf{A}\\cdot d\\mathbf{s}=\\int_S\\mathbf{A}\\cdot\\hat{\\mathbf{n}}\\,ds",
+   "figure": "flux"
   },
   {
    "term": "Gradient",
@@ -140,7 +165,9 @@
    "widget": null,
    "topics": [
     "vectors"
-   ]
+   ],
+   "equation": "\\nabla V=\\hat{\\mathbf{x}}\\frac{\\partial V}{\\partial x}+\\hat{\\mathbf{y}}\\frac{\\partial V}{\\partial y}+\\hat{\\mathbf{z}}\\frac{\\partial V}{\\partial z},\\qquad dV=\\nabla V\\cdot d\\mathbf{l}",
+   "figure": "gradient"
   },
   {
    "term": "Divergence",
@@ -150,7 +177,9 @@
    "widget": "divcurl",
    "topics": [
     "vectors"
-   ]
+   ],
+   "equation": "\\nabla\\cdot\\mathbf{A}=\\lim_{\\Delta v\\to0}\\frac{\\oint\\mathbf{A}\\cdot d\\mathbf{s}}{\\Delta v}\\qquad\\nabla\\cdot\\mathbf{A}=\\frac{\\partial A_x}{\\partial x}+\\frac{\\partial A_y}{\\partial y}+\\frac{\\partial A_z}{\\partial z}",
+   "figure": "div"
   },
   {
    "term": "Curl",
@@ -160,27 +189,33 @@
    "widget": "divcurl",
    "topics": [
     "vectors"
-   ]
+   ],
+   "equation": "\\nabla\\times\\mathbf{A}=\\begin{vmatrix}\\hat{\\mathbf{x}}&\\hat{\\mathbf{y}}&\\hat{\\mathbf{z}}\\\\\\partial_x&\\partial_y&\\partial_z\\\\A_x&A_y&A_z\\end{vmatrix}",
+   "figure": "curl"
   },
   {
    "term": "Divergence theorem",
    "symbol": "",
    "units": "",
-   "definition": "Turns a volume integral of divergence into a flux through the closed surface: $\\int_V\\nabla\\cdot\\mathbf{A}\\,dV=\\oint_S\\mathbf{A}\\cdot d\\mathbf{s}$.",
+   "definition": "Turns a volume integral of divergence into a flux through the closed surface.",
    "widget": "divcurl",
    "topics": [
     "vectors"
-   ]
+   ],
+   "equation": "\\int_V\\nabla\\cdot\\mathbf{A}\\,dv=\\oint_S\\mathbf{A}\\cdot d\\mathbf{s}",
+   "figure": "flux"
   },
   {
    "term": "Stokes's theorem",
    "symbol": "",
    "units": "",
-   "definition": "Turns a surface integral of curl into a line integral around the boundary: $\\int_S(\\nabla\\times\\mathbf{A})\\cdot d\\mathbf{s}=\\oint_C\\mathbf{A}\\cdot d\\mathbf{l}$.",
+   "definition": "Turns a surface integral of curl into a line integral around the boundary.",
    "widget": "divcurl",
    "topics": [
     "vectors"
-   ]
+   ],
+   "equation": "\\int_S(\\nabla\\times\\mathbf{A})\\cdot d\\mathbf{s}=\\oint_C\\mathbf{A}\\cdot d\\mathbf{l}",
+   "figure": "stokes"
   },
   {
    "term": "Laplacian",
@@ -190,7 +225,8 @@
    "widget": null,
    "topics": [
     "vectors"
-   ]
+   ],
+   "equation": "\\nabla^2V=\\nabla\\cdot\\nabla V=\\frac{\\partial^2V}{\\partial x^2}+\\frac{\\partial^2V}{\\partial y^2}+\\frac{\\partial^2V}{\\partial z^2}"
   },
   {
    "term": "Solenoidal field",
@@ -200,7 +236,8 @@
    "widget": "divcurl",
    "topics": [
     "vectors"
-   ]
+   ],
+   "equation": "\\nabla\\cdot\\mathbf{B}=0\\ \\Rightarrow\\ \\oint_S\\mathbf{B}\\cdot d\\mathbf{s}=0,\\qquad\\mathbf{B}=\\nabla\\times\\mathbf{A}"
   },
   {
    "term": "Conservative field",
@@ -210,7 +247,8 @@
    "widget": "divcurl",
    "topics": [
     "vectors"
-   ]
+   ],
+   "equation": "\\nabla\\times\\mathbf{E}=0\\ \\Rightarrow\\ \\mathbf{E}=-\\nabla V,\\qquad\\oint\\mathbf{E}\\cdot d\\mathbf{l}=0"
   }
  ]
 }
