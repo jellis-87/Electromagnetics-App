@@ -46,10 +46,31 @@ for p in data["problems"]:
         p["figure"] = "prob-" + p["id"]; data["figures"][p["figure"]] = svg
 assert set(problem_figs.IDS) <= {p["id"] for p in data["problems"]}, set(problem_figs.IDS) - {p["id"] for p in data["problems"]}
 
+# Reference tables (tools/tables_data.py): data for the page, a widget per table, and its tab and section
+import tables_data, html as _html
+data["tables"] = {k: {"title": v["title"], "sets": {s: [t, [[g, [list(r) for r in rows]] for g, rows in gs]] for s, (t, gs) in v["sets"].items()}}
+                  for k, v in tables_data.TABLES.items()}
+for k, v in tables_data.TABLES.items():
+    data["widgets"][k] = {"title": v["title"], "topic": v["topics"][0]}
+    for t in data["topics"]:
+        if t["id"] in v["topics"] and k not in t["widgets"]:
+            t["widgets"].append(k)
+def table_section(k, v):
+    opts = "".join(f'<option value="{s}">{_html.escape(t)}</option>' for s, (t, _) in v["sets"].items())
+    if len(v["sets"]) > 1: opts += '<option value="all">Everything</option>'
+    return (f'<section class="w" id="{k}" data-table hidden>\n  <h2>{v["title"]}</h2>\n  <p class="lead">{v["lead"]} Pick a set, or search by name.</p>\n'
+            f'  <div class="controls">\n    <label class="wide"><span class="lt">Show</span><select id="{k}-set">{opts}</select></label>\n'
+            f'    <label class="wide"><span class="lt">Search</span><input type="search" id="{k}-q" placeholder="Search this table" aria-label="Search the table"></label>\n'
+            f'  </div>\n  <div id="{k}-list" class="ctab"></div>\n</section>\n')
+TABLE_TABS = "".join(f'    <button role="tab" data-t="{k}">{v["title"]}</button>\n' for k, v in tables_data.TABLES.items())
+TABLE_SECTIONS = "".join(table_section(k, v) for k, v in tables_data.TABLES.items())
+
 blob = json.dumps(data, ensure_ascii=False)
 page = os.path.join(ROOT, "web", "widgets.html")
 s = open(page).read()
 tag = '<script id="content" type="application/json">'
+s = re.sub(r"(<!-- tables:tabs[^>]*-->\n).*?([ \t]*<!-- /tables:tabs -->)", lambda m: m.group(1) + TABLE_TABS + m.group(2), s, count=1, flags=re.S)
+s = re.sub(r"(<!-- tables:sections[^>]*-->\n).*?(<!-- /tables:sections -->)", lambda m: m.group(1) + TABLE_SECTIONS + m.group(2), s, count=1, flags=re.S)
 s = re.sub(re.escape(tag) + r".*?</script>", lambda m: tag + blob.replace("</", "<\\/") + "</script>", s, count=1, flags=re.S)
 open(page, "w").write(s)
 

@@ -18,22 +18,22 @@ Everything is labeled by topic, not by textbook chapter. Each card, problem and 
 
 | Topic | Widgets |
 | --- | --- |
-| Trigonometry and geometry review | Unit circle, Triangle solver |
+| Trigonometry and geometry review | Unit circle, Triangle solver, Trig and geometry tables |
 | Calculus review | Derivatives and integrals, Partial derivatives, Derivative and integral tables |
-| Fields and phasors | Phasor rotator, Traveling wave |
-| Transmission lines | Line calculator, Line parameters |
-| Reflection and standing waves | Standing waves, Line calculator |
-| Smith chart | Smith chart (Z, Y, ZY) |
-| Impedance matching | Stub matching, Smith chart |
-| Transients | Bounce diagram |
-| Vector calculus | Coordinate explorer, Differential elements, Divergence and curl |
-| Electrostatics | Point charges, Gauss's law, Dielectric boundary, Capacitor builder |
-| Current and conductors | Conductor and resistance |
-| Magnetostatics | Biot–Savart builder, Ampère's law, Magnetic boundary |
-| Time-varying fields | Faraday and Lenz, Conduction vs displacement |
-| Plane waves | Plane wave in a medium, Skin depth, Traveling wave |
-| Polarization | Polarization ellipse |
-| Reflection at boundaries | Normal incidence, Oblique incidence |
+| Fields and phasors | Phasor rotator, Traveling wave, Phasor tables |
+| Transmission lines | Line calculator, Line parameters, Transmission line tables |
+| Reflection and standing waves | Standing waves, Line calculator, Transmission line tables |
+| Smith chart | Smith chart (Z, Y, ZY), Transmission line tables |
+| Impedance matching | Stub matching, Smith chart, Transmission line tables |
+| Transients | Bounce diagram, Transmission line tables |
+| Vector calculus | Coordinate explorer, Differential elements, Divergence and curl, Vector calculus tables |
+| Electrostatics | Point charges, Gauss's law, Dielectric boundary, Capacitor builder, Electrostatics tables |
+| Current and conductors | Conductor and resistance, Conductor tables |
+| Magnetostatics | Biot–Savart builder, Ampère's law, Magnetic boundary, Magnetostatics tables |
+| Time-varying fields | Faraday and Lenz, Conduction vs displacement, Maxwell's equations tables |
+| Plane waves | Plane wave in a medium, Skin depth, Traveling wave, Plane wave tables |
+| Polarization | Polarization ellipse, Plane wave tables |
+| Reflection at boundaries | Normal incidence, Oblique incidence, Reflection and refraction tables |
 
 Every topic in the course now has content.
 
@@ -60,7 +60,7 @@ Each CI run also uploads a simulator build, `ECE343-simulator-<commit>`, under t
 
 ## Content format
 
-Text fields hold inline TeX in `$...$` and display TeX in `$$...$$`. Answer `label`/`value` and glossary `symbol`/`units`/`equation` fields are TeX without delimiters. Every glossary term has a display `equation`, and many have a `figure`, the name of an SVG diagram. Both live in `tools/glossary_extra.py`, and the diagrams are drawn by `tools/glossary_figs.py`. `build_web.py` puts each diagram used into `figures` in the content bundle. About 100 practice problems also get a setup diagram from `tools/problem_figs.py`, keyed by problem id. Each one shows only the values the problem gives and marks the unknowns with "?". Pages render math with MathJax 3 (SVG output), loaded from the bundled copy when offline.
+Text fields hold inline TeX in `$...$` and display TeX in `$$...$$`. Answer `label`/`value` and glossary `symbol`/`units`/`equation` fields are TeX without delimiters. Every glossary term has a display `equation`, and many have a `figure`, the name of an SVG diagram. Both live in `tools/glossary_extra.py`, and the diagrams are drawn by `tools/glossary_figs.py`. `build_web.py` puts each diagram used into `figures` in the content bundle. Reference tables (formulas, constants and material values) live in `tools/tables_data.py`; `build_web.py` turns each entry of `TABLES` into a "... tables" widget for its topics, and `tools/check_tables.py` checks the formulas symbolically and numerically. About 100 practice problems also get a setup diagram from `tools/problem_figs.py`, keyed by problem id. Each one shows only the values the problem gives and marks the unknowns with "?". Pages render math with MathJax 3 (SVG output), loaded from the bundled copy when offline.
 
 Each practice problem has `prompt`, `hints`, `steps`, `answers`, `topics`, an optional `note` (used where the course key looks wrong), and `widget`, the id of the widget that explores it.
 
