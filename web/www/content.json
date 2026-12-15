@@ -14398,7 +14398,7 @@
         ],
         [
          "Cylindrical from Cartesian",
-         "r = \\sqrt{x^2+y^2},\\quad \\phi = \\tan^{-1}\\frac{y}{x}"
+         "r = \\sqrt{x^2+y^2},\\quad \\phi = \\tan^{-1}\\frac{y}{x},\\quad z = z"
         ],
         [
          "Cartesian from spherical",
@@ -14406,11 +14406,23 @@
         ],
         [
          "Spherical from Cartesian",
-         "R = \\sqrt{x^2+y^2+z^2},\\quad \\theta = \\cos^{-1}\\frac{z}{R}"
+         "R = \\sqrt{x^2+y^2+z^2},\\quad \\theta = \\cos^{-1}\\frac{z}{R},\\quad \\phi = \\tan^{-1}\\frac{y}{x}"
         ],
         [
-         "Cylindrical and spherical",
-         "r = R\\sin\\theta,\\quad z = R\\cos\\theta"
+         "Cylindrical from spherical",
+         "r = R\\sin\\theta,\\quad \\phi = \\phi,\\quad z = R\\cos\\theta"
+        ],
+        [
+         "Spherical from cylindrical",
+         "R = \\sqrt{r^2+z^2},\\quad \\theta = \\cos^{-1}\\frac{z}{R},\\quad \\phi = \\phi"
+        ],
+        [
+         "Ranges",
+         "r \\ge 0,\\quad R \\ge 0,\\quad 0 \\le \\theta \\le \\pi,\\quad 0 \\le \\phi < 2\\pi"
+        ],
+        [
+         "Finding φ",
+         "\\text{add }\\pi\\text{ to }\\tan^{-1}\\tfrac{y}{x}\\text{ when }x<0,\\quad\\text{add }2\\pi\\text{ when }x>0,\\ y<0"
         ]
        ]
       ],
@@ -14434,8 +14446,32 @@
          "\\hat{\\boldsymbol{\\theta}} = \\hat{\\mathbf{x}}\\cos\\theta\\cos\\phi + \\hat{\\mathbf{y}}\\cos\\theta\\sin\\phi - \\hat{\\mathbf{z}}\\sin\\theta"
         ],
         [
+         "x̂ and ŷ from r̂ and φ̂",
+         "\\hat{\\mathbf{x}} = \\hat{\\mathbf{r}}\\cos\\phi - \\hat{\\boldsymbol{\\phi}}\\sin\\phi,\\quad \\hat{\\mathbf{y}} = \\hat{\\mathbf{r}}\\sin\\phi + \\hat{\\boldsymbol{\\phi}}\\cos\\phi"
+        ],
+        [
+         "x̂ from spherical",
+         "\\hat{\\mathbf{x}} = \\hat{\\mathbf{R}}\\sin\\theta\\cos\\phi + \\hat{\\boldsymbol{\\theta}}\\cos\\theta\\cos\\phi - \\hat{\\boldsymbol{\\phi}}\\sin\\phi"
+        ],
+        [
+         "ŷ from spherical",
+         "\\hat{\\mathbf{y}} = \\hat{\\mathbf{R}}\\sin\\theta\\sin\\phi + \\hat{\\boldsymbol{\\theta}}\\cos\\theta\\sin\\phi + \\hat{\\boldsymbol{\\phi}}\\cos\\phi"
+        ],
+        [
+         "ẑ from spherical",
+         "\\hat{\\mathbf{z}} = \\hat{\\mathbf{R}}\\cos\\theta - \\hat{\\boldsymbol{\\theta}}\\sin\\theta"
+        ],
+        [
          "R̂ and θ̂ from r̂ and ẑ",
          "\\hat{\\mathbf{R}} = \\hat{\\mathbf{r}}\\sin\\theta + \\hat{\\mathbf{z}}\\cos\\theta,\\quad \\hat{\\boldsymbol{\\theta}} = \\hat{\\mathbf{r}}\\cos\\theta - \\hat{\\mathbf{z}}\\sin\\theta"
+        ],
+        [
+         "r̂ from R̂ and θ̂",
+         "\\hat{\\mathbf{r}} = \\hat{\\mathbf{R}}\\sin\\theta + \\hat{\\boldsymbol{\\theta}}\\cos\\theta"
+        ],
+        [
+         "Right-handed order",
+         "\\hat{\\mathbf{x}}\\times\\hat{\\mathbf{y}} = \\hat{\\mathbf{z}},\\quad \\hat{\\mathbf{r}}\\times\\hat{\\boldsymbol{\\phi}} = \\hat{\\mathbf{z}},\\quad \\hat{\\mathbf{R}}\\times\\hat{\\boldsymbol{\\theta}} = \\hat{\\boldsymbol{\\phi}}"
         ]
        ]
       ],
