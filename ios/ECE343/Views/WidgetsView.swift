@@ -1,16 +1,15 @@
 import SwiftUI
 
-/// Every widget, grouped by the topic it belongs to.
+/// Every widget, grouped by unit, with each unit's reference tables last.
 struct WidgetsView: View {
     private let store = ContentStore.shared
 
     var body: some View {
         List {
-            ForEach(store.availableTopics) { topic in
-                let ids = store.widgetOrder.filter { store.widgets[$0]?.topic == topic.id }
-                if !ids.isEmpty {
-                    Section(topic.title) {
-                        ForEach(ids, id: \.self) { id in
+            ForEach(store.units) { unit in
+                if !unit.widgets.isEmpty {
+                    Section(unit.title) {
+                        ForEach(unit.widgets, id: \.self) { id in
                             NavigationLink(store.widgetTitle(id)) { WidgetScreen(id: id) }
                         }
                     }

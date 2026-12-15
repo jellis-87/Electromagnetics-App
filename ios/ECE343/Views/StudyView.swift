@@ -23,7 +23,7 @@ struct StudyView: View {
                     StudyRow(title: "Practice problems", detail: "\(store.problems.count) problems with hints and worked steps.", systemImage: "list.bullet.clipboard")
                 }
             } footer: {
-                Text("To study one topic, open it from the Topics tab.")
+                Text("To study one unit or topic, open it from the Topics tab.")
             }
         }
         .navigationTitle("Study")

@@ -24,6 +24,17 @@ final class ContentStoreTests: XCTestCase {
         }
     }
 
+    func testUnitsCoverEveryTopicOnce() {
+        let grouped = store.units.flatMap(\.topics)
+        XCTAssertEqual(grouped.count, Set(grouped).count)
+        XCTAssertEqual(Set(grouped), Set(store.topics.map(\.id)))
+        for u in store.units {
+            XCTAssertFalse(u.widgets.isEmpty, u.id)
+            for w in u.widgets { XCTAssertNotNil(store.widgets[w], "\(u.id) lists unknown widget \(w)") }
+            for t in store.topics(in: u) { XCTAssertEqual(store.unit(of: t.id)?.id, u.id) }
+        }
+    }
+
     func testPageURLKeepsTheRoute() {
         let url = store.pageURL("practice&id=smith-01")
         XCTAssertEqual(url.lastPathComponent, "index.html")

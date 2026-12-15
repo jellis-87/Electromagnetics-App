@@ -14,30 +14,35 @@ A phone-first study app for electromagnetics: interactive visualization widgets,
 
 ## Topics
 
-Everything is labeled by topic, not by textbook chapter. Each card, problem and term has a `topics` list; the first entry is its primary topic.
+Everything is labeled by topic, not by textbook chapter. Each card, problem and term has a `topics` list; the first entry is its primary topic. Topics are collected into five units (`groups` in `content/topics.json`). The app's topic picker shows the units, with each unit's topics underneath, and every study tool can be filtered to a whole unit or to one topic.
 
-| Topic | Widgets |
-| --- | --- |
-| Trigonometry and geometry review | Unit circle, Triangle solver, Trig and geometry tables |
-| Calculus review | Derivatives and integrals, Partial derivatives, Derivative and integral tables |
-| Fields and phasors | Phasor rotator, Traveling wave, Phasor tables |
-| Transmission lines | Line calculator, Line parameters, Transmission line tables |
-| Reflection and standing waves | Standing waves, Line calculator, Transmission line tables |
-| Smith chart | Smith chart (Z, Y, ZY), Transmission line tables |
-| Impedance matching | Stub matching, Smith chart, Transmission line tables |
-| Transients | Bounce diagram, Transmission line tables |
-| Vector calculus | Coordinate explorer, Differential elements, Divergence and curl, Vector calculus tables |
-| Electrostatics | Point charges, Gauss's law, Dielectric boundary, Capacitor builder, Electrostatics tables |
-| Current and conductors | Conductor and resistance, Conductor tables |
-| Magnetostatics | Biot–Savart builder, Ampère's law, Magnetic boundary, Magnetostatics tables |
-| Time-varying fields | Faraday and Lenz, Conduction vs displacement, Maxwell's equations tables |
-| Plane waves | Plane wave in a medium, Skin depth, Traveling wave, Plane wave tables |
-| Polarization | Polarization ellipse, Plane wave tables |
-| Reflection at boundaries | Normal incidence, Oblique incidence, Reflection and refraction tables |
+| Unit | Topic | Widgets |
+| --- | --- | --- |
+| **Math toolkit** | Trigonometry and geometry review | Unit circle, Triangle solver |
+|  | Calculus review | Derivatives and integrals, Partial derivatives |
+|  | Vector calculus | Coordinate explorer, Differential elements, Divergence and curl |
+|  | *Reference* | Math tables |
+| **Waves and transmission lines** | Fields and phasors | Phasor rotator, Traveling wave |
+|  | Transmission lines | Line calculator, Line parameters |
+|  | Reflection and standing waves | Standing waves, Line calculator |
+|  | Smith chart | Smith chart |
+|  | Impedance matching | Stub matching, Smith chart |
+|  | Transients | Bounce diagram |
+|  | *Reference* | Wave and transmission line tables |
+| **Electrostatics and current** | Electrostatics | Point charges, Gauss's law, Dielectric boundary, Capacitor builder |
+|  | Current and conductors | Conductor and resistance |
+|  | *Reference* | Electrostatics and current tables |
+| **Magnetics and induction** | Magnetostatics | Biot–Savart builder, Ampère's law, Magnetic boundary |
+|  | Time-varying fields | Faraday and Lenz, Conduction vs displacement |
+|  | *Reference* | Magnetics and induction tables |
+| **Plane waves** | Plane waves | Plane wave in a medium, Skin depth, Traveling wave |
+|  | Polarization | Polarization ellipse |
+|  | Reflection at boundaries | Normal incidence, Oblique incidence |
+|  | *Reference* | Plane wave tables |
 
 Every topic in the course now has content.
 
-Topics are listed in course order, after trigonometry, geometry and calculus reviews. Content so far: 308 flashcards, 132 quiz questions, 200 glossary terms, 186 practice problems (16 from the course practice sets with worked keys, 170 new).
+Units start with the math toolkit, then follow the course. Content so far: 308 flashcards, 132 quiz questions, 200 glossary terms, 186 practice problems (16 from the course practice sets with worked keys, 170 new).
 
 ## The iPhone app
 

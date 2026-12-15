@@ -8,7 +8,7 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 C = os.path.join(ROOT, "content")
 
 topics = json.load(open(os.path.join(C, "topics.json")))
-data = {"topics": topics["topics"], "widgets": topics["widgets"], "cards": [], "problems": [], "terms": [], "quiz": []}
+data = {"groups": topics["groups"], "topics": topics["topics"], "widgets": topics["widgets"], "cards": [], "problems": [], "terms": [], "quiz": []}
 for unit in sorted(glob.glob(os.path.join(C, "*", ""))):
     for name, key in (("flashcards", "cards"), ("practice", "problems"), ("glossary", "terms"), ("quiz", "questions")):
         f = os.path.join(unit, name + ".json")
@@ -51,7 +51,7 @@ import tables_data, html as _html
 data["tables"] = {k: {"title": v["title"], "sets": {s: [t, [[g, [list(r) for r in rows]] for g, rows in gs]] for s, (t, gs) in v["sets"].items()}}
                   for k, v in tables_data.TABLES.items()}
 for k, v in tables_data.TABLES.items():
-    data["widgets"][k] = {"title": v["title"], "topic": v["topics"][0]}
+    data["widgets"][k] = {"title": v["title"], "topic": v["topics"][0], "table": True}
     for t in data["topics"]:
         if t["id"] in v["topics"] and k not in t["widgets"]:
             t["widgets"].append(k)
@@ -62,6 +62,16 @@ def table_section(k, v):
             f'  <div class="controls">\n    <label class="wide"><span class="lt">Show</span><select id="{k}-set">{opts}</select></label>\n'
             f'    <label class="wide"><span class="lt">Search</span><input type="search" id="{k}-q" placeholder="Search this table" aria-label="Search the table"></label>\n'
             f'  </div>\n  <div id="{k}-list" class="ctab"></div>\n</section>\n')
+# Groups: each topic in exactly one group, topics listed in group order. A group's widgets are its
+# topics' widgets in order, without repeats; its counts cover items tagged with any of its topics.
+grouped = [t for g in data["groups"] for t in g["topics"]]
+assert sorted(grouped) == sorted(known) and len(grouped) == len(set(grouped)), "every topic must be in exactly one group"
+assert [t["id"] for t in data["topics"]] == grouped, "list topics in group order"
+for g in data["groups"]:
+    members = set(g["topics"]); seen = set()
+    g["widgets"] = [w for t in data["topics"] if t["id"] in members for w in t["widgets"] if not (w in seen or seen.add(w))]
+    g["widgets"] = [w for w in g["widgets"] if w not in data["tables"]] + [w for w in g["widgets"] if w in data["tables"]]   # tables last
+    g["counts"] = {k: sum(bool(members & set(x["topics"])) for x in data[k]) for k in ("cards", "problems", "terms", "quiz")}
 TABLE_TABS = "".join(f'    <button role="tab" data-t="{k}">{v["title"]}</button>\n' for k, v in tables_data.TABLES.items())
 TABLE_SECTIONS = "".join(table_section(k, v) for k, v in tables_data.TABLES.items())
 

@@ -1,5 +1,58 @@
 {
- "format": "Topics organize every card, problem, term and widget. Content items list one or more topic ids in their topics field; the first is the primary topic.",
+ "format": "Topics organize every card, problem, term and widget. Content items list one or more topic ids in their topics field; the first is the primary topic. Groups collect topics into the units shown in the app; each topic belongs to exactly one group, and the topics are listed in group order.",
+ "groups": [
+  {
+   "id": "math",
+   "title": "Math toolkit",
+   "blurb": "Trigonometry, geometry, calculus and vector calculus: the tools every later topic uses.",
+   "topics": [
+    "trig",
+    "calculus",
+    "vectors"
+   ]
+  },
+  {
+   "id": "lines",
+   "title": "Waves and transmission lines",
+   "blurb": "Phasors and traveling waves, then transmission lines: reflection, standing waves, the Smith chart, matching and transients.",
+   "topics": [
+    "phasors",
+    "tline",
+    "reflection",
+    "smith",
+    "matching",
+    "transients"
+   ]
+  },
+  {
+   "id": "electro",
+   "title": "Electrostatics and current",
+   "blurb": "Charges, Gauss's law, potential, dielectrics, capacitance, and current in conductors.",
+   "topics": [
+    "electrostatics",
+    "conductors"
+   ]
+  },
+  {
+   "id": "magnetics",
+   "title": "Magnetics and induction",
+   "blurb": "Magnetic forces and fields, Ampère's law, inductance, then Faraday's law, displacement current and Maxwell's equations.",
+   "topics": [
+    "magnetostatics",
+    "time-varying"
+   ]
+  },
+  {
+   "id": "planewaves",
+   "title": "Plane waves",
+   "blurb": "Waves in lossless and lossy media, skin depth, polarization, and reflection and refraction at boundaries.",
+   "topics": [
+    "plane-waves",
+    "polarization",
+    "boundaries"
+   ]
+  }
+ ],
  "topics": [
   {
    "id": "trig",
@@ -18,6 +71,17 @@
    "widgets": [
     "calcviz",
     "partials"
+   ],
+   "available": true
+  },
+  {
+   "id": "vectors",
+   "title": "Vector calculus",
+   "blurb": "Gradient, divergence, curl and the coordinate systems.",
+   "widgets": [
+    "coords",
+    "diffel",
+    "divcurl"
    ],
    "available": true
   },
@@ -76,17 +140,6 @@
    "blurb": "Step response, bounce diagrams and steady state.",
    "widgets": [
     "bounce"
-   ],
-   "available": true
-  },
-  {
-   "id": "vectors",
-   "title": "Vector calculus",
-   "blurb": "Gradient, divergence, curl and the coordinate systems.",
-   "widgets": [
-    "coords",
-    "diffel",
-    "divcurl"
    ],
    "available": true
   },

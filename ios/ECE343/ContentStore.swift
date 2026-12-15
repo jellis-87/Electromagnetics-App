@@ -17,9 +17,25 @@ struct Topic: Codable, Identifiable, Hashable {
     let counts: Counts
 }
 
+/// A unit: a group of related topics, shown together in the app. Every topic belongs to exactly one unit.
+struct CourseUnit: Codable, Identifiable, Hashable {
+    let id: String
+    let title: String
+    let blurb: String
+    /// Topic ids, in order.
+    let topics: [String]
+    /// The topics' widgets in order without repeats, with the unit's reference tables last.
+    let widgets: [String]
+    let counts: Topic.Counts
+}
+
 struct WidgetInfo: Codable, Hashable {
     let title: String
     let topic: String
+    /// True for a reference-table widget.
+    let table: Bool?
+
+    var isTable: Bool { table ?? false }
 }
 
 struct Problem: Codable, Identifiable, Hashable {
@@ -39,11 +55,13 @@ final class ContentStore {
     static let shared = ContentStore()
 
     let webRoot: URL
+    let units: [CourseUnit]
     let topics: [Topic]
     let widgets: [String: WidgetInfo]
     let problems: [Problem]
 
     private struct Payload: Decodable {
+        let groups: [CourseUnit]
         let topics: [Topic]
         let widgets: [String: WidgetInfo]
         let problems: [Problem]
@@ -57,6 +75,7 @@ final class ContentStore {
             let data = try Data(contentsOf: root.appendingPathComponent("content.json"))
             let payload = try JSONDecoder().decode(Payload.self, from: data)
             webRoot = root
+            units = payload.groups
             topics = payload.topics
             widgets = payload.widgets
             problems = payload.problems
@@ -69,10 +88,16 @@ final class ContentStore {
 
     func topic(_ id: String) -> Topic? { topics.first { $0.id == id } }
 
-    /// Widget ids in topic order, without repeats.
+    /// The available topics of a unit, in order.
+    func topics(in unit: CourseUnit) -> [Topic] { unit.topics.compactMap(topic).filter(\.available) }
+
+    /// The unit a topic belongs to.
+    func unit(of topicID: String) -> CourseUnit? { units.first { $0.topics.contains(topicID) } }
+
+    /// Widget ids in unit order, without repeats.
     var widgetOrder: [String] {
         var seen = Set<String>()
-        return availableTopics.flatMap(\.widgets).filter { seen.insert($0).inserted }
+        return units.flatMap(\.widgets).filter { seen.insert($0).inserted }
     }
 
     func widgetTitle(_ id: String) -> String { widgets[id]?.title ?? id }

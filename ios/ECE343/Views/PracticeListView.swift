@@ -1,10 +1,22 @@
 import SwiftUI
 
-/// Practice problems for one topic, or for every topic grouped by primary topic.
+/// Practice problems for one topic or unit, or for every unit with each problem under its primary topic's unit.
 struct PracticeListView: View {
-    let topic: Topic?
+    /// Navigation title prefix and the topic ids to include; nil shows everything.
+    private let title: String?
+    private let ids: Set<String>?
     @State private var source = "all"
     private let store = ContentStore.shared
+
+    init(topic: Topic?) {
+        title = topic?.title
+        ids = topic.map { Set([$0.id]) }
+    }
+
+    init(unit: CourseUnit) {
+        title = unit.title
+        ids = Set(unit.topics)
+    }
 
     var body: some View {
         List {
@@ -16,25 +28,23 @@ struct PracticeListView: View {
                 }
                 .pickerStyle(.segmented)
             }
-            if let topic {
-                Section { rows(problems(in: topic.id, primaryOnly: false)) }
+            if let ids {
+                Section { rows(problems { !ids.isDisjoint(with: $0.topics) }) }
             } else {
-                ForEach(store.availableTopics) { t in
-                    let list = problems(in: t.id, primaryOnly: true)
+                ForEach(store.units) { unit in
+                    let list = problems { unit.topics.contains($0.topics.first ?? "") }
                     if !list.isEmpty {
-                        Section(t.title) { rows(list) }
+                        Section(unit.title) { rows(list) }
                     }
                 }
             }
         }
-        .navigationTitle(topic.map { "\($0.title) practice" } ?? "Practice")
-        .navigationBarTitleDisplayMode(topic == nil ? .large : .inline)
+        .navigationTitle(title.map { "\($0) practice" } ?? "Practice")
+        .navigationBarTitleDisplayMode(ids == nil ? .large : .inline)
     }
 
-    private func problems(in id: String, primaryOnly: Bool) -> [Problem] {
-        store.problems.filter { p in
-            (primaryOnly ? p.topics.first == id : p.topics.contains(id)) && (source == "all" || p.source == source)
-        }
+    private func problems(_ include: (Problem) -> Bool) -> [Problem] {
+        store.problems.filter { include($0) && (source == "all" || $0.source == source) }
     }
 
     private func rows(_ list: [Problem]) -> some View {

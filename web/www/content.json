@@ -1,4 +1,133 @@
 {
+ "groups": [
+  {
+   "id": "math",
+   "title": "Math toolkit",
+   "blurb": "Trigonometry, geometry, calculus and vector calculus: the tools every later topic uses.",
+   "topics": [
+    "trig",
+    "calculus",
+    "vectors"
+   ],
+   "widgets": [
+    "unitcircle",
+    "triangle",
+    "calcviz",
+    "partials",
+    "coords",
+    "diffel",
+    "divcurl",
+    "mathtable"
+   ],
+   "counts": {
+    "cards": 98,
+    "problems": 60,
+    "terms": 53,
+    "quiz": 43
+   }
+  },
+  {
+   "id": "lines",
+   "title": "Waves and transmission lines",
+   "blurb": "Phasors and traveling waves, then transmission lines: reflection, standing waves, the Smith chart, matching and transients.",
+   "topics": [
+    "phasors",
+    "tline",
+    "reflection",
+    "smith",
+    "matching",
+    "transients"
+   ],
+   "widgets": [
+    "phasor",
+    "travel",
+    "calc",
+    "params",
+    "waves",
+    "smith",
+    "stub",
+    "bounce",
+    "tltable"
+   ],
+   "counts": {
+    "cards": 70,
+    "problems": 53,
+    "terms": 48,
+    "quiz": 34
+   }
+  },
+  {
+   "id": "electro",
+   "title": "Electrostatics and current",
+   "blurb": "Charges, Gauss's law, potential, dielectrics, capacitance, and current in conductors.",
+   "topics": [
+    "electrostatics",
+    "conductors"
+   ],
+   "widgets": [
+    "charges",
+    "gauss",
+    "boundary",
+    "capacitor",
+    "wire",
+    "estable"
+   ],
+   "counts": {
+    "cards": 42,
+    "problems": 30,
+    "terms": 32,
+    "quiz": 16
+   }
+  },
+  {
+   "id": "magnetics",
+   "title": "Magnetics and induction",
+   "blurb": "Magnetic forces and fields, Ampère's law, inductance, then Faraday's law, displacement current and Maxwell's equations.",
+   "topics": [
+    "magnetostatics",
+    "time-varying"
+   ],
+   "widgets": [
+    "biot",
+    "ampere",
+    "mboundary",
+    "faraday",
+    "dispcur",
+    "mstable"
+   ],
+   "counts": {
+    "cards": 41,
+    "problems": 24,
+    "terms": 28,
+    "quiz": 15
+   }
+  },
+  {
+   "id": "planewaves",
+   "title": "Plane waves",
+   "blurb": "Waves in lossless and lossy media, skin depth, polarization, and reflection and refraction at boundaries.",
+   "topics": [
+    "plane-waves",
+    "polarization",
+    "boundaries"
+   ],
+   "widgets": [
+    "planewave",
+    "skindepth",
+    "travel",
+    "polarization",
+    "normalinc",
+    "oblique",
+    "pwtable"
+   ],
+   "counts": {
+    "cards": 57,
+    "problems": 32,
+    "terms": 39,
+    "quiz": 24
+   }
+  }
+ ],
  "topics": [
   {
    "id": "trig",
@@ -7,7 +136,7 @@
    "widgets": [
     "unitcircle",
     "triangle",
-    "trigtable"
+    "mathtable"
    ],
    "available": true,
    "counts": {
@@ -24,7 +153,7 @@
    "widgets": [
     "calcviz",
     "partials",
-    "calctable"
+    "mathtable"
    ],
    "available": true,
    "counts": {
@@ -35,13 +164,31 @@
    }
   },
   {
+   "id": "vectors",
+   "title": "Vector calculus",
+   "blurb": "Gradient, divergence, curl and the coordinate systems.",
+   "widgets": [
+    "coords",
+    "diffel",
+    "divcurl",
+    "mathtable"
+   ],
+   "available": true,
+   "counts": {
+    "cards": 25,
+    "problems": 19,
+    "terms": 21,
+    "quiz": 9
+   }
+  },
+  {
    "id": "phasors",
    "title": "Fields and phasors",
    "blurb": "Scalar and vector fields, phasors and Euler's identity.",
    "widgets": [
     "phasor",
     "travel",
-    "phasortable"
+    "tltable"
    ],
    "available": true,
    "counts": {
@@ -135,24 +282,6 @@
    }
   },
   {
-   "id": "vectors",
-   "title": "Vector calculus",
-   "blurb": "Gradient, divergence, curl and the coordinate systems.",
-   "widgets": [
-    "coords",
-    "diffel",
-    "divcurl",
-    "vectable"
-   ],
-   "available": true,
-   "counts": {
-    "cards": 25,
-    "problems": 19,
-    "terms": 21,
-    "quiz": 9
-   }
-  },
-  {
    "id": "electrostatics",
    "title": "Electrostatics",
    "blurb": "Charges, fields, potential and capacitance.",
@@ -177,7 +306,7 @@
    "blurb": "Current density, conductivity and boundary conditions.",
    "widgets": [
     "wire",
-    "condtable"
+    "estable"
    ],
    "available": true,
    "counts": {
@@ -212,7 +341,7 @@
    "widgets": [
     "faraday",
     "dispcur",
-    "tvtable"
+    "mstable"
    ],
    "available": true,
    "counts": {
@@ -263,7 +392,7 @@
    "widgets": [
     "normalinc",
     "oblique",
-    "bndtable"
+    "pwtable"
    ],
    "available": true,
    "counts": {
@@ -395,49 +524,30 @@
    "title": "Partial derivatives",
    "topic": "calculus"
   },
-  "calctable": {
-   "title": "Derivative and integral tables",
-   "topic": "calculus"
+  "mathtable": {
+   "title": "Math tables",
+   "topic": "trig",
+   "table": true
   },
-  "trigtable": {
-   "title": "Trig and geometry tables",
-   "topic": "trig"
-  },
-  "vectable": {
-   "title": "Vector calculus tables",
-   "topic": "vectors"
-  },
-  "phasortable": {
-   "title": "Phasor tables",
-   "topic": "phasors"
+  "tltable": {
+   "title": "Wave and transmission line tables",
+   "topic": "phasors",
+   "table": true
   },
   "estable": {
-   "title": "Electrostatics tables",
-   "topic": "electrostatics"
-  },
-  "condtable": {
-   "title": "Conductor tables",
-   "topic": "conductors"
+   "title": "Electrostatics and current tables",
+   "topic": "electrostatics",
+   "table": true
   },
   "mstable": {
-   "title": "Magnetostatics tables",
-   "topic": "magnetostatics"
-  },
-  "tvtable": {
-   "title": "Maxwell's equations tables",
-   "topic": "time-varying"
+   "title": "Magnetics and induction tables",
+   "topic": "magnetostatics",
+   "table": true
   },
   "pwtable": {
    "title": "Plane wave tables",
-   "topic": "plane-waves"
-  },
-  "bndtable": {
-   "title": "Reflection and refraction tables",
-   "topic": "boundaries"
-  },
-  "tltable": {
-   "title": "Transmission line tables",
-   "topic": "tline"
+   "topic": "plane-waves",
+   "table": true
   }
  },
  "cards": [
@@ -13673,10 +13783,235 @@
   "prob-vectors-16": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><circle cx=\"100.0\" cy=\"85.0\" r=\"62.0\" class=\"su\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"100.0\" y1=\"85.0\" x2=\"100.0\" y2=\"13.0\" class=\"su\" stroke-width=\"1\"/><ellipse cx=\"100.0\" cy=\"54.0\" rx=\"53.7\" ry=\"10.0\" class=\"su\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"3 3\"/><path d=\"M100.0,64.0 L102.8,64.0 L105.6,63.9 L108.4,63.9 L111.2,63.8 L113.9,63.7 L116.6,63.5 L119.2,63.3 L121.8,63.1 L124.4,62.9 L126.8,62.7 L129.2,62.4 L131.6,62.1 L133.8,61.8 L135.9,61.4 L138.0,61.1\" class=\"sb\" stroke-width=\"3\" fill=\"none\"/><line x1=\"100.0\" y1=\"85.0\" x2=\"100.0\" y2=\"54.0\" class=\"su\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"100.0\" y1=\"54.0\" x2=\"100.0\" y2=\"64.0\" class=\"sk\" stroke-width=\"1\"/><text x=\"114.0\" y=\"48.0\" class=\"tk\" font-size=\"10\" text-anchor=\"start\" dominant-baseline=\"middle\">R sin θ</text><text x=\"240.0\" y=\"40.0\" class=\"tk\" font-size=\"11\" text-anchor=\"end\" dominant-baseline=\"middle\">R = 2 m, θ = 60°</text><text x=\"240.0\" y=\"62.0\" class=\"tk\" font-size=\"11\" text-anchor=\"end\" dominant-baseline=\"middle\">φ: 0 → 45°</text><text x=\"240.0\" y=\"84.0\" class=\"tb\" font-size=\"11\" text-anchor=\"end\" dominant-baseline=\"middle\">arc = ?</text></svg>"
  },
  "tables": {
-  "calctable": {
-   "title": "Derivative and integral tables",
+  "mathtable": {
+   "title": "Math tables",
    "sets": {
-    "d": [
+    "ti": [
+     "Trig values and identities",
+     [
+      [
+       "Special angles",
+       [
+        [
+         "0°",
+         "\\sin 0 = 0,\\quad \\cos 0 = 1,\\quad \\tan 0 = 0"
+        ],
+        [
+         "30° = π/6",
+         "\\sin 30^\\circ = \\tfrac12,\\quad \\cos 30^\\circ = \\tfrac{\\sqrt3}{2},\\quad \\tan 30^\\circ = \\tfrac{1}{\\sqrt3}"
+        ],
+        [
+         "45° = π/4",
+         "\\sin 45^\\circ = \\cos 45^\\circ = \\tfrac{\\sqrt2}{2},\\quad \\tan 45^\\circ = 1"
+        ],
+        [
+         "60° = π/3",
+         "\\sin 60^\\circ = \\tfrac{\\sqrt3}{2},\\quad \\cos 60^\\circ = \\tfrac12,\\quad \\tan 60^\\circ = \\sqrt3"
+        ],
+        [
+         "90° = π/2",
+         "\\sin 90^\\circ = 1,\\quad \\cos 90^\\circ = 0,\\quad \\tan 90^\\circ\\ \\text{undefined}"
+        ],
+        [
+         "Degrees and radians",
+         "\\theta_{\\text{rad}} = \\theta_{\\text{deg}}\\cdot\\frac{\\pi}{180}"
+        ]
+       ]
+      ],
+      [
+       "Basic identities",
+       [
+        [
+         "Pythagorean",
+         "\\sin^2\\theta + \\cos^2\\theta = 1"
+        ],
+        [
+         "Pythagorean, tan and sec",
+         "1 + \\tan^2\\theta = \\sec^2\\theta"
+        ],
+        [
+         "Ratios",
+         "\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta},\\quad \\sec\\theta = \\frac{1}{\\cos\\theta},\\quad \\csc\\theta = \\frac{1}{\\sin\\theta}"
+        ],
+        [
+         "Even and odd",
+         "\\cos(-\\theta) = \\cos\\theta,\\quad \\sin(-\\theta) = -\\sin\\theta"
+        ],
+        [
+         "Quarter-turn shifts",
+         "\\sin\\theta = \\cos(\\theta - 90^\\circ),\\quad \\cos\\theta = \\sin(\\theta + 90^\\circ)"
+        ],
+        [
+         "Half-turn shift",
+         "\\cos(\\theta \\pm 180^\\circ) = -\\cos\\theta"
+        ]
+       ]
+      ],
+      [
+       "Sums, doubles and products",
+       [
+        [
+         "Sine of a sum",
+         "\\sin(a \\pm b) = \\sin a\\cos b \\pm \\cos a\\sin b"
+        ],
+        [
+         "Cosine of a sum",
+         "\\cos(a \\pm b) = \\cos a\\cos b \\mp \\sin a\\sin b"
+        ],
+        [
+         "Double angle, sin",
+         "\\sin 2\\theta = 2\\sin\\theta\\cos\\theta"
+        ],
+        [
+         "Double angle, cos",
+         "\\cos 2\\theta = \\cos^2\\theta - \\sin^2\\theta = 2\\cos^2\\theta - 1"
+        ],
+        [
+         "Power reduction",
+         "\\cos^2\\theta = \\frac{1 + \\cos 2\\theta}{2},\\quad \\sin^2\\theta = \\frac{1 - \\cos 2\\theta}{2}"
+        ],
+        [
+         "Product of cosines",
+         "\\cos a\\cos b = \\tfrac12\\left[\\cos(a-b) + \\cos(a+b)\\right]"
+        ],
+        [
+         "Product of sines",
+         "\\sin a\\sin b = \\tfrac12\\left[\\cos(a-b) - \\cos(a+b)\\right]"
+        ],
+        [
+         "Sine times cosine",
+         "\\sin a\\cos b = \\tfrac12\\left[\\sin(a+b) + \\sin(a-b)\\right]"
+        ],
+        [
+         "Combining a cos and a sin",
+         "A\\cos x + B\\sin x = \\sqrt{A^2+B^2}\\,\\cos(x - \\varphi),\\quad \\tan\\varphi = \\frac{B}{A}"
+        ]
+       ]
+      ],
+      [
+       "Euler and complex numbers",
+       [
+        [
+         "Euler's formula",
+         "e^{j\\theta} = \\cos\\theta + j\\sin\\theta"
+        ],
+        [
+         "Cosine from exponentials",
+         "\\cos\\theta = \\frac{e^{j\\theta} + e^{-j\\theta}}{2}"
+        ],
+        [
+         "Sine from exponentials",
+         "\\sin\\theta = \\frac{e^{j\\theta} - e^{-j\\theta}}{2j}"
+        ],
+        [
+         "Useful values",
+         "e^{j\\pi/2} = j,\\quad e^{j\\pi} = -1,\\quad e^{-j\\pi/2} = -j"
+        ],
+        [
+         "Rectangular and polar",
+         "x + jy = |z|e^{j\\theta},\\quad |z| = \\sqrt{x^2+y^2},\\quad \\theta = \\operatorname{atan2}(y,x)"
+        ],
+        [
+         "Multiply and divide",
+         "z_1z_2 = |z_1||z_2|\\,e^{j(\\theta_1+\\theta_2)},\\quad \\frac{z_1}{z_2} = \\frac{|z_1|}{|z_2|}\\,e^{j(\\theta_1-\\theta_2)}"
+        ],
+        [
+         "Conjugate and magnitude",
+         "z^* = x - jy,\\quad zz^* = |z|^2"
+        ],
+        [
+         "De Moivre",
+         "(\\cos\\theta + j\\sin\\theta)^n = \\cos n\\theta + j\\sin n\\theta"
+        ]
+       ]
+      ]
+     ]
+    ],
+    "tg": [
+     "Triangles and geometry",
+     [
+      [
+       "Triangles",
+       [
+        [
+         "Right triangle",
+         "\\sin\\theta = \\frac{\\text{opp}}{\\text{hyp}},\\quad \\cos\\theta = \\frac{\\text{adj}}{\\text{hyp}},\\quad \\tan\\theta = \\frac{\\text{opp}}{\\text{adj}}"
+        ],
+        [
+         "Pythagoras",
+         "a^2 + b^2 = c^2"
+        ],
+        [
+         "Law of sines",
+         "\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C}"
+        ],
+        [
+         "Law of cosines",
+         "c^2 = a^2 + b^2 - 2ab\\cos C"
+        ],
+        [
+         "Area from two sides",
+         "\\text{Area} = \\tfrac12 ab\\sin C"
+        ],
+        [
+         "Angle sum",
+         "A + B + C = 180^\\circ"
+        ]
+       ]
+      ],
+      [
+       "Circles and arcs",
+       [
+        [
+         "Circumference and area",
+         "C = 2\\pi r,\\quad A = \\pi r^2"
+        ],
+        [
+         "Arc length",
+         "s = r\\theta\\quad(\\theta\\ \\text{in radians})"
+        ],
+        [
+         "Sector area",
+         "A = \\tfrac12 r^2\\theta"
+        ],
+        [
+         "Annulus (ring) area",
+         "A = \\pi\\left(b^2 - a^2\\right)"
+        ],
+        [
+         "Ellipse area",
+         "A = \\pi ab"
+        ]
+       ]
+      ],
+      [
+       "Solids",
+       [
+        [
+         "Sphere",
+         "A = 4\\pi R^2,\\quad V = \\tfrac43\\pi R^3"
+        ],
+        [
+         "Cylinder",
+         "A_{\\text{side}} = 2\\pi r h,\\quad V = \\pi r^2 h"
+        ],
+        [
+         "Cone",
+         "V = \\tfrac13\\pi r^2 h"
+        ],
+        [
+         "Spherical cap, half-angle θ₀",
+         "A = 2\\pi R^2\\left(1 - \\cos\\theta_0\\right)"
+        ],
+        [
+         "Solid angle",
+         "\\Omega = \\frac{A}{R^2},\\quad \\text{whole sphere: } 4\\pi\\ \\text{sr}"
+        ]
+       ]
+      ]
+     ]
+    ],
+    "cd": [
      "Derivatives",
      [
       [
@@ -13805,7 +14140,7 @@
       ]
      ]
     ],
-    "i": [
+    "ci": [
      "Integrals",
      [
       [
@@ -13950,7 +14285,7 @@
       ]
      ]
     ],
-    "e": [
+    "ce": [
      "Integrals used in EM",
      [
       [
@@ -14050,243 +14385,8 @@
        ]
       ]
      ]
-    ]
-   }
-  },
-  "trigtable": {
-   "title": "Trig and geometry tables",
-   "sets": {
-    "i": [
-     "Trig values and identities",
-     [
-      [
-       "Special angles",
-       [
-        [
-         "0°",
-         "\\sin 0 = 0,\\quad \\cos 0 = 1,\\quad \\tan 0 = 0"
-        ],
-        [
-         "30° = π/6",
-         "\\sin 30^\\circ = \\tfrac12,\\quad \\cos 30^\\circ = \\tfrac{\\sqrt3}{2},\\quad \\tan 30^\\circ = \\tfrac{1}{\\sqrt3}"
-        ],
-        [
-         "45° = π/4",
-         "\\sin 45^\\circ = \\cos 45^\\circ = \\tfrac{\\sqrt2}{2},\\quad \\tan 45^\\circ = 1"
-        ],
-        [
-         "60° = π/3",
-         "\\sin 60^\\circ = \\tfrac{\\sqrt3}{2},\\quad \\cos 60^\\circ = \\tfrac12,\\quad \\tan 60^\\circ = \\sqrt3"
-        ],
-        [
-         "90° = π/2",
-         "\\sin 90^\\circ = 1,\\quad \\cos 90^\\circ = 0,\\quad \\tan 90^\\circ\\ \\text{undefined}"
-        ],
-        [
-         "Degrees and radians",
-         "\\theta_{\\text{rad}} = \\theta_{\\text{deg}}\\cdot\\frac{\\pi}{180}"
-        ]
-       ]
-      ],
-      [
-       "Basic identities",
-       [
-        [
-         "Pythagorean",
-         "\\sin^2\\theta + \\cos^2\\theta = 1"
-        ],
-        [
-         "Pythagorean, tan and sec",
-         "1 + \\tan^2\\theta = \\sec^2\\theta"
-        ],
-        [
-         "Ratios",
-         "\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta},\\quad \\sec\\theta = \\frac{1}{\\cos\\theta},\\quad \\csc\\theta = \\frac{1}{\\sin\\theta}"
-        ],
-        [
-         "Even and odd",
-         "\\cos(-\\theta) = \\cos\\theta,\\quad \\sin(-\\theta) = -\\sin\\theta"
-        ],
-        [
-         "Quarter-turn shifts",
-         "\\sin\\theta = \\cos(\\theta - 90^\\circ),\\quad \\cos\\theta = \\sin(\\theta + 90^\\circ)"
-        ],
-        [
-         "Half-turn shift",
-         "\\cos(\\theta \\pm 180^\\circ) = -\\cos\\theta"
-        ]
-       ]
-      ],
-      [
-       "Sums, doubles and products",
-       [
-        [
-         "Sine of a sum",
-         "\\sin(a \\pm b) = \\sin a\\cos b \\pm \\cos a\\sin b"
-        ],
-        [
-         "Cosine of a sum",
-         "\\cos(a \\pm b) = \\cos a\\cos b \\mp \\sin a\\sin b"
-        ],
-        [
-         "Double angle, sin",
-         "\\sin 2\\theta = 2\\sin\\theta\\cos\\theta"
-        ],
-        [
-         "Double angle, cos",
-         "\\cos 2\\theta = \\cos^2\\theta - \\sin^2\\theta = 2\\cos^2\\theta - 1"
-        ],
-        [
-         "Power reduction",
-         "\\cos^2\\theta = \\frac{1 + \\cos 2\\theta}{2},\\quad \\sin^2\\theta = \\frac{1 - \\cos 2\\theta}{2}"
-        ],
-        [
-         "Product of cosines",
-         "\\cos a\\cos b = \\tfrac12\\left[\\cos(a-b) + \\cos(a+b)\\right]"
-        ],
-        [
-         "Product of sines",
-         "\\sin a\\sin b = \\tfrac12\\left[\\cos(a-b) - \\cos(a+b)\\right]"
-        ],
-        [
-         "Sine times cosine",
-         "\\sin a\\cos b = \\tfrac12\\left[\\sin(a+b) + \\sin(a-b)\\right]"
-        ],
-        [
-         "Combining a cos and a sin",
-         "A\\cos x + B\\sin x = \\sqrt{A^2+B^2}\\,\\cos(x - \\varphi),\\quad \\tan\\varphi = \\frac{B}{A}"
-        ]
-       ]
-      ],
-      [
-       "Euler and complex numbers",
-       [
-        [
-         "Euler's formula",
-         "e^{j\\theta} = \\cos\\theta + j\\sin\\theta"
-        ],
-        [
-         "Cosine from exponentials",
-         "\\cos\\theta = \\frac{e^{j\\theta} + e^{-j\\theta}}{2}"
-        ],
-        [
-         "Sine from exponentials",
-         "\\sin\\theta = \\frac{e^{j\\theta} - e^{-j\\theta}}{2j}"
-        ],
-        [
-         "Useful values",
-         "e^{j\\pi/2} = j,\\quad e^{j\\pi} = -1,\\quad e^{-j\\pi/2} = -j"
-        ],
-        [
-         "Rectangular and polar",
-         "x + jy = |z|e^{j\\theta},\\quad |z| = \\sqrt{x^2+y^2},\\quad \\theta = \\operatorname{atan2}(y,x)"
-        ],
-        [
-         "Multiply and divide",
-         "z_1z_2 = |z_1||z_2|\\,e^{j(\\theta_1+\\theta_2)},\\quad \\frac{z_1}{z_2} = \\frac{|z_1|}{|z_2|}\\,e^{j(\\theta_1-\\theta_2)}"
-        ],
-        [
-         "Conjugate and magnitude",
-         "z^* = x - jy,\\quad zz^* = |z|^2"
-        ],
-        [
-         "De Moivre",
-         "(\\cos\\theta + j\\sin\\theta)^n = \\cos n\\theta + j\\sin n\\theta"
-        ]
-       ]
-      ]
-     ]
     ],
-    "g": [
-     "Triangles and geometry",
-     [
-      [
-       "Triangles",
-       [
-        [
-         "Right triangle",
-         "\\sin\\theta = \\frac{\\text{opp}}{\\text{hyp}},\\quad \\cos\\theta = \\frac{\\text{adj}}{\\text{hyp}},\\quad \\tan\\theta = \\frac{\\text{opp}}{\\text{adj}}"
-        ],
-        [
-         "Pythagoras",
-         "a^2 + b^2 = c^2"
-        ],
-        [
-         "Law of sines",
-         "\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C}"
-        ],
-        [
-         "Law of cosines",
-         "c^2 = a^2 + b^2 - 2ab\\cos C"
-        ],
-        [
-         "Area from two sides",
-         "\\text{Area} = \\tfrac12 ab\\sin C"
-        ],
-        [
-         "Angle sum",
-         "A + B + C = 180^\\circ"
-        ]
-       ]
-      ],
-      [
-       "Circles and arcs",
-       [
-        [
-         "Circumference and area",
-         "C = 2\\pi r,\\quad A = \\pi r^2"
-        ],
-        [
-         "Arc length",
-         "s = r\\theta\\quad(\\theta\\ \\text{in radians})"
-        ],
-        [
-         "Sector area",
-         "A = \\tfrac12 r^2\\theta"
-        ],
-        [
-         "Annulus (ring) area",
-         "A = \\pi\\left(b^2 - a^2\\right)"
-        ],
-        [
-         "Ellipse area",
-         "A = \\pi ab"
-        ]
-       ]
-      ],
-      [
-       "Solids",
-       [
-        [
-         "Sphere",
-         "A = 4\\pi R^2,\\quad V = \\tfrac43\\pi R^3"
-        ],
-        [
-         "Cylinder",
-         "A_{\\text{side}} = 2\\pi r h,\\quad V = \\pi r^2 h"
-        ],
-        [
-         "Cone",
-         "V = \\tfrac13\\pi r^2 h"
-        ],
-        [
-         "Spherical cap, half-angle θ₀",
-         "A = 2\\pi R^2\\left(1 - \\cos\\theta_0\\right)"
-        ],
-        [
-         "Solid angle",
-         "\\Omega = \\frac{A}{R^2},\\quad \\text{whole sphere: } 4\\pi\\ \\text{sr}"
-        ]
-       ]
-      ]
-     ]
-    ]
-   }
-  },
-  "vectable": {
-   "title": "Vector calculus tables",
-   "sets": {
-    "c": [
+    "vc": [
      "Coordinates and elements",
      [
       [
@@ -14396,7 +14496,7 @@
       ]
      ]
     ],
-    "o": [
+    "vo": [
      "Gradient, divergence, curl",
      [
       [
@@ -14473,7 +14573,7 @@
       ]
      ]
     ],
-    "a": [
+    "va": [
      "Vector algebra and theorems",
      [
       [
@@ -14555,10 +14655,10 @@
     ]
    }
   },
-  "phasortable": {
-   "title": "Phasor tables",
+  "tltable": {
+   "title": "Wave and transmission line tables",
    "sets": {
-    "p": [
+    "pp": [
      "Phasors",
      [
       [
@@ -14637,13 +14737,253 @@
        ]
       ]
      ]
+    ],
+    "ll": [
+     "Line basics",
+     [
+      [
+       "Line parameters",
+       [
+        [
+         "Propagation constant",
+         "\\gamma = \\alpha + j\\beta = \\sqrt{(R' + j\\omega L')(G' + j\\omega C')}"
+        ],
+        [
+         "Characteristic impedance",
+         "Z_0 = \\sqrt{\\frac{R' + j\\omega L'}{G' + j\\omega C'}}"
+        ],
+        [
+         "Lossless line",
+         "\\beta = \\omega\\sqrt{L'C'},\\quad Z_0 = \\sqrt{\\frac{L'}{C'}},\\quad u_p = \\frac{1}{\\sqrt{L'C'}} = \\frac{c}{\\sqrt{\\varepsilon_r}}"
+        ],
+        [
+         "Wavelength on the line",
+         "\\lambda = \\frac{u_p}{f} = \\frac{\\lambda_0}{\\sqrt{\\varepsilon_r}}"
+        ]
+       ]
+      ],
+      [
+       "Coax (radii a < b)",
+       [
+        [
+         "R′",
+         "R' = \\frac{R_s}{2\\pi}\\left(\\frac1a + \\frac1b\\right),\\quad R_s = \\sqrt{\\frac{\\pi f\\mu_c}{\\sigma_c}}"
+        ],
+        [
+         "L′ and C′",
+         "L' = \\frac{\\mu}{2\\pi}\\ln\\frac{b}{a},\\quad C' = \\frac{2\\pi\\varepsilon}{\\ln(b/a)}"
+        ],
+        [
+         "G′",
+         "G' = \\frac{2\\pi\\sigma}{\\ln(b/a)}"
+        ],
+        [
+         "Z₀ (lossless)",
+         "Z_0 = \\frac{60}{\\sqrt{\\varepsilon_r}}\\ln\\frac{b}{a}\\ \\Omega"
+        ]
+       ]
+      ],
+      [
+       "Two-wire line (diameter d, spacing D)",
+       [
+        [
+         "R′",
+         "R' = \\frac{2R_s}{\\pi d}"
+        ],
+        [
+         "L′ and C′",
+         "L' = \\frac{\\mu}{\\pi}\\ln\\!\\left[\\tfrac{D}{d} + \\sqrt{\\left(\\tfrac{D}{d}\\right)^2 - 1}\\right],\\quad C' = \\frac{\\pi\\varepsilon}{\\ln\\!\\left[\\tfrac{D}{d} + \\sqrt{\\left(\\tfrac{D}{d}\\right)^2 - 1}\\right]}"
+        ],
+        [
+         "Z₀ (lossless)",
+         "Z_0 = \\frac{120}{\\sqrt{\\varepsilon_r}}\\ln\\!\\left[\\tfrac{D}{d} + \\sqrt{\\left(\\tfrac{D}{d}\\right)^2 - 1}\\right]\\ \\Omega"
+        ]
+       ]
+      ],
+      [
+       "Parallel plates (width w, gap d)",
+       [
+        [
+         "R′ and G′",
+         "R' = \\frac{2R_s}{w},\\quad G' = \\frac{\\sigma w}{d}"
+        ],
+        [
+         "L′ and C′",
+         "L' = \\frac{\\mu d}{w},\\quad C' = \\frac{\\varepsilon w}{d}"
+        ],
+        [
+         "Z₀ (lossless)",
+         "Z_0 = \\frac{120\\pi}{\\sqrt{\\varepsilon_r}}\\,\\frac{d}{w}\\ \\Omega"
+        ]
+       ]
+      ]
+     ]
+    ],
+    "lz": [
+     "Impedance and reflection",
+     [
+      [
+       "Reflection",
+       [
+        [
+         "Load reflection coefficient",
+         "\\Gamma = \\frac{Z_L - Z_0}{Z_L + Z_0} = \\frac{z_L - 1}{z_L + 1}"
+        ],
+        [
+         "Voltage on the line",
+         "\\tilde V(d) = V_0^+\\left(e^{j\\beta d} + \\Gamma e^{-j\\beta d}\\right)"
+        ],
+        [
+         "Γ seen at distance d",
+         "\\Gamma_d = \\Gamma e^{-j2\\beta d}"
+        ],
+        [
+         "VSWR",
+         "S = \\frac{|\\tilde V|_{\\max}}{|\\tilde V|_{\\min}} = \\frac{1 + |\\Gamma|}{1 - |\\Gamma|},\\quad |\\Gamma| = \\frac{S - 1}{S + 1}"
+        ],
+        [
+         "Voltage maxima",
+         "d_{\\max} = \\frac{\\theta_r\\lambda}{4\\pi} + \\frac{n\\lambda}{2},\\quad |\\tilde V|_{\\max} = |V_0^+|(1 + |\\Gamma|)"
+        ],
+        [
+         "Voltage minima",
+         "d_{\\min} = d_{\\max} \\pm \\frac{\\lambda}{4},\\quad |\\tilde V|_{\\min} = |V_0^+|(1 - |\\Gamma|)"
+        ],
+        [
+         "Power to the load",
+         "P_{\\text{av}} = \\frac{|V_0^+|^2}{2Z_0}\\left(1 - |\\Gamma|^2\\right)"
+        ]
+       ]
+      ],
+      [
+       "Input impedance (lossless)",
+       [
+        [
+         "General",
+         "Z_{\\text{in}} = Z_0\\,\\frac{Z_L + jZ_0\\tan\\beta\\ell}{Z_0 + jZ_L\\tan\\beta\\ell}"
+        ],
+        [
+         "Shorted line",
+         "Z_{\\text{in}}^{\\text{sc}} = jZ_0\\tan\\beta\\ell"
+        ],
+        [
+         "Open line",
+         "Z_{\\text{in}}^{\\text{oc}} = -jZ_0\\cot\\beta\\ell"
+        ],
+        [
+         "From open and short",
+         "Z_0 = \\sqrt{Z_{\\text{in}}^{\\text{sc}}Z_{\\text{in}}^{\\text{oc}}}"
+        ],
+        [
+         "Half-wave line",
+         "\\ell = \\frac{n\\lambda}{2}:\\quad Z_{\\text{in}} = Z_L"
+        ],
+        [
+         "Quarter-wave line",
+         "\\ell = \\frac{\\lambda}{4} + \\frac{n\\lambda}{2}:\\quad Z_{\\text{in}} = \\frac{Z_0^2}{Z_L}"
+        ],
+        [
+         "Matched line",
+         "Z_L = Z_0:\\quad Z_{\\text{in}} = Z_0,\\ \\Gamma = 0"
+        ],
+        [
+         "Electrical length",
+         "\\beta\\ell = \\frac{2\\pi\\ell}{\\lambda}\\ \\text{rad} = 360^\\circ\\,\\frac{\\ell}{\\lambda}"
+        ]
+       ]
+      ]
+     ]
+    ],
+    "lm": [
+     "Smith chart, matching, transients",
+     [
+      [
+       "Smith chart",
+       [
+        [
+         "Normalized impedance",
+         "z = \\frac{Z}{Z_0} = r + jx,\\quad y = \\frac1z = g + jb"
+        ],
+        [
+         "z and Γ",
+         "\\Gamma = \\frac{z - 1}{z + 1},\\quad z = \\frac{1 + \\Gamma}{1 - \\Gamma}"
+        ],
+        [
+         "Moving toward the generator",
+         "\\text{rotate clockwise by } 2\\beta d"
+        ],
+        [
+         "One full turn",
+         "\\text{half a wavelength } (\\lambda/2)"
+        ],
+        [
+         "Impedance to admittance",
+         "y\\ \\text{is } z\\ \\text{rotated by } 180^\\circ\\ (\\lambda/4)"
+        ]
+       ]
+      ],
+      [
+       "Matching",
+       [
+        [
+         "Quarter-wave transformer (real load)",
+         "Z_1 = \\sqrt{Z_0R_L}"
+        ],
+        [
+         "Shunt stub",
+         "y_{\\text{in}}(d) = 1 + jb,\\quad y_{\\text{stub}} = -jb"
+        ],
+        [
+         "Shorted stub",
+         "y_{\\text{stub}} = -j\\cot\\beta\\ell = -jb\\ \\Rightarrow\\ \\ell = \\frac{\\lambda}{2\\pi}\\cot^{-1}b"
+        ],
+        [
+         "Open stub (add λ/2 if ℓ comes out negative)",
+         "y_{\\text{stub}} = j\\tan\\beta\\ell = -jb\\ \\Rightarrow\\ \\ell = \\frac{\\lambda}{2\\pi}\\tan^{-1}(-b)"
+        ],
+        [
+         "Series element",
+         "z_{\\text{in}}(d) = 1 + jx,\\quad \\text{add } -jx\\ \\text{in series}"
+        ],
+        [
+         "Lumped element at f",
+         "jX > 0:\\ L = \\frac{X}{\\omega},\\qquad jX < 0:\\ C = \\frac{1}{\\omega|X|}"
+        ]
+       ]
+      ],
+      [
+       "Transients (step source)",
+       [
+        [
+         "First wave launched",
+         "V_1^+ = \\frac{V_gZ_0}{R_g + Z_0}"
+        ],
+        [
+         "Reflection at the ends",
+         "\\Gamma_L = \\frac{R_L - Z_0}{R_L + Z_0},\\quad \\Gamma_g = \\frac{R_g - Z_0}{R_g + Z_0}"
+        ],
+        [
+         "One-way delay",
+         "T = \\frac{\\ell}{u_p}"
+        ],
+        [
+         "Steady state",
+         "V_\\infty = \\frac{V_gR_L}{R_g + R_L},\\quad I_\\infty = \\frac{V_g}{R_g + R_L}"
+        ],
+        [
+         "Current waves",
+         "I^+ = \\frac{V^+}{Z_0},\\quad I^- = -\\frac{V^-}{Z_0}"
+        ]
+       ]
+      ]
+     ]
     ]
    }
   },
   "estable": {
-   "title": "Electrostatics tables",
+   "title": "Electrostatics and current tables",
    "sets": {
-    "f": [
+    "ef": [
      "Fields and potentials",
      [
       [
@@ -14710,7 +15050,7 @@
       ]
      ]
     ],
-    "c": [
+    "ec": [
      "Capacitance, energy, boundaries",
      [
       [
@@ -14786,7 +15126,7 @@
       ]
      ]
     ],
-    "m": [
+    "em": [
      "Constants and materials",
      [
       [
@@ -14860,13 +15200,8 @@
        ]
       ]
      ]
-    ]
-   }
-  },
-  "condtable": {
-   "title": "Conductor tables",
-   "sets": {
-    "c": [
+    ],
+    "cc": [
      "Current and conductors",
      [
       [
@@ -14964,9 +15299,9 @@
    }
   },
   "mstable": {
-   "title": "Magnetostatics tables",
+   "title": "Magnetics and induction tables",
    "sets": {
-    "f": [
+    "mf": [
      "Forces and fields",
      [
       [
@@ -15049,7 +15384,7 @@
       ]
      ]
     ],
-    "i": [
+    "mi": [
      "Inductance, energy, materials",
      [
       [
@@ -15149,13 +15484,8 @@
        ]
       ]
      ]
-    ]
-   }
-  },
-  "tvtable": {
-   "title": "Maxwell's equations tables",
-   "sets": {
-    "m": [
+    ],
+    "tm": [
      "Maxwell's equations",
      [
       [
@@ -15215,7 +15545,7 @@
       ]
      ]
     ],
-    "i": [
+    "ti": [
      "Induction and boundaries",
      [
       [
@@ -15304,7 +15634,7 @@
   "pwtable": {
    "title": "Plane wave tables",
    "sets": {
-    "w": [
+    "ww": [
      "Plane waves",
      [
       [
@@ -15400,7 +15730,7 @@
       ]
      ]
     ],
-    "p": [
+    "pp": [
      "Polarization",
      [
       [
@@ -15458,13 +15788,8 @@
        ]
       ]
      ]
-    ]
-   }
-  },
-  "bndtable": {
-   "title": "Reflection and refraction tables",
-   "sets": {
-    "n": [
+    ],
+    "bn": [
      "Normal incidence",
      [
       [
@@ -15515,7 +15840,7 @@
       ]
      ]
     ],
-    "o": [
+    "bo": [
      "Oblique incidence",
      [
       [
@@ -15565,251 +15890,6 @@
         [
          "Power fractions",
          "R = |\\Gamma|^2,\\quad T = 1 - R\\ \\ (\\text{lossless})"
-        ]
-       ]
-      ]
-     ]
-    ]
-   }
-  },
-  "tltable": {
-   "title": "Transmission line tables",
-   "sets": {
-    "l": [
-     "Line basics",
-     [
-      [
-       "Line parameters",
-       [
-        [
-         "Propagation constant",
-         "\\gamma = \\alpha + j\\beta = \\sqrt{(R' + j\\omega L')(G' + j\\omega C')}"
-        ],
-        [
-         "Characteristic impedance",
-         "Z_0 = \\sqrt{\\frac{R' + j\\omega L'}{G' + j\\omega C'}}"
-        ],
-        [
-         "Lossless line",
-         "\\beta = \\omega\\sqrt{L'C'},\\quad Z_0 = \\sqrt{\\frac{L'}{C'}},\\quad u_p = \\frac{1}{\\sqrt{L'C'}} = \\frac{c}{\\sqrt{\\varepsilon_r}}"
-        ],
-        [
-         "Wavelength on the line",
-         "\\lambda = \\frac{u_p}{f} = \\frac{\\lambda_0}{\\sqrt{\\varepsilon_r}}"
-        ]
-       ]
-      ],
-      [
-       "Coax (radii a < b)",
-       [
-        [
-         "R′",
-         "R' = \\frac{R_s}{2\\pi}\\left(\\frac1a + \\frac1b\\right),\\quad R_s = \\sqrt{\\frac{\\pi f\\mu_c}{\\sigma_c}}"
-        ],
-        [
-         "L′ and C′",
-         "L' = \\frac{\\mu}{2\\pi}\\ln\\frac{b}{a},\\quad C' = \\frac{2\\pi\\varepsilon}{\\ln(b/a)}"
-        ],
-        [
-         "G′",
-         "G' = \\frac{2\\pi\\sigma}{\\ln(b/a)}"
-        ],
-        [
-         "Z₀ (lossless)",
-         "Z_0 = \\frac{60}{\\sqrt{\\varepsilon_r}}\\ln\\frac{b}{a}\\ \\Omega"
-        ]
-       ]
-      ],
-      [
-       "Two-wire line (diameter d, spacing D)",
-       [
-        [
-         "R′",
-         "R' = \\frac{2R_s}{\\pi d}"
-        ],
-        [
-         "L′ and C′",
-         "L' = \\frac{\\mu}{\\pi}\\ln\\!\\left[\\tfrac{D}{d} + \\sqrt{\\left(\\tfrac{D}{d}\\right)^2 - 1}\\right],\\quad C' = \\frac{\\pi\\varepsilon}{\\ln\\!\\left[\\tfrac{D}{d} + \\sqrt{\\left(\\tfrac{D}{d}\\right)^2 - 1}\\right]}"
-        ],
-        [
-         "Z₀ (lossless)",
-         "Z_0 = \\frac{120}{\\sqrt{\\varepsilon_r}}\\ln\\!\\left[\\tfrac{D}{d} + \\sqrt{\\left(\\tfrac{D}{d}\\right)^2 - 1}\\right]\\ \\Omega"
-        ]
-       ]
-      ],
-      [
-       "Parallel plates (width w, gap d)",
-       [
-        [
-         "R′ and G′",
-         "R' = \\frac{2R_s}{w},\\quad G' = \\frac{\\sigma w}{d}"
-        ],
-        [
-         "L′ and C′",
-         "L' = \\frac{\\mu d}{w},\\quad C' = \\frac{\\varepsilon w}{d}"
-        ],
-        [
-         "Z₀ (lossless)",
-         "Z_0 = \\frac{120\\pi}{\\sqrt{\\varepsilon_r}}\\,\\frac{d}{w}\\ \\Omega"
-        ]
-       ]
-      ]
-     ]
-    ],
-    "z": [
-     "Impedance and reflection",
-     [
-      [
-       "Reflection",
-       [
-        [
-         "Load reflection coefficient",
-         "\\Gamma = \\frac{Z_L - Z_0}{Z_L + Z_0} = \\frac{z_L - 1}{z_L + 1}"
-        ],
-        [
-         "Voltage on the line",
-         "\\tilde V(d) = V_0^+\\left(e^{j\\beta d} + \\Gamma e^{-j\\beta d}\\right)"
-        ],
-        [
-         "Γ seen at distance d",
-         "\\Gamma_d = \\Gamma e^{-j2\\beta d}"
-        ],
-        [
-         "VSWR",
-         "S = \\frac{|\\tilde V|_{\\max}}{|\\tilde V|_{\\min}} = \\frac{1 + |\\Gamma|}{1 - |\\Gamma|},\\quad |\\Gamma| = \\frac{S - 1}{S + 1}"
-        ],
-        [
-         "Voltage maxima",
-         "d_{\\max} = \\frac{\\theta_r\\lambda}{4\\pi} + \\frac{n\\lambda}{2},\\quad |\\tilde V|_{\\max} = |V_0^+|(1 + |\\Gamma|)"
-        ],
-        [
-         "Voltage minima",
-         "d_{\\min} = d_{\\max} \\pm \\frac{\\lambda}{4},\\quad |\\tilde V|_{\\min} = |V_0^+|(1 - |\\Gamma|)"
-        ],
-        [
-         "Power to the load",
-         "P_{\\text{av}} = \\frac{|V_0^+|^2}{2Z_0}\\left(1 - |\\Gamma|^2\\right)"
-        ]
-       ]
-      ],
-      [
-       "Input impedance (lossless)",
-       [
-        [
-         "General",
-         "Z_{\\text{in}} = Z_0\\,\\frac{Z_L + jZ_0\\tan\\beta\\ell}{Z_0 + jZ_L\\tan\\beta\\ell}"
-        ],
-        [
-         "Shorted line",
-         "Z_{\\text{in}}^{\\text{sc}} = jZ_0\\tan\\beta\\ell"
-        ],
-        [
-         "Open line",
-         "Z_{\\text{in}}^{\\text{oc}} = -jZ_0\\cot\\beta\\ell"
-        ],
-        [
-         "From open and short",
-         "Z_0 = \\sqrt{Z_{\\text{in}}^{\\text{sc}}Z_{\\text{in}}^{\\text{oc}}}"
-        ],
-        [
-         "Half-wave line",
-         "\\ell = \\frac{n\\lambda}{2}:\\quad Z_{\\text{in}} = Z_L"
-        ],
-        [
-         "Quarter-wave line",
-         "\\ell = \\frac{\\lambda}{4} + \\frac{n\\lambda}{2}:\\quad Z_{\\text{in}} = \\frac{Z_0^2}{Z_L}"
-        ],
-        [
-         "Matched line",
-         "Z_L = Z_0:\\quad Z_{\\text{in}} = Z_0,\\ \\Gamma = 0"
-        ],
-        [
-         "Electrical length",
-         "\\beta\\ell = \\frac{2\\pi\\ell}{\\lambda}\\ \\text{rad} = 360^\\circ\\,\\frac{\\ell}{\\lambda}"
-        ]
-       ]
-      ]
-     ]
-    ],
-    "m": [
-     "Smith chart, matching, transients",
-     [
-      [
-       "Smith chart",
-       [
-        [
-         "Normalized impedance",
-         "z = \\frac{Z}{Z_0} = r + jx,\\quad y = \\frac1z = g + jb"
-        ],
-        [
-         "z and Γ",
-         "\\Gamma = \\frac{z - 1}{z + 1},\\quad z = \\frac{1 + \\Gamma}{1 - \\Gamma}"
-        ],
-        [
-         "Moving toward the generator",
-         "\\text{rotate clockwise by } 2\\beta d"
-        ],
-        [
-         "One full turn",
-         "\\text{half a wavelength } (\\lambda/2)"
-        ],
-        [
-         "Impedance to admittance",
-         "y\\ \\text{is } z\\ \\text{rotated by } 180^\\circ\\ (\\lambda/4)"
-        ]
-       ]
-      ],
-      [
-       "Matching",
-       [
-        [
-         "Quarter-wave transformer (real load)",
-         "Z_1 = \\sqrt{Z_0R_L}"
-        ],
-        [
-         "Shunt stub",
-         "y_{\\text{in}}(d) = 1 + jb,\\quad y_{\\text{stub}} = -jb"
-        ],
-        [
-         "Shorted stub",
-         "y_{\\text{stub}} = -j\\cot\\beta\\ell = -jb\\ \\Rightarrow\\ \\ell = \\frac{\\lambda}{2\\pi}\\cot^{-1}b"
-        ],
-        [
-         "Open stub (add λ/2 if ℓ comes out negative)",
-         "y_{\\text{stub}} = j\\tan\\beta\\ell = -jb\\ \\Rightarrow\\ \\ell = \\frac{\\lambda}{2\\pi}\\tan^{-1}(-b)"
-        ],
-        [
-         "Series element",
-         "z_{\\text{in}}(d) = 1 + jx,\\quad \\text{add } -jx\\ \\text{in series}"
-        ],
-        [
-         "Lumped element at f",
-         "jX > 0:\\ L = \\frac{X}{\\omega},\\qquad jX < 0:\\ C = \\frac{1}{\\omega|X|}"
-        ]
-       ]
-      ],
-      [
-       "Transients (step source)",
-       [
-        [
-         "First wave launched",
-         "V_1^+ = \\frac{V_gZ_0}{R_g + Z_0}"
-        ],
-        [
-         "Reflection at the ends",
-         "\\Gamma_L = \\frac{R_L - Z_0}{R_L + Z_0},\\quad \\Gamma_g = \\frac{R_g - Z_0}{R_g + Z_0}"
-        ],
-        [
-         "One-way delay",
-         "T = \\frac{\\ell}{u_p}"
-        ],
-        [
-         "Steady state",
-         "V_\\infty = \\frac{V_gR_L}{R_g + R_L},\\quad I_\\infty = \\frac{V_g}{R_g + R_L}"
-        ],
-        [
-         "Current waves",
-         "I^+ = \\frac{V^+}{Z_0},\\quad I^- = -\\frac{V^-}{Z_0}"
         ]
        ]
       ]

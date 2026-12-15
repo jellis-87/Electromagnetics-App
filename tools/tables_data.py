@@ -536,38 +536,29 @@ TL = {
  ]],
 }
 
+def merge(*parts):
+    """Combine several tables' sets into one, prefixing keys so they stay unique."""
+    out = {}
+    for prefix, sets in parts:
+        for k, v in sets.items():
+            out[prefix + k] = v
+    return out
+
+# One table widget per group (see content/topics.json); each is listed under every topic of its group.
 TABLES = {
- "calctable": {"title": "Derivative and integral tables", "topics": ["calculus"],
-   "lead": r"The derivatives and integrals that come up most, plus the ones that keep showing up in electromagnetics problems. Here $a$ and $b$ are constants, and every indefinite integral gets its own $+\,C$.",
-   "sets": CALC},
- "trigtable": {"title": "Trig and geometry tables", "topics": ["trig"],
-   "lead": "Special-angle values, identities, Euler's formula, triangle laws, and areas and volumes of common shapes.",
-   "sets": TRIG},
- "vectable": {"title": "Vector calculus tables", "topics": ["vectors"],
-   "lead": "Coordinate conversions, differential elements, and gradient, divergence, curl and Laplacian in all three coordinate systems.",
-   "sets": VEC},
- "phasortable": {"title": "Phasor tables", "topics": ["phasors"],
-   "lead": r"How time-domain signals and operations map to phasors, with circuit and wave relations. Phasors here use peak amplitudes.",
-   "sets": PHASOR},
- "estable": {"title": "Electrostatics tables", "topics": ["electrostatics"],
-   "lead": r"Fields of standard charge distributions, capacitances, boundary conditions, and physical constants and permittivities.",
-   "sets": ES},
- "condtable": {"title": "Conductor tables", "topics": ["conductors"],
-   "lead": "Current, resistance and power relations, and conductivities of common materials.",
-   "sets": COND},
- "mstable": {"title": "Magnetostatics tables", "topics": ["magnetostatics"],
-   "lead": "Fields of standard current distributions, forces, inductances, boundary conditions and permeabilities.",
-   "sets": MS},
- "tvtable": {"title": "Maxwell's equations tables", "topics": ["time-varying"],
-   "lead": "Maxwell's equations in differential, integral and phasor form, induction, displacement current and general boundary conditions.",
-   "sets": TV},
- "pwtable": {"title": "Plane wave tables", "topics": ["plane-waves", "polarization"],
-   "lead": "Plane waves in lossless and lossy media, the usual approximations, skin depth, power density and polarization.",
-   "sets": {**PW, **POL}},
- "bndtable": {"title": "Reflection and refraction tables", "topics": ["boundaries"],
-   "lead": "Reflection and transmission at normal and oblique incidence, Snell's law, critical and Brewster angles.",
-   "sets": BND},
- "tltable": {"title": "Transmission line tables", "topics": ["tline", "reflection", "smith", "matching", "transients"],
-   "lead": "Line parameters for coax, two-wire and parallel-plate lines, input impedance, reflection, the Smith chart, matching and transients.",
-   "sets": TL},
+ "mathtable": {"title": "Math tables", "topics": ["trig", "calculus", "vectors"],
+   "lead": r"Trig values and identities, geometry, derivatives and integrals (including the ones that keep showing up in EM problems), and vector calculus in all three coordinate systems. Here $a$ and $b$ are constants, and every indefinite integral gets its own $+\,C$.",
+   "sets": merge(("t", TRIG), ("c", CALC), ("v", VEC))},
+ "tltable": {"title": "Wave and transmission line tables", "topics": ["phasors", "tline", "reflection", "smith", "matching", "transients"],
+   "lead": "Phasors and wave relations, line parameters for coax, two-wire and parallel-plate lines, input impedance, reflection, the Smith chart, matching and transients.",
+   "sets": merge(("p", PHASOR), ("l", TL))},
+ "estable": {"title": "Electrostatics and current tables", "topics": ["electrostatics", "conductors"],
+   "lead": "Fields of standard charge distributions, capacitances, boundary conditions, constants and permittivities, and current, resistance and conductivities.",
+   "sets": merge(("e", ES), ("c", COND))},
+ "mstable": {"title": "Magnetics and induction tables", "topics": ["magnetostatics", "time-varying"],
+   "lead": "Fields of standard current distributions, forces, inductances and permeabilities, then Maxwell's equations, induction, displacement current and general boundary conditions.",
+   "sets": merge(("m", MS), ("t", TV))},
+ "pwtable": {"title": "Plane wave tables", "topics": ["plane-waves", "polarization", "boundaries"],
+   "lead": "Plane waves in lossless and lossy media, skin depth and power density, polarization, and reflection and refraction at normal and oblique incidence.",
+   "sets": merge(("w", PW), ("p", POL), ("b", BND))},
 }
