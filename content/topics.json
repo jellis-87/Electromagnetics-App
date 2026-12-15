@@ -2,6 +2,16 @@
  "format": "Topics organize every card, problem, term and widget. Content items list one or more topic ids in their topics field; the first is the primary topic.",
  "topics": [
   {
+   "id": "trig",
+   "title": "Trigonometry and geometry review",
+   "blurb": "The unit circle, identities, triangles, and the areas, volumes and coordinates that show up in field problems.",
+   "widgets": [
+    "unitcircle",
+    "triangle"
+   ],
+   "available": true
+  },
+  {
    "id": "calculus",
    "title": "Calculus review",
    "blurb": "Derivatives, partial derivatives and integration techniques used throughout the course.",
@@ -153,6 +163,14 @@
   }
  ],
  "widgets": {
+  "unitcircle": {
+   "title": "Unit circle",
+   "topic": "trig"
+  },
+  "triangle": {
+   "title": "Triangle solver",
+   "topic": "trig"
+  },
   "waves": {
    "title": "Standing waves",
    "topic": "reflection"

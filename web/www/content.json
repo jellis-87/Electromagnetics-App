@@ -1,6 +1,22 @@
 {
  "topics": [
   {
+   "id": "trig",
+   "title": "Trigonometry and geometry review",
+   "blurb": "The unit circle, identities, triangles, and the areas, volumes and coordinates that show up in field problems.",
+   "widgets": [
+    "unitcircle",
+    "triangle"
+   ],
+   "available": true,
+   "counts": {
+    "cards": 30,
+    "problems": 17,
+    "terms": 14,
+    "quiz": 13
+   }
+  },
+  {
    "id": "calculus",
    "title": "Calculus review",
    "blurb": "Derivatives, partial derivatives and integration techniques used throughout the course.",
@@ -27,7 +43,7 @@
    "available": true,
    "counts": {
     "cards": 24,
-    "problems": 13,
+    "problems": 16,
     "terms": 18,
     "quiz": 8
    }
@@ -121,7 +137,7 @@
    "available": true,
    "counts": {
     "cards": 25,
-    "problems": 15,
+    "problems": 17,
     "terms": 20,
     "quiz": 9
    }
@@ -139,7 +155,7 @@
    "available": true,
    "counts": {
     "cards": 28,
-    "problems": 19,
+    "problems": 20,
     "terms": 21,
     "quiz": 10
    }
@@ -154,7 +170,7 @@
    "available": true,
    "counts": {
     "cards": 14,
-    "problems": 9,
+    "problems": 10,
     "terms": 11,
     "quiz": 6
    }
@@ -242,6 +258,14 @@
   }
  ],
  "widgets": {
+  "unitcircle": {
+   "title": "Unit circle",
+   "topic": "trig"
+  },
+  "triangle": {
+   "title": "Triangle solver",
+   "topic": "trig"
+  },
   "waves": {
    "title": "Standing waves",
    "topic": "reflection"
@@ -2564,6 +2588,276 @@
    "kind": "concept",
    "topics": [
     "reflection"
+   ]
+  },
+  {
+   "id": "card-trig-01",
+   "front": "SOH CAH TOA?",
+   "back": "$$\\sin\\theta=\\frac{\\text{opposite}}{\\text{hypotenuse}},\\quad\\cos\\theta=\\frac{\\text{adjacent}}{\\text{hypotenuse}},\\quad\\tan\\theta=\\frac{\\text{opposite}}{\\text{adjacent}}$$For an acute angle $\\theta$ in a right triangle.",
+   "kind": "equation",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-02",
+   "front": "Degrees to radians and back?",
+   "back": "$$\\theta_{\\text{rad}}=\\theta_{\\deg}\\cdot\\frac{\\pi}{180},\\qquad\\theta_{\\deg}=\\theta_{\\text{rad}}\\cdot\\frac{180}{\\pi}$$$1\\ \\text{rad}\\approx57.3^\\circ$. Calculators and code expect radians for $\\sin$ and $\\cos$.",
+   "kind": "equation",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-03",
+   "front": "How does the unit circle define $\\sin$ and $\\cos$?",
+   "back": "The point at angle $\\theta$ (counterclockwise from $+x$) on a circle of radius 1 is $(\\cos\\theta,\\sin\\theta)$. That works for every angle, not just acute ones, and $\\tan\\theta=\\sin\\theta/\\cos\\theta$ is the slope of the radius.",
+   "kind": "concept",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-04",
+   "front": "Values at $0$, $30^\\circ$, $45^\\circ$, $60^\\circ$, $90^\\circ$?",
+   "back": "$$\\sin:\\ 0,\\ \\tfrac12,\\ \\tfrac{\\sqrt2}{2},\\ \\tfrac{\\sqrt3}{2},\\ 1$$$$\\cos:\\ 1,\\ \\tfrac{\\sqrt3}{2},\\ \\tfrac{\\sqrt2}{2},\\ \\tfrac12,\\ 0$$Sine counts up as $\\sqrt{0},\\sqrt1,\\sqrt2,\\sqrt3,\\sqrt4$ over 2; cosine counts down.",
+   "kind": "equation",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-05",
+   "front": "Which functions are positive in each quadrant?",
+   "back": "Quadrant I: all. II: $\\sin$. III: $\\tan$. IV: $\\cos$. (\"All Students Take Calculus\".) The magnitude comes from the reference angle, the acute angle to the $x$ axis.",
+   "kind": "concept",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-06",
+   "front": "Pythagorean identities?",
+   "back": "$$\\sin^2\\theta+\\cos^2\\theta=1,\\qquad1+\\tan^2\\theta=\\sec^2\\theta$$",
+   "kind": "equation",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-07",
+   "front": "Even and odd symmetry?",
+   "back": "$$\\cos(-\\theta)=\\cos\\theta,\\qquad\\sin(-\\theta)=-\\sin\\theta,\\qquad\\tan(-\\theta)=-\\tan\\theta$$",
+   "kind": "equation",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-08",
+   "front": "Shifting between $\\sin$ and $\\cos$?",
+   "back": "$$\\sin\\theta=\\cos(\\theta-90^\\circ),\\qquad\\cos(\\theta+90^\\circ)=-\\sin\\theta$$Used constantly with phasors, which take cosine as the reference.",
+   "kind": "equation",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-09",
+   "front": "Supplementary angles?",
+   "back": "$$\\sin(180^\\circ-\\theta)=\\sin\\theta,\\qquad\\cos(180^\\circ-\\theta)=-\\cos\\theta$$",
+   "kind": "equation",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-10",
+   "front": "Angle-sum formulas?",
+   "back": "$$\\sin(a\\pm b)=\\sin a\\cos b\\pm\\cos a\\sin b$$$$\\cos(a\\pm b)=\\cos a\\cos b\\mp\\sin a\\sin b$$",
+   "kind": "equation",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-11",
+   "front": "Double-angle formulas?",
+   "back": "$$\\sin2\\theta=2\\sin\\theta\\cos\\theta$$$$\\cos2\\theta=\\cos^2\\theta-\\sin^2\\theta=1-2\\sin^2\\theta=2\\cos^2\\theta-1$$",
+   "kind": "equation",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-12",
+   "front": "Power-reduction (half-angle) formulas?",
+   "back": "$$\\cos^2\\theta=\\frac{1+\\cos2\\theta}{2},\\qquad\\sin^2\\theta=\\frac{1-\\cos2\\theta}{2}$$Why instantaneous power oscillates at twice the signal frequency.",
+   "kind": "equation",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-13",
+   "front": "Product-to-sum formula for two cosines?",
+   "back": "$$\\cos a\\cos b=\\tfrac12\\big[\\cos(a-b)+\\cos(a+b)\\big]$$With $a=\\omega t$, $b=\\omega t-\\theta$, the average of $v\\,i$ is $\\tfrac12V_mI_m\\cos\\theta$.",
+   "kind": "equation",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-14",
+   "front": "How do you combine $A\\cos x+B\\sin x$?",
+   "back": "$$A\\cos x+B\\sin x=R\\cos(x-\\phi),\\quad R=\\sqrt{A^2+B^2},\\quad\\phi=\\operatorname{atan2}(B,A)$$The same as adding phasors $A$ and $-jB$.",
+   "kind": "equation",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-15",
+   "front": "Why use $\\operatorname{atan2}(y,x)$ instead of $\\tan^{-1}(y/x)$?",
+   "back": "$\\tan^{-1}$ only returns angles between $-90^\\circ$ and $90^\\circ$, so it cannot tell $(1,1)$ from $(-1,-1)$. $\\operatorname{atan2}$ uses the signs of $x$ and $y$ to put the angle in the right quadrant. For a phasor in quadrant II or III, add $180^\\circ$ to $\\tan^{-1}$.",
+   "kind": "concept",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-16",
+   "front": "Ranges of the inverse trig functions?",
+   "back": "$$\\sin^{-1}:[-90^\\circ,90^\\circ],\\quad\\cos^{-1}:[0^\\circ,180^\\circ],\\quad\\tan^{-1}:(-90^\\circ,90^\\circ)$$Every equation like $\\sin x=0.5$ has a second solution the calculator does not show: $180^\\circ-30^\\circ$.",
+   "kind": "equation",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-17",
+   "front": "Law of cosines?",
+   "back": "$$c^2=a^2+b^2-2ab\\cos C$$For any triangle; $C$ is the angle opposite side $c$. With $C=90^\\circ$ it is Pythagoras.",
+   "kind": "equation",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-18",
+   "front": "Law of sines?",
+   "back": "$$\\frac{a}{\\sin A}=\\frac{b}{\\sin B}=\\frac{c}{\\sin C}$$",
+   "kind": "equation",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-19",
+   "front": "Area of a triangle from two sides and the angle between?",
+   "back": "$$A=\\tfrac12ab\\sin C$$",
+   "kind": "equation",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-20",
+   "front": "Euler's formulas for $\\cos$ and $\\sin$?",
+   "back": "$$\\cos\\theta=\\frac{e^{j\\theta}+e^{-j\\theta}}{2},\\qquad\\sin\\theta=\\frac{e^{j\\theta}-e^{-j\\theta}}{2j}$$",
+   "kind": "equation",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-21",
+   "front": "Hyperbolic functions?",
+   "back": "$$\\cosh x=\\frac{e^x+e^{-x}}{2},\\quad\\sinh x=\\frac{e^x-e^{-x}}{2},\\quad\\tanh x=\\frac{\\sinh x}{\\cosh x}$$They appear in lossy lines, where $\\tan\\beta\\ell$ becomes $\\tanh\\gamma\\ell$.",
+   "kind": "equation",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-22",
+   "front": "Distance between two points in 3D?",
+   "back": "$$d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}$$Pythagoras twice. It is the magnitude of the vector $\\mathbf{R}_{12}$.",
+   "kind": "equation",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-23",
+   "front": "Arc length and sector area?",
+   "back": "$$s=r\\theta,\\qquad A=\\tfrac12r^2\\theta$$With $\\theta$ in radians. A full circle gives $2\\pi r$ and $\\pi r^2$.",
+   "kind": "equation",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-24",
+   "front": "Sphere: surface area and volume?",
+   "back": "$$A=4\\pi r^2,\\qquad V=\\tfrac43\\pi r^3$$Note $dV/dr=A$: a sphere is built from thin shells.",
+   "kind": "equation",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-25",
+   "front": "Cylinder: side area and volume?",
+   "back": "$$A_{\\text{side}}=2\\pi rh,\\qquad V=\\pi r^2h$$The side area is the Gaussian surface around a line charge.",
+   "kind": "equation",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-26",
+   "front": "Cross-section area of a coaxial cable's dielectric?",
+   "back": "$$A=\\pi\\left(b^2-a^2\\right)$$Inner conductor radius $a$, outer radius $b$.",
+   "kind": "equation",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-27",
+   "front": "What is a solid angle?",
+   "back": "$$\\Omega=\\frac{A}{R^2}\\ \\text{steradians}$$The 3D version of a radian: the area a cone cuts from a sphere, divided by $R^2$. A whole sphere is $4\\pi\\ \\text{sr}$.",
+   "kind": "equation",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-28",
+   "front": "Cylindrical and spherical to Cartesian?",
+   "back": "$$x=r\\cos\\phi,\\quad y=r\\sin\\phi$$$$x=R\\sin\\theta\\cos\\phi,\\quad y=R\\sin\\theta\\sin\\phi,\\quad z=R\\cos\\theta$$$\\theta$ is measured from the $+z$ axis, $\\phi$ from $+x$ in the $xy$ plane.",
+   "kind": "equation",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-29",
+   "front": "Angle sum of a triangle, and similar triangles?",
+   "back": "The angles add to $180^\\circ$. Triangles with the same angles are similar: their sides are in the same ratios, which is why $\\sin\\theta$ depends only on $\\theta$.",
+   "kind": "concept",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-30",
+   "front": "Ellipse with semi-axes $a$ and $b$?",
+   "back": "$$\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1,\\qquad A=\\pi ab$$The shape traced by an elliptically polarized field.",
+   "kind": "equation",
+   "topics": [
+    "trig"
    ]
   },
   {
@@ -7580,6 +7874,499 @@
    "titleText": "Open-circuited line"
   },
   {
+   "id": "trig-01",
+   "difficulty": 1,
+   "title": "Degrees and radians",
+   "prompt": "Convert $135^\\circ$ to radians and $2.5\\ \\text{rad}$ to degrees.",
+   "hints": [
+    "Multiply by $\\pi/180$ to get radians and by $180/\\pi$ to get degrees."
+   ],
+   "steps": [
+    "$$135^\\circ\\cdot\\frac{\\pi}{180}=\\frac{3\\pi}{4}=2.36\\ \\text{rad}$$",
+    "$$2.5\\cdot\\frac{180}{\\pi}=143^\\circ$$"
+   ],
+   "answers": [
+    {
+     "label": "135^\\circ",
+     "value": "3\\pi/4=2.36\\ \\text{rad}"
+    },
+    {
+     "label": "2.5\\ \\text{rad}",
+     "value": "143^\\circ"
+    }
+   ],
+   "widget": "unitcircle",
+   "source": "original",
+   "topics": [
+    "trig"
+   ],
+   "titleText": "Degrees and radians"
+  },
+  {
+   "id": "trig-02",
+   "difficulty": 1,
+   "title": "Exact values from the unit circle",
+   "prompt": "Without a calculator, find $\\sin210^\\circ$, $\\cos300^\\circ$ and $\\tan135^\\circ$.",
+   "hints": [
+    "Find each reference angle, then the sign from the quadrant."
+   ],
+   "steps": [
+    "$210^\\circ$ is in quadrant III with reference angle $30^\\circ$; sine is negative there: $\\sin210^\\circ=-\\tfrac12$.",
+    "$300^\\circ$ is in quadrant IV with reference angle $60^\\circ$; cosine is positive: $\\cos300^\\circ=\\tfrac12$.",
+    "$135^\\circ$ is in quadrant II with reference angle $45^\\circ$; tangent is negative: $\\tan135^\\circ=-1$."
+   ],
+   "answers": [
+    {
+     "label": "\\sin210^\\circ",
+     "value": "-\\tfrac12"
+    },
+    {
+     "label": "\\cos300^\\circ",
+     "value": "\\tfrac12"
+    },
+    {
+     "label": "\\tan135^\\circ",
+     "value": "-1"
+    }
+   ],
+   "widget": "unitcircle",
+   "source": "original",
+   "topics": [
+    "trig"
+   ],
+   "titleText": "Exact values from the unit circle"
+  },
+  {
+   "id": "trig-03",
+   "difficulty": 1,
+   "title": "A right triangle",
+   "prompt": "A $5\\ \\text{m}$ ramp rises at $30^\\circ$. How high does it climb, and how far does it run horizontally?",
+   "hints": [
+    "The ramp is the hypotenuse. Height is opposite the angle; run is adjacent."
+   ],
+   "steps": [
+    "$$h=5\\sin30^\\circ=2.50\\ \\text{m},\\qquad d=5\\cos30^\\circ=4.33\\ \\text{m}$$",
+    "Check: $2.50^2+4.33^2=25$."
+   ],
+   "answers": [
+    {
+     "label": "\\text{height}",
+     "value": "2.50\\ \\text{m}"
+    },
+    {
+     "label": "\\text{run}",
+     "value": "4.33\\ \\text{m}"
+    }
+   ],
+   "widget": "triangle",
+   "source": "original",
+   "topics": [
+    "trig"
+   ],
+   "titleText": "A right triangle"
+  },
+  {
+   "id": "trig-04",
+   "difficulty": 2,
+   "title": "Law of cosines",
+   "prompt": "Two sides of a triangle are $a=5$ and $b=7$ with $C=60^\\circ$ between them. Find side $c$ and the other two angles.",
+   "hints": [
+    "Law of cosines for $c$, then law of sines for the angle opposite the shorter side (that one is surely acute)."
+   ],
+   "steps": [
+    "$$c^2=25+49-2(5)(7)\\cos60^\\circ=39,\\qquad c=6.24$$",
+    "$$\\sin A=\\frac{5\\sin60^\\circ}{6.24}\\ \\Rightarrow\\ A=43.9^\\circ$$",
+    "$$B=180^\\circ-60^\\circ-43.9^\\circ=76.1^\\circ$$"
+   ],
+   "answers": [
+    {
+     "label": "c",
+     "value": "\\sqrt{39}=6.24"
+    },
+    {
+     "label": "A",
+     "value": "43.9^\\circ"
+    },
+    {
+     "label": "B",
+     "value": "76.1^\\circ"
+    }
+   ],
+   "widget": "triangle",
+   "source": "original",
+   "topics": [
+    "trig"
+   ],
+   "titleText": "Law of cosines"
+  },
+  {
+   "id": "trig-05",
+   "difficulty": 1,
+   "title": "Law of sines",
+   "prompt": "A triangle has $A=40^\\circ$, $B=75^\\circ$ and $a=10$. Find $C$, $b$ and $c$.",
+   "hints": [
+    "The angles add to $180^\\circ$. Then $b=a\\sin B/\\sin A$."
+   ],
+   "steps": [
+    "$$C=180^\\circ-40^\\circ-75^\\circ=65^\\circ$$",
+    "$$b=\\frac{10\\sin75^\\circ}{\\sin40^\\circ}=15.0,\\qquad c=\\frac{10\\sin65^\\circ}{\\sin40^\\circ}=14.1$$"
+   ],
+   "answers": [
+    {
+     "label": "C",
+     "value": "65^\\circ"
+    },
+    {
+     "label": "b",
+     "value": "15.0"
+    },
+    {
+     "label": "c",
+     "value": "14.1"
+    }
+   ],
+   "widget": "triangle",
+   "source": "original",
+   "topics": [
+    "trig"
+   ],
+   "titleText": "Law of sines"
+  },
+  {
+   "id": "trig-06",
+   "difficulty": 2,
+   "title": "Combining a cosine and a sine",
+   "prompt": "Write $v(t)=3\\cos\\omega t+4\\sin\\omega t$ as a single cosine $R\\cos(\\omega t-\\phi)$.",
+   "hints": [
+    "Expand $R\\cos(\\omega t-\\phi)=R\\cos\\phi\\cos\\omega t+R\\sin\\phi\\sin\\omega t$ and match terms.",
+    "Or with phasors: $3$ and $4\\sin\\omega t\\to-4j$."
+   ],
+   "steps": [
+    "$$R\\cos\\phi=3,\\qquad R\\sin\\phi=4$$",
+    "$$R=\\sqrt{3^2+4^2}=5,\\qquad\\phi=\\tan^{-1}\\frac43=53.1^\\circ$$",
+    "$$v(t)=5\\cos(\\omega t-53.1^\\circ)$$",
+    "Phasor check: $3-4j=5\\angle-53.1^\\circ$."
+   ],
+   "answers": [
+    {
+     "label": "R",
+     "value": "5"
+    },
+    {
+     "label": "\\phi",
+     "value": "53.1^\\circ"
+    }
+   ],
+   "widget": "unitcircle",
+   "source": "original",
+   "topics": [
+    "trig",
+    "phasors"
+   ],
+   "titleText": "Combining a cosine and a sine"
+  },
+  {
+   "id": "trig-07",
+   "difficulty": 2,
+   "title": "Average power from a product-to-sum identity",
+   "prompt": "A load has $v(t)=10\\cos\\omega t\\ \\text{V}$ and $i(t)=2\\cos(\\omega t-30^\\circ)\\ \\text{A}$. Use $\\cos a\\cos b=\\tfrac12[\\cos(a-b)+\\cos(a+b)]$ to find the average power.",
+   "hints": [
+    "The $\\cos(a+b)$ term oscillates at $2\\omega$ and averages to zero."
+   ],
+   "steps": [
+    "$$p(t)=20\\cos\\omega t\\cos(\\omega t-30^\\circ)=10\\big[\\cos30^\\circ+\\cos(2\\omega t-30^\\circ)\\big]$$",
+    "$$P_{\\mathrm{av}}=10\\cos30^\\circ=8.66\\ \\text{W}$$"
+   ],
+   "answers": [
+    {
+     "label": "P_{\\mathrm{av}}",
+     "value": "8.66\\ \\text{W}"
+    }
+   ],
+   "widget": null,
+   "source": "original",
+   "topics": [
+    "trig",
+    "phasors"
+   ],
+   "titleText": "Average power from a product-to-sum identity"
+  },
+  {
+   "id": "trig-08",
+   "difficulty": 1,
+   "title": "Both solutions of a sine equation",
+   "prompt": "Solve $\\sin x=0.5$ for $0\\le x<2\\pi$.",
+   "hints": [
+    "The calculator gives one answer. Sine is also positive in quadrant II."
+   ],
+   "steps": [
+    "$$x_1=\\sin^{-1}0.5=\\frac{\\pi}{6}$$",
+    "$$x_2=\\pi-\\frac{\\pi}{6}=\\frac{5\\pi}{6}$$"
+   ],
+   "answers": [
+    {
+     "label": "x",
+     "value": "\\pi/6=0.524,\\ 5\\pi/6=2.62"
+    }
+   ],
+   "widget": "unitcircle",
+   "source": "original",
+   "topics": [
+    "trig"
+   ],
+   "titleText": "Both solutions of a sine equation"
+  },
+  {
+   "id": "trig-09",
+   "difficulty": 2,
+   "title": "The quadrant trap",
+   "prompt": "Find the angle of the complex number $z=-3-j4$. Why does $\\tan^{-1}(-4/-3)$ give the wrong answer?",
+   "hints": [
+    "Sketch the point. Which quadrant is it in?"
+   ],
+   "steps": [
+    "$\\tan^{-1}(4/3)=53.1^\\circ$ points into quadrant I, but $(-3,-4)$ is in quadrant III.",
+    "$$\\angle z=53.1^\\circ-180^\\circ=-127^\\circ\\quad(\\text{or }233^\\circ)$$",
+    "That is what $\\operatorname{atan2}(-4,-3)$ returns."
+   ],
+   "answers": [
+    {
+     "label": "\\angle z",
+     "value": "-127^\\circ"
+    }
+   ],
+   "widget": "unitcircle",
+   "source": "original",
+   "topics": [
+    "trig",
+    "phasors"
+   ],
+   "titleText": "The quadrant trap"
+  },
+  {
+   "id": "trig-10",
+   "difficulty": 1,
+   "title": "Arc length and sector area",
+   "prompt": "A sector of a circle of radius $10\\ \\text{cm}$ spans $1.2\\ \\text{rad}$. Find its arc length and area.",
+   "hints": [
+    "$s=r\\theta$ and $A=\\tfrac12r^2\\theta$ with $\\theta$ in radians."
+   ],
+   "steps": [
+    "$$s=(10)(1.2)=12.0\\ \\text{cm}$$",
+    "$$A=\\tfrac12(10)^2(1.2)=60.0\\ \\text{cm}^2$$"
+   ],
+   "answers": [
+    {
+     "label": "s",
+     "value": "12.0\\ \\text{cm}"
+    },
+    {
+     "label": "A",
+     "value": "60.0\\ \\text{cm}^2"
+    }
+   ],
+   "widget": null,
+   "source": "original",
+   "topics": [
+    "trig"
+   ],
+   "titleText": "Arc length and sector area"
+  },
+  {
+   "id": "trig-11",
+   "difficulty": 1,
+   "title": "Coax cross-section",
+   "prompt": "A coaxial cable has inner radius $a=1\\ \\text{mm}$ and outer radius $b=3.5\\ \\text{mm}$. What is the cross-section area of the dielectric between them?",
+   "hints": [
+    "Big circle minus small circle."
+   ],
+   "steps": [
+    "$$A=\\pi\\left(b^2-a^2\\right)=\\pi(12.25-1)=35.3\\ \\text{mm}^2$$"
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "value": "35.3\\ \\text{mm}^2"
+    }
+   ],
+   "widget": null,
+   "source": "original",
+   "topics": [
+    "trig",
+    "conductors"
+   ],
+   "titleText": "Coax cross-section"
+  },
+  {
+   "id": "trig-12",
+   "difficulty": 1,
+   "title": "Sphere area and volume",
+   "prompt": "A sphere has radius $5\\ \\text{cm}$. Find its surface area and volume, and check that $dV/dr$ equals the area.",
+   "hints": [
+    "$A=4\\pi r^2$, $V=\\tfrac43\\pi r^3$."
+   ],
+   "steps": [
+    "$$A=4\\pi(5)^2=314\\ \\text{cm}^2$$",
+    "$$V=\\tfrac43\\pi(5)^3=524\\ \\text{cm}^3$$",
+    "$$\\frac{dV}{dr}=\\frac{d}{dr}\\tfrac43\\pi r^3=4\\pi r^2=A$$"
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "value": "314\\ \\text{cm}^2"
+    },
+    {
+     "label": "V",
+     "value": "524\\ \\text{cm}^3"
+    }
+   ],
+   "widget": null,
+   "source": "original",
+   "topics": [
+    "trig",
+    "electrostatics"
+   ],
+   "titleText": "Sphere area and volume"
+  },
+  {
+   "id": "trig-13",
+   "difficulty": 2,
+   "title": "Solid angle of a detector",
+   "prompt": "A $1\\ \\text{m}^2$ antenna sits $10\\ \\text{m}$ from a source that radiates equally in all directions. What solid angle does it subtend, and what fraction of the power does it catch?",
+   "hints": [
+    "$\\Omega\\approx A/R^2$ when the area is small compared with $R^2$. A full sphere is $4\\pi$ sr."
+   ],
+   "steps": [
+    "$$\\Omega=\\frac{1}{10^2}=0.0100\\ \\text{sr}$$",
+    "$$\\frac{\\Omega}{4\\pi}=7.96\\times10^{-4}$$"
+   ],
+   "answers": [
+    {
+     "label": "\\Omega",
+     "value": "0.0100\\ \\text{sr}"
+    },
+    {
+     "label": "\\text{fraction}",
+     "value": "7.96\\times10^{-4}"
+    }
+   ],
+   "widget": null,
+   "source": "original",
+   "topics": [
+    "trig"
+   ],
+   "titleText": "Solid angle of a detector"
+  },
+  {
+   "id": "trig-14",
+   "difficulty": 2,
+   "title": "Spherical to Cartesian",
+   "prompt": "Convert the point $(R,\\theta,\\phi)=(2,60^\\circ,30^\\circ)$ to Cartesian coordinates.",
+   "hints": [
+    "$x=R\\sin\\theta\\cos\\phi$, $y=R\\sin\\theta\\sin\\phi$, $z=R\\cos\\theta$."
+   ],
+   "steps": [
+    "$$x=2\\sin60^\\circ\\cos30^\\circ=1.50,\\quad y=2\\sin60^\\circ\\sin30^\\circ=0.866,\\quad z=2\\cos60^\\circ=1.00$$",
+    "Check: $\\sqrt{x^2+y^2+z^2}=2$."
+   ],
+   "answers": [
+    {
+     "label": "(x,y,z)",
+     "value": "(1.50,\\ 0.866,\\ 1.00)"
+    }
+   ],
+   "widget": "coords",
+   "source": "original",
+   "topics": [
+    "trig",
+    "vectors"
+   ],
+   "titleText": "Spherical to Cartesian"
+  },
+  {
+   "id": "trig-15",
+   "difficulty": 1,
+   "title": "Distance between two points",
+   "prompt": "Find the distance from $P_1(1,2,3)$ to $P_2(4,6,3)$, and the unit vector pointing from $P_1$ to $P_2$.",
+   "hints": [
+    "Subtract coordinates, then use Pythagoras."
+   ],
+   "steps": [
+    "$$\\mathbf{R}_{12}=(4-1,\\ 6-2,\\ 3-3)=(3,4,0)$$",
+    "$$|\\mathbf{R}_{12}|=\\sqrt{9+16}=5.00,\\qquad\\hat{\\mathbf{R}}=(0.6,\\ 0.8,\\ 0)$$"
+   ],
+   "answers": [
+    {
+     "label": "d",
+     "value": "5.00"
+    },
+    {
+     "label": "\\hat{\\mathbf{R}}",
+     "value": "(0.6,\\ 0.8,\\ 0)"
+    }
+   ],
+   "widget": null,
+   "source": "original",
+   "topics": [
+    "trig",
+    "vectors"
+   ],
+   "titleText": "Distance between two points"
+  },
+  {
+   "id": "trig-16",
+   "difficulty": 1,
+   "title": "Triangle area from two sides",
+   "prompt": "Find the area of a triangle with sides $6$ and $8$ and an angle of $40^\\circ$ between them.",
+   "hints": [
+    "$A=\\tfrac12ab\\sin C$."
+   ],
+   "steps": [
+    "$$A=\\tfrac12(6)(8)\\sin40^\\circ=15.4$$"
+   ],
+   "answers": [
+    {
+     "label": "A",
+     "value": "15.4"
+    }
+   ],
+   "widget": "triangle",
+   "source": "original",
+   "topics": [
+    "trig"
+   ],
+   "titleText": "Triangle area from two sides"
+  },
+  {
+   "id": "trig-17",
+   "difficulty": 2,
+   "title": "Why power pulses at twice the frequency",
+   "prompt": "A current $i(t)=I_m\\cos\\omega t$ flows through a resistor $R$. Use a half-angle identity to write $p(t)=i^2R$ as a constant plus a sinusoid. At what frequency does the power oscillate?",
+   "hints": [
+    "$\\cos^2\\theta=\\tfrac12(1+\\cos2\\theta)$."
+   ],
+   "steps": [
+    "$$p(t)=I_m^2R\\cos^2\\omega t=\\frac{I_m^2R}{2}+\\frac{I_m^2R}{2}\\cos2\\omega t$$",
+    "The power swings at $2\\omega$, between $0$ and $I_m^2R$, around its average $\\tfrac12I_m^2R$."
+   ],
+   "answers": [
+    {
+     "label": "P_{\\mathrm{av}}",
+     "value": "\\tfrac12I_m^2R"
+    },
+    {
+     "label": "\\text{frequency}",
+     "value": "2\\omega"
+    }
+   ],
+   "widget": "unitcircle",
+   "source": "original",
+   "topics": [
+    "trig"
+   ],
+   "titleText": "Why power pulses at twice the frequency"
+  },
+  {
    "id": "vectors-01",
    "difficulty": 1,
    "title": "Dot and cross products",
@@ -9637,6 +10424,146 @@
    ]
   },
   {
+   "term": "Radian",
+   "symbol": "\\text{rad}",
+   "units": "",
+   "definition": "The angle that cuts an arc equal to the radius; $2\\pi$ rad is a full turn.",
+   "widget": "unitcircle",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "term": "Unit circle",
+   "symbol": "",
+   "units": "",
+   "definition": "The circle of radius 1. The point at angle $\\theta$ on it is $(\\cos\\theta,\\sin\\theta)$.",
+   "widget": "unitcircle",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "term": "Reference angle",
+   "symbol": "",
+   "units": "",
+   "definition": "The acute angle between the terminal side and the $x$ axis. It sets the magnitude of the trig values.",
+   "widget": "unitcircle",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "term": "Hypotenuse",
+   "symbol": "",
+   "units": "",
+   "definition": "The side opposite the right angle; the longest side of a right triangle.",
+   "widget": "triangle",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "term": "Law of cosines",
+   "symbol": "",
+   "units": "",
+   "definition": "$c^2=a^2+b^2-2ab\\cos C$, for any triangle.",
+   "widget": "triangle",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "term": "Law of sines",
+   "symbol": "",
+   "units": "",
+   "definition": "$a/\\sin A=b/\\sin B=c/\\sin C$, for any triangle.",
+   "widget": "triangle",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "term": "atan2",
+   "symbol": "\\operatorname{atan2}(y,x)",
+   "units": "",
+   "definition": "The angle of the point $(x,y)$ in the correct quadrant, from $-180^\\circ$ to $180^\\circ$.",
+   "widget": "unitcircle",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "term": "Phase shift",
+   "symbol": "\\phi",
+   "units": "",
+   "definition": "The angle that slides a sinusoid along the time axis: $\\cos(\\omega t+\\phi)$ leads $\\cos\\omega t$ by $\\phi$.",
+   "widget": "unitcircle",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "term": "Arc length",
+   "symbol": "s",
+   "units": "m",
+   "definition": "$s=r\\theta$ for an angle $\\theta$ in radians.",
+   "widget": null,
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "term": "Solid angle",
+   "symbol": "\\Omega",
+   "units": "sr",
+   "definition": "Area cut from a sphere by a cone, divided by $R^2$. A full sphere is $4\\pi$ sr.",
+   "widget": null,
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "term": "Steradian",
+   "symbol": "\\text{sr}",
+   "units": "",
+   "definition": "The unit of solid angle.",
+   "widget": null,
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "term": "Hyperbolic functions",
+   "symbol": "\\cosh,\\ \\sinh,\\ \\tanh",
+   "units": "",
+   "definition": "Exponential cousins of the trig functions: $\\cosh x=\\tfrac12(e^x+e^{-x})$.",
+   "widget": null,
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "term": "Similar triangles",
+   "symbol": "",
+   "units": "",
+   "definition": "Triangles with equal angles; their sides are proportional.",
+   "widget": "triangle",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "term": "Complementary angles",
+   "symbol": "",
+   "units": "",
+   "definition": "Two angles adding to $90^\\circ$. $\\sin\\theta=\\cos(90^\\circ-\\theta)$.",
+   "widget": "unitcircle",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
    "term": "Unit vector",
    "symbol": "\\hat{\\mathbf{a}}",
    "units": "",
@@ -11411,6 +12338,201 @@
    "explain": "Both ends are matched, so $\\Gamma_L=\\Gamma_g=0$.",
    "topics": [
     "transients"
+   ]
+  },
+  {
+   "id": "quiz-trig-01",
+   "question": "What is $\\sin 150^\\circ$?",
+   "choices": [
+    "$\\tfrac12$",
+    "$-\\tfrac12$",
+    "$\\tfrac{\\sqrt3}{2}$",
+    "$-\\tfrac{\\sqrt3}{2}$"
+   ],
+   "answer": 0,
+   "explain": "Quadrant II, reference angle $30^\\circ$, and sine is positive there.",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "quiz-trig-02",
+   "question": "What is $\\cos 225^\\circ$?",
+   "choices": [
+    "$-\\tfrac{\\sqrt2}{2}$",
+    "$\\tfrac{\\sqrt2}{2}$",
+    "$-\\tfrac12$",
+    "$-\\tfrac{\\sqrt3}{2}$"
+   ],
+   "answer": 0,
+   "explain": "Quadrant III, reference angle $45^\\circ$, and cosine is negative there.",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "quiz-trig-03",
+   "question": "How many radians is $60^\\circ$?",
+   "choices": [
+    "$\\pi/3$",
+    "$\\pi/6$",
+    "$\\pi/4$",
+    "$2\\pi/3$"
+   ],
+   "answer": 0,
+   "explain": "$60\\cdot\\pi/180=\\pi/3$.",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "quiz-trig-04",
+   "question": "$\\sin\\omega t$ written as a cosine is",
+   "choices": [
+    "$\\cos(\\omega t-90^\\circ)$",
+    "$\\cos(\\omega t+90^\\circ)$",
+    "$-\\cos\\omega t$",
+    "$\\cos(\\omega t-180^\\circ)$"
+   ],
+   "answer": 0,
+   "explain": "Sine lags cosine by a quarter period.",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "quiz-trig-05",
+   "question": "$\\sin^2\\theta+\\cos^2\\theta=$",
+   "choices": [
+    "$1$",
+    "$0$",
+    "$\\tan^2\\theta$",
+    "$\\cos2\\theta$"
+   ],
+   "answer": 0,
+   "explain": "The point $(\\cos\\theta,\\sin\\theta)$ is on the unit circle.",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "quiz-trig-06",
+   "question": "$\\cos^2\\theta$ equals",
+   "choices": [
+    "$\\tfrac12(1+\\cos2\\theta)$",
+    "$\\tfrac12(1-\\cos2\\theta)$",
+    "$2\\cos\\theta$",
+    "$1-\\cos2\\theta$"
+   ],
+   "answer": 0,
+   "explain": "From $\\cos2\\theta=2\\cos^2\\theta-1$.",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "quiz-trig-07",
+   "question": "What is the angle of $-1+j$?",
+   "choices": [
+    "$135^\\circ$",
+    "$-45^\\circ$",
+    "$45^\\circ$",
+    "$225^\\circ$"
+   ],
+   "answer": 0,
+   "explain": "$\\tan^{-1}(1/-1)=-45^\\circ$ is in the wrong quadrant; the point is in quadrant II, so add $180^\\circ$.",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "quiz-trig-08",
+   "question": "$3\\cos x+4\\sin x$ has amplitude",
+   "choices": [
+    "$5$",
+    "$7$",
+    "$1$",
+    "$12$"
+   ],
+   "answer": 0,
+   "explain": "$R=\\sqrt{3^2+4^2}=5$.",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "quiz-trig-09",
+   "question": "Sides $a=3$, $b=4$ with $C=90^\\circ$ between them. By the law of cosines, $c=$",
+   "choices": [
+    "$5$",
+    "$7$",
+    "$1$",
+    "$\\sqrt7$"
+   ],
+   "answer": 0,
+   "explain": "$\\cos90^\\circ=0$, so it reduces to Pythagoras.",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "quiz-trig-10",
+   "question": "Surface area of a sphere of radius $r$?",
+   "choices": [
+    "$4\\pi r^2$",
+    "$\\tfrac43\\pi r^3$",
+    "$2\\pi r^2$",
+    "$\\pi r^2$"
+   ],
+   "answer": 0,
+   "explain": "It is also $dV/dr$ for $V=\\tfrac43\\pi r^3$.",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "quiz-trig-11",
+   "question": "Arc length cut by $2\\ \\text{rad}$ on a circle of radius $3\\ \\text{m}$?",
+   "choices": [
+    "$6\\ \\text{m}$",
+    "$1.5\\ \\text{m}$",
+    "$3\\ \\text{m}$",
+    "$12\\ \\text{m}$"
+   ],
+   "answer": 0,
+   "explain": "$s=r\\theta$.",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "quiz-trig-12",
+   "question": "How many steradians in a whole sphere?",
+   "choices": [
+    "$4\\pi$",
+    "$2\\pi$",
+    "$\\pi$",
+    "$360$"
+   ],
+   "answer": 0,
+   "explain": "$\\Omega=A/R^2=4\\pi R^2/R^2$.",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "quiz-trig-13",
+   "question": "In spherical coordinates, $z=$",
+   "choices": [
+    "$R\\cos\\theta$",
+    "$R\\sin\\theta$",
+    "$R\\sin\\theta\\cos\\phi$",
+    "$R\\cos\\phi$"
+   ],
+   "answer": 0,
+   "explain": "$\\theta$ is measured from the $+z$ axis.",
+   "topics": [
+    "trig"
    ]
   },
   {

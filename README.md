@@ -18,6 +18,7 @@ Everything is labeled by topic, not by textbook chapter. Each card, problem and 
 
 | Topic | Widgets |
 | --- | --- |
+| Trigonometry and geometry review | Unit circle, Triangle solver |
 | Calculus review | Derivatives and integrals, Partial derivatives |
 | Fields and phasors | Phasor rotator, Traveling wave |
 | Transmission lines | Line calculator, Line parameters |
@@ -36,7 +37,7 @@ Everything is labeled by topic, not by textbook chapter. Each card, problem and 
 
 Every topic in the course now has content.
 
-Topics are listed in course order, after a calculus review. Content so far: 271 flashcards, 114 quiz questions, 182 glossary terms, 163 practice problems (16 from the course practice sets with worked keys, 147 new).
+Topics are listed in course order, after trigonometry, geometry and calculus reviews. Content so far: 301 flashcards, 127 quiz questions, 196 glossary terms, 180 practice problems (16 from the course practice sets with worked keys, 164 new).
 
 ## The iPhone app
 
@@ -78,6 +79,7 @@ python3 tools/make_timevarying.py
 python3 tools/make_planewaves.py
 python3 tools/make_polarization.py
 python3 tools/make_boundaries.py
+python3 tools/make_trig.py
 python3 tools/make_calculus.py
 python3 tools/make_quiz.py         # multiple-choice questions for every topic
 python3 tools/build_web.py      # rebuilds web/widgets.html and web/www/

@@ -15,6 +15,22 @@ def num(v,u="",n=3):
     """A number with units as inline TeX."""
     return "$"+(teng(v,u,n) if u else tr(v,n))+"$"
 
+# ---------------- Trigonometry and geometry review ----------------
+F,T="trig-geometry-review",["trig"]
+q(F,T,"What is $\\sin 150^\\circ$?","$\\tfrac12$",["$-\\tfrac12$","$\\tfrac{\\sqrt3}{2}$","$-\\tfrac{\\sqrt3}{2}$"],"Quadrant II, reference angle $30^\\circ$, and sine is positive there.")
+q(F,T,"What is $\\cos 225^\\circ$?","$-\\tfrac{\\sqrt2}{2}$",["$\\tfrac{\\sqrt2}{2}$","$-\\tfrac12$","$-\\tfrac{\\sqrt3}{2}$"],"Quadrant III, reference angle $45^\\circ$, and cosine is negative there.")
+q(F,T,"How many radians is $60^\\circ$?","$\\pi/3$",["$\\pi/6$","$\\pi/4$","$2\\pi/3$"],"$60\\cdot\\pi/180=\\pi/3$.")
+q(F,T,"$\\sin\\omega t$ written as a cosine is","$\\cos(\\omega t-90^\\circ)$",["$\\cos(\\omega t+90^\\circ)$","$-\\cos\\omega t$","$\\cos(\\omega t-180^\\circ)$"],"Sine lags cosine by a quarter period.")
+q(F,T,"$\\sin^2\\theta+\\cos^2\\theta=$","$1$",["$0$","$\\tan^2\\theta$","$\\cos2\\theta$"],"The point $(\\cos\\theta,\\sin\\theta)$ is on the unit circle.")
+q(F,T,"$\\cos^2\\theta$ equals","$\\tfrac12(1+\\cos2\\theta)$",["$\\tfrac12(1-\\cos2\\theta)$","$2\\cos\\theta$","$1-\\cos2\\theta$"],"From $\\cos2\\theta=2\\cos^2\\theta-1$.")
+q(F,T,"What is the angle of $-1+j$?","$135^\\circ$",["$-45^\\circ$","$45^\\circ$","$225^\\circ$"],"$\\tan^{-1}(1/-1)=-45^\\circ$ is in the wrong quadrant; the point is in quadrant II, so add $180^\\circ$.")
+q(F,T,"$3\\cos x+4\\sin x$ has amplitude","$5$",["$7$","$1$","$12$"],"$R=\\sqrt{3^2+4^2}=5$.")
+q(F,T,"Sides $a=3$, $b=4$ with $C=90^\\circ$ between them. By the law of cosines, $c=$","$5$",["$7$","$1$","$\\sqrt7$"],"$\\cos90^\\circ=0$, so it reduces to Pythagoras.")
+q(F,T,"Surface area of a sphere of radius $r$?","$4\\pi r^2$",["$\\tfrac43\\pi r^3$","$2\\pi r^2$","$\\pi r^2$"],"It is also $dV/dr$ for $V=\\tfrac43\\pi r^3$.")
+q(F,T,"Arc length cut by $2\\ \\text{rad}$ on a circle of radius $3\\ \\text{m}$?","$6\\ \\text{m}$",["$1.5\\ \\text{m}$","$3\\ \\text{m}$","$12\\ \\text{m}$"],"$s=r\\theta$.")
+q(F,T,"How many steradians in a whole sphere?","$4\\pi$",["$2\\pi$","$\\pi$","$360$"],"$\\Omega=A/R^2=4\\pi R^2/R^2$.")
+q(F,T,"In spherical coordinates, $z=$","$R\\cos\\theta$",["$R\\sin\\theta$","$R\\sin\\theta\\cos\\phi$","$R\\cos\\phi$"],"$\\theta$ is measured from the $+z$ axis.")
+
 # ---------------- Calculus review ----------------
 F,T="calculus-review",["calculus"]
 q(F,T,"What is $\\dfrac{d}{dx}\\left(x^2e^{3x}\\right)$?","$(2x+3x^2)e^{3x}$",["$6xe^{3x}$","$2xe^{3x}$","$x^2e^{3x}$"],"Product rule: $2x\\cdot e^{3x}+x^2\\cdot3e^{3x}$.")

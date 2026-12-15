@@ -1,0 +1,146 @@
+{
+ "unit": "Trigonometry and geometry review",
+ "format": "Text with inline TeX in $...$ and display TeX in $$...$$. Glossary symbol and units fields are TeX without delimiters.",
+ "terms": [
+  {
+   "term": "Radian",
+   "symbol": "\\text{rad}",
+   "units": "",
+   "definition": "The angle that cuts an arc equal to the radius; $2\\pi$ rad is a full turn.",
+   "widget": "unitcircle",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "term": "Unit circle",
+   "symbol": "",
+   "units": "",
+   "definition": "The circle of radius 1. The point at angle $\\theta$ on it is $(\\cos\\theta,\\sin\\theta)$.",
+   "widget": "unitcircle",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "term": "Reference angle",
+   "symbol": "",
+   "units": "",
+   "definition": "The acute angle between the terminal side and the $x$ axis. It sets the magnitude of the trig values.",
+   "widget": "unitcircle",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "term": "Hypotenuse",
+   "symbol": "",
+   "units": "",
+   "definition": "The side opposite the right angle; the longest side of a right triangle.",
+   "widget": "triangle",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "term": "Law of cosines",
+   "symbol": "",
+   "units": "",
+   "definition": "$c^2=a^2+b^2-2ab\\cos C$, for any triangle.",
+   "widget": "triangle",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "term": "Law of sines",
+   "symbol": "",
+   "units": "",
+   "definition": "$a/\\sin A=b/\\sin B=c/\\sin C$, for any triangle.",
+   "widget": "triangle",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "term": "atan2",
+   "symbol": "\\operatorname{atan2}(y,x)",
+   "units": "",
+   "definition": "The angle of the point $(x,y)$ in the correct quadrant, from $-180^\\circ$ to $180^\\circ$.",
+   "widget": "unitcircle",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "term": "Phase shift",
+   "symbol": "\\phi",
+   "units": "",
+   "definition": "The angle that slides a sinusoid along the time axis: $\\cos(\\omega t+\\phi)$ leads $\\cos\\omega t$ by $\\phi$.",
+   "widget": "unitcircle",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "term": "Arc length",
+   "symbol": "s",
+   "units": "m",
+   "definition": "$s=r\\theta$ for an angle $\\theta$ in radians.",
+   "widget": null,
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "term": "Solid angle",
+   "symbol": "\\Omega",
+   "units": "sr",
+   "definition": "Area cut from a sphere by a cone, divided by $R^2$. A full sphere is $4\\pi$ sr.",
+   "widget": null,
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "term": "Steradian",
+   "symbol": "\\text{sr}",
+   "units": "",
+   "definition": "The unit of solid angle.",
+   "widget": null,
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "term": "Hyperbolic functions",
+   "symbol": "\\cosh,\\ \\sinh,\\ \\tanh",
+   "units": "",
+   "definition": "Exponential cousins of the trig functions: $\\cosh x=\\tfrac12(e^x+e^{-x})$.",
+   "widget": null,
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "term": "Similar triangles",
+   "symbol": "",
+   "units": "",
+   "definition": "Triangles with equal angles; their sides are proportional.",
+   "widget": "triangle",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "term": "Complementary angles",
+   "symbol": "",
+   "units": "",
+   "definition": "Two angles adding to $90^\\circ$. $\\sin\\theta=\\cos(90^\\circ-\\theta)$.",
+   "widget": "unitcircle",
+   "topics": [
+    "trig"
+   ]
+  }
+ ]
+}
