@@ -87,7 +87,7 @@
    "symbol": "d\\mathbf{l}",
    "units": "\\mathrm{m}",
    "definition": "A tiny step along a path. Its components carry the scale factors: $r\\,d\\phi$ in cylindrical, $R\\,d\\theta$ and $R\\sin\\theta\\,d\\phi$ in spherical.",
-   "widget": null,
+   "widget": "diffel",
    "topics": [
     "vectors"
    ]
@@ -97,7 +97,17 @@
    "symbol": "d\\mathbf{s}",
    "units": "\\mathrm{m^2}",
    "definition": "A tiny patch of surface, pointing along its normal. On a closed surface the normal points outward.",
-   "widget": null,
+   "widget": "diffel",
+   "topics": [
+    "vectors"
+   ]
+  },
+  {
+   "term": "Differential volume",
+   "symbol": "dv",
+   "units": "\\mathrm{m^3}",
+   "definition": "A tiny box built from the three side lengths: $dx\\,dy\\,dz$, $r\\,dr\\,d\\phi\\,dz$ or $R^2\\sin\\theta\\,dR\\,d\\theta\\,d\\phi$.",
+   "widget": "diffel",
    "topics": [
     "vectors"
    ]

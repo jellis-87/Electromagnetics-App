@@ -61,8 +61,9 @@ G=[
 ("Cartesian coordinates","(x,y,z)","","Three perpendicular axes with unit vectors $\\hat{\\mathbf{x}},\\hat{\\mathbf{y}},\\hat{\\mathbf{z}}$ that point the same way everywhere.","coords",T),
 ("Cylindrical coordinates","(r,\\phi,z)","","Radial distance $r$ from the $z$-axis, azimuth $\\phi$ from the $+x$ axis, and height $z$. Natural for wires, coax and solenoids.","coords",T),
 ("Spherical coordinates","(R,\\theta,\\phi)","","Distance $R$ from the origin, polar angle $\\theta$ down from $+z$, and azimuth $\\phi$. Natural for point charges and spheres.","coords",T),
-("Differential length","d\\mathbf{l}","\\mathrm{m}","A tiny step along a path. Its components carry the scale factors: $r\\,d\\phi$ in cylindrical, $R\\,d\\theta$ and $R\\sin\\theta\\,d\\phi$ in spherical.",None,T),
-("Differential surface","d\\mathbf{s}","\\mathrm{m^2}","A tiny patch of surface, pointing along its normal. On a closed surface the normal points outward.",None,T),
+("Differential length","d\\mathbf{l}","\\mathrm{m}","A tiny step along a path. Its components carry the scale factors: $r\\,d\\phi$ in cylindrical, $R\\,d\\theta$ and $R\\sin\\theta\\,d\\phi$ in spherical.","diffel",T),
+("Differential surface","d\\mathbf{s}","\\mathrm{m^2}","A tiny patch of surface, pointing along its normal. On a closed surface the normal points outward.","diffel",T),
+("Differential volume","dv","\\mathrm{m^3}","A tiny box built from the three side lengths: $dx\\,dy\\,dz$, $r\\,dr\\,d\\phi\\,dz$ or $R^2\\sin\\theta\\,dR\\,d\\theta\\,d\\phi$.","diffel",T),
 ("Line integral","\\int_C\\mathbf{A}\\cdot d\\mathbf{l}","","Adds up the component of $\\mathbf{A}$ along a path. For a force it is the work done; around a closed loop it is the circulation.",None,T),
 ("Flux","\\int_S\\mathbf{A}\\cdot d\\mathbf{s}","","How much of a vector field passes through a surface.","divcurl",T),
 ("Gradient","\\nabla V","","A vector pointing toward the fastest increase of a scalar field, with magnitude equal to that rate of increase.",None,T),
@@ -181,6 +182,20 @@ add(difficulty=2,title="Area of a spherical cap",
  prompt="Find the area of the part of a sphere of radius $2\\ \\mathrm{m}$ with $0\\le\\theta\\le60^\\circ$.",
  hints=["$ds=R^2\\sin\\theta\\,d\\theta\\,d\\phi$."],
  steps=[D(r"A=\int_0^{2\pi}\!\!\int_0^{\pi/3}(2)^2\sin\theta\,d\theta\,d\phi"),D(r"=4(2\pi)\left[-\cos\theta\right]_0^{\pi/3}=8\pi\left(1-\tfrac12\right)=4\pi"),f"$A=4\\pi={tr(area)}\\ \\mathrm{{m^2}}$, a quarter of the full sphere."],
- answers=[{"label":"A","value":f"4\\pi={tr(area)}\\ \\mathrm{{m^2}}"}],widget="coords")
+ answers=[{"label":"A","value":f"4\\pi={tr(area)}\\ \\mathrm{{m^2}}"}],widget="diffel")
+
+vol=0.5*(2**2-1**2)*(math.pi/2)*3
+add(difficulty=1,title="Volume of a cylindrical wedge",
+ prompt="Find the volume of the region $1\\le r\\le2\\ \\mathrm{m}$, $0\\le\\phi\\le90^\\circ$, $0\\le z\\le3\\ \\mathrm{m}$.",
+ hints=["$dv=r\\,dr\\,d\\phi\\,dz$. The limits are constants, so the integral splits into three."],
+ steps=[D(r"V=\int_0^3\!\!\int_0^{\pi/2}\!\!\int_1^2 r\,dr\,d\phi\,dz=\left[\frac{r^2}{2}\right]_1^2\cdot\frac{\pi}{2}\cdot3"),D(f"V=\\frac32\\cdot\\frac{{\\pi}}{{2}}\\cdot3=\\frac{{9\\pi}}{{4}}={tr(vol)}\\ \\mathrm{{m^3}}"),"Without the factor $r$ you would get $\\tfrac{3\\pi}{2}$, which is wrong: the outer part of the wedge is wider than the inner part."],
+ answers=[{"label":"V","value":f"9\\pi/4={tr(vol)}\\ \\mathrm{{m^3}}"}],widget="diffel")
+
+ln=2*math.radians(45)*math.sin(math.radians(60))
+add(difficulty=1,title="An arc along phi on a sphere",
+ prompt="On a sphere of radius $R=2\\ \\mathrm{m}$, how long is the arc at $\\theta=60^\\circ$ from $\\phi=0$ to $\\phi=45^\\circ$?",
+ hints=["Along $\\hat{\\boldsymbol{\\phi}}$, $dl=R\\sin\\theta\\,d\\phi$: the circle at that $\\theta$ has radius $R\\sin\\theta$."],
+ steps=[D(r"\ell=\int_0^{\pi/4}R\sin\theta\,d\phi=2\sin60^\circ\cdot\frac{\pi}{4}"),D(f"\\ell={tr(ln)}\\ \\mathrm{{m}}")],
+ answers=[{"label":"\\ell","value":f"{tr(ln)}\\ \\mathrm{{m}}"}],widget="diffel")
 
 write_unit("vector-calculus","Vector calculus",C,G,P)

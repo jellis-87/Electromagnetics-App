@@ -26,7 +26,7 @@ Everything is labeled by topic, not by textbook chapter. Each card, problem and 
 | Smith chart | Smith chart (Z, Y, ZY) |
 | Impedance matching | Stub matching, Smith chart |
 | Transients | Bounce diagram |
-| Vector calculus | Coordinate explorer, Divergence and curl |
+| Vector calculus | Coordinate explorer, Differential elements, Divergence and curl |
 | Electrostatics | Point charges, Gauss's law, Dielectric boundary, Capacitor builder |
 | Current and conductors | Conductor and resistance |
 | Magnetostatics | Biot–Savart builder, Ampère's law, Magnetic boundary |
@@ -37,7 +37,7 @@ Everything is labeled by topic, not by textbook chapter. Each card, problem and 
 
 Every topic in the course now has content.
 
-Topics are listed in course order, after trigonometry, geometry and calculus reviews. Content so far: 301 flashcards, 127 quiz questions, 196 glossary terms, 180 practice problems (16 from the course practice sets with worked keys, 164 new).
+Topics are listed in course order, after trigonometry, geometry and calculus reviews. Content so far: 301 flashcards, 127 quiz questions, 197 glossary terms, 182 practice problems (16 from the course practice sets with worked keys, 166 new).
 
 ## The iPhone app
 

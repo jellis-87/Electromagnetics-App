@@ -85,6 +85,7 @@
    "blurb": "Gradient, divergence, curl and the coordinate systems.",
    "widgets": [
     "coords",
+    "diffel",
     "divcurl"
    ],
    "available": true
@@ -205,6 +206,10 @@
   },
   "coords": {
    "title": "Coordinate explorer",
+   "topic": "vectors"
+  },
+  "diffel": {
+   "title": "Differential elements",
    "topic": "vectors"
   },
   "divcurl": {

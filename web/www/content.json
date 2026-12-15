@@ -132,13 +132,14 @@
    "blurb": "Gradient, divergence, curl and the coordinate systems.",
    "widgets": [
     "coords",
+    "diffel",
     "divcurl"
    ],
    "available": true,
    "counts": {
     "cards": 25,
-    "problems": 17,
-    "terms": 20,
+    "problems": 19,
+    "terms": 21,
     "quiz": 9
    }
   },
@@ -300,6 +301,10 @@
   },
   "coords": {
    "title": "Coordinate explorer",
+   "topic": "vectors"
+  },
+  "diffel": {
+   "title": "Differential elements",
    "topic": "vectors"
   },
   "divcurl": {
@@ -8793,12 +8798,63 @@
      "value": "4\\pi=12.6\\ \\mathrm{m^2}"
     }
    ],
-   "widget": "coords",
+   "widget": "diffel",
    "source": "original",
    "topics": [
     "vectors"
    ],
    "titleText": "Area of a spherical cap"
+  },
+  {
+   "id": "vectors-15",
+   "difficulty": 1,
+   "title": "Volume of a cylindrical wedge",
+   "prompt": "Find the volume of the region $1\\le r\\le2\\ \\mathrm{m}$, $0\\le\\phi\\le90^\\circ$, $0\\le z\\le3\\ \\mathrm{m}$.",
+   "hints": [
+    "$dv=r\\,dr\\,d\\phi\\,dz$. The limits are constants, so the integral splits into three."
+   ],
+   "steps": [
+    "$$V=\\int_0^3\\!\\!\\int_0^{\\pi/2}\\!\\!\\int_1^2 r\\,dr\\,d\\phi\\,dz=\\left[\\frac{r^2}{2}\\right]_1^2\\cdot\\frac{\\pi}{2}\\cdot3$$",
+    "$$V=\\frac32\\cdot\\frac{\\pi}{2}\\cdot3=\\frac{9\\pi}{4}=7.07\\ \\mathrm{m^3}$$",
+    "Without the factor $r$ you would get $\\tfrac{3\\pi}{2}$, which is wrong: the outer part of the wedge is wider than the inner part."
+   ],
+   "answers": [
+    {
+     "label": "V",
+     "value": "9\\pi/4=7.07\\ \\mathrm{m^3}"
+    }
+   ],
+   "widget": "diffel",
+   "source": "original",
+   "topics": [
+    "vectors"
+   ],
+   "titleText": "Volume of a cylindrical wedge"
+  },
+  {
+   "id": "vectors-16",
+   "difficulty": 1,
+   "title": "An arc along phi on a sphere",
+   "prompt": "On a sphere of radius $R=2\\ \\mathrm{m}$, how long is the arc at $\\theta=60^\\circ$ from $\\phi=0$ to $\\phi=45^\\circ$?",
+   "hints": [
+    "Along $\\hat{\\boldsymbol{\\phi}}$, $dl=R\\sin\\theta\\,d\\phi$: the circle at that $\\theta$ has radius $R\\sin\\theta$."
+   ],
+   "steps": [
+    "$$\\ell=\\int_0^{\\pi/4}R\\sin\\theta\\,d\\phi=2\\sin60^\\circ\\cdot\\frac{\\pi}{4}$$",
+    "$$\\ell=1.36\\ \\mathrm{m}$$"
+   ],
+   "answers": [
+    {
+     "label": "\\ell",
+     "value": "1.36\\ \\mathrm{m}"
+    }
+   ],
+   "widget": "diffel",
+   "source": "original",
+   "topics": [
+    "vectors"
+   ],
+   "titleText": "An arc along phi on a sphere"
   }
  ],
  "terms": [
@@ -10648,7 +10704,7 @@
    "symbol": "d\\mathbf{l}",
    "units": "\\mathrm{m}",
    "definition": "A tiny step along a path. Its components carry the scale factors: $r\\,d\\phi$ in cylindrical, $R\\,d\\theta$ and $R\\sin\\theta\\,d\\phi$ in spherical.",
-   "widget": null,
+   "widget": "diffel",
    "topics": [
     "vectors"
    ]
@@ -10658,7 +10714,17 @@
    "symbol": "d\\mathbf{s}",
    "units": "\\mathrm{m^2}",
    "definition": "A tiny patch of surface, pointing along its normal. On a closed surface the normal points outward.",
-   "widget": null,
+   "widget": "diffel",
+   "topics": [
+    "vectors"
+   ]
+  },
+  {
+   "term": "Differential volume",
+   "symbol": "dv",
+   "units": "\\mathrm{m^3}",
+   "definition": "A tiny box built from the three side lengths: $dx\\,dy\\,dz$, $r\\,dr\\,d\\phi\\,dz$ or $R^2\\sin\\theta\\,dR\\,d\\theta\\,d\\phi$.",
+   "widget": "diffel",
    "topics": [
     "vectors"
    ]
