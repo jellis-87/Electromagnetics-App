@@ -22,7 +22,7 @@
   },
   {
    "id": "card-phasors-03",
-   "front": "Force on a charge $q$ in an electric field?",
+   "front": "What is the force on a charge $q$ in an electric field $\\mathbf{E}$?",
    "back": "$$\\mathbf{F}=q\\mathbf{E}$$",
    "kind": "equation",
    "topics": [
@@ -49,7 +49,7 @@
   },
   {
    "id": "card-phasors-06",
-   "front": "Values of $\\varepsilon_0$ and $\\mu_0$?",
+   "front": "What are the values of $\\varepsilon_0$ and $\\mu_0$?",
    "back": "$$\\varepsilon_0\\approx 8.854\\times10^{-12}\\ \\mathrm{F/m},\\qquad \\mu_0=4\\pi\\times10^{-7}\\ \\mathrm{H/m}$$",
    "kind": "equation",
    "topics": [
@@ -58,7 +58,7 @@
   },
   {
    "id": "card-phasors-07",
-   "front": "Speed of light from $\\mu_0$ and $\\varepsilon_0$?",
+   "front": "How is the speed of light related to $\\mu_0$ and $\\varepsilon_0$?",
    "back": "$$c=\\frac{1}{\\sqrt{\\mu_0\\varepsilon_0}}\\approx 3\\times10^{8}\\ \\mathrm{m/s}$$",
    "kind": "equation",
    "topics": [
@@ -76,7 +76,7 @@
   },
   {
    "id": "card-phasors-09",
-   "front": "Relations among $f$, $\\omega$ and the period $T$?",
+   "front": "How are $f$, $\\omega$ and the period $T$ related?",
    "back": "$$\\omega=2\\pi f,\\qquad T=\\frac{1}{f}$$",
    "kind": "equation",
    "topics": [
@@ -85,7 +85,7 @@
   },
   {
    "id": "card-phasors-10",
-   "front": "Relations among $\\lambda$, $\\beta$, $f$ and $u_p$?",
+   "front": "How are $\\lambda$, $\\beta$, $f$ and $u_p$ related?",
    "back": "$$\\lambda=\\frac{u_p}{f},\\qquad \\beta=\\frac{2\\pi}{\\lambda},\\qquad u_p=\\frac{\\omega}{\\beta}$$",
    "kind": "equation",
    "topics": [
@@ -103,7 +103,7 @@
   },
   {
    "id": "card-phasors-12",
-   "front": "Phase velocity in a medium with $\\varepsilon_r$ and $\\mu_r$?",
+   "front": "What is the phase velocity in a medium with $\\varepsilon_r$ and $\\mu_r$?",
    "back": "$$u_p=\\frac{1}{\\sqrt{\\mu\\varepsilon}}=\\frac{c}{\\sqrt{\\mu_r\\varepsilon_r}}$$",
    "kind": "equation",
    "topics": [
@@ -112,7 +112,7 @@
   },
   {
    "id": "card-phasors-13",
-   "front": "Wavelength in a non-magnetic dielectric compared with free space?",
+   "front": "How does the wavelength in a non-magnetic dielectric compare with free space?",
    "back": "$$\\lambda=\\frac{\\lambda_0}{\\sqrt{\\varepsilon_r}}$$The wave slows down, so it gets shorter.",
    "kind": "equation",
    "topics": [
@@ -121,7 +121,7 @@
   },
   {
    "id": "card-phasors-14",
-   "front": "Euler's identity?",
+   "front": "What does Euler's identity say about $e^{j\\theta}$?",
    "back": "$$e^{j\\theta}=\\cos\\theta+j\\sin\\theta$$",
    "kind": "equation",
    "topics": [
@@ -139,7 +139,7 @@
   },
   {
    "id": "card-phasors-16",
-   "front": "Phasor of $A\\cos(\\omega t+\\phi)$?",
+   "front": "What is the phasor of $A\\cos(\\omega t+\\phi)$?",
    "back": "$$\\tilde V=Ae^{j\\phi}=A\\angle\\phi$$",
    "kind": "equation",
    "topics": [
@@ -148,7 +148,7 @@
   },
   {
    "id": "card-phasors-17",
-   "front": "Phasor of $A\\sin(\\omega t+\\phi)$?",
+   "front": "What is the phasor of $A\\sin(\\omega t+\\phi)$?",
    "back": "Write it as a cosine first: $\\sin x=\\cos(x-90^\\circ)$.$$\\tilde V=A\\angle(\\phi-90^\\circ)=-jAe^{j\\phi}$$",
    "kind": "equation",
    "topics": [
@@ -175,7 +175,7 @@
   },
   {
    "id": "card-phasors-20",
-   "front": "Convert $a+jb$ to polar form.",
+   "front": "How do you convert $a+jb$ to polar form?",
    "back": "$$|z|=\\sqrt{a^2+b^2},\\qquad \\theta=\\operatorname{atan2}(b,a)$$Check the quadrant: $-3-j4$ is at $-126.9^\\circ$, not $53.1^\\circ$.",
    "kind": "equation",
    "topics": [
@@ -211,7 +211,7 @@
   },
   {
    "id": "card-phasors-24",
-   "front": "Guided versus unguided waves?",
+   "front": "What is the difference between guided and unguided waves?",
    "back": "Guided waves follow a structure such as a transmission line or waveguide. Unguided waves spread through space from an antenna, like radio and light.",
    "kind": "concept",
    "topics": [

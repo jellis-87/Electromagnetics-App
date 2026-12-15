@@ -13,7 +13,7 @@
   },
   {
    "id": "card-polarization-02",
-   "front": "General phasor for a wave toward $+z$ with both transverse components?",
+   "front": "What is the general phasor of a wave toward $+z$ with both $x$ and $y$ components?",
    "back": "$$\\tilde{\\mathbf{E}}=(\\hat{\\mathbf{x}}a_x+\\hat{\\mathbf{y}}a_ye^{j\\delta})e^{-jkz}$$$a_x,a_y\\ge0$; $\\delta$ is the phase of the $y$ component relative to $x$.",
    "kind": "equation",
    "topics": [
@@ -31,7 +31,7 @@
   },
   {
    "id": "card-polarization-04",
-   "front": "Angle of a linearly polarized field from the $x$ axis?",
+   "front": "At what angle from the $x$ axis does a linearly polarized field point?",
    "back": "$$\\psi_0=\\tan^{-1}\\frac{a_y}{a_x}$$For $\\delta=180^\\circ$ the line has angle $-\\psi_0$.",
    "kind": "equation",
    "topics": [
@@ -49,7 +49,7 @@
   },
   {
    "id": "card-polarization-06",
-   "front": "Left- or right-handed: how to tell (wave toward $+z$)?",
+   "front": "How do you tell whether a wave toward $+z$ is left- or right-handed?",
    "back": "$0<\\delta<180^\\circ$: left-handed. $-180^\\circ<\\delta<0$: right-handed. Point the thumb along the direction of travel; the fingers of that hand curl the way $\\mathbf{E}$ turns.",
    "kind": "concept",
    "topics": [
@@ -67,7 +67,7 @@
   },
   {
    "id": "card-polarization-08",
-   "front": "Rotation angle $\\gamma$ of the polarization ellipse?",
+   "front": "How do you find the rotation angle $\\gamma$ of the polarization ellipse?",
    "back": "$$\\tan2\\gamma=\\tan2\\psi_0\\cos\\delta$$$\\gamma>0$ when $\\cos\\delta>0$, $\\gamma<0$ when $\\cos\\delta<0$.",
    "kind": "equation",
    "topics": [
@@ -76,7 +76,7 @@
   },
   {
    "id": "card-polarization-09",
-   "front": "Ellipticity angle $\\chi$?",
+   "front": "How do you find the ellipticity angle $\\chi$ of the polarization ellipse?",
    "back": "$$\\sin2\\chi=\\sin2\\psi_0\\sin\\delta,\\qquad-45^\\circ\\le\\chi\\le45^\\circ$$$\\chi>0$ is left-handed, $\\chi<0$ right-handed.",
    "kind": "equation",
    "topics": [
@@ -85,7 +85,7 @@
   },
   {
    "id": "card-polarization-10",
-   "front": "Axial ratio of the polarization ellipse?",
+   "front": "What is the axial ratio of the polarization ellipse?",
    "back": "$$R=\\frac{a_\\xi}{a_\\eta}=\\frac{1}{|\\tan\\chi|}$$$R=1$ for circular, $R=\\infty$ for linear.",
    "kind": "equation",
    "topics": [
@@ -94,7 +94,7 @@
   },
   {
    "id": "card-polarization-11",
-   "front": "Time-domain fields for LHC and RHC waves toward $+z$ with amplitude $a$?",
+   "front": "What are the time-domain fields of LHC and RHC waves toward $+z$ with amplitude $a$?",
    "back": "$$\\text{LHC: }\\hat{\\mathbf{x}}a\\cos(\\omega t-kz)-\\hat{\\mathbf{y}}a\\sin(\\omega t-kz)$$$$\\text{RHC: }\\hat{\\mathbf{x}}a\\cos(\\omega t-kz)+\\hat{\\mathbf{y}}a\\sin(\\omega t-kz)$$",
    "kind": "equation",
    "topics": [
@@ -103,7 +103,7 @@
   },
   {
    "id": "card-polarization-12",
-   "front": "Phasor forms of LHC and RHC waves toward $+z$?",
+   "front": "What are the phasor forms of LHC and RHC waves toward $+z$?",
    "back": "$$\\text{LHC: }a(\\hat{\\mathbf{x}}+j\\hat{\\mathbf{y}})e^{-jkz},\\qquad\\text{RHC: }a(\\hat{\\mathbf{x}}-j\\hat{\\mathbf{y}})e^{-jkz}$$",
    "kind": "equation",
    "topics": [

@@ -443,7 +443,7 @@
  "cards": [
   {
    "id": "card-calculus-01",
-   "front": "Definition of the derivative?",
+   "front": "How is the derivative $f'(x)$ defined as a limit?",
    "back": "$$f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$$The slope of the tangent line, or the instantaneous rate of change.",
    "kind": "equation",
    "topics": [
@@ -452,7 +452,7 @@
   },
   {
    "id": "card-calculus-02",
-   "front": "Power rule?",
+   "front": "What is the derivative of $x^n$ (the power rule)?",
    "back": "$$\\frac{d}{dx}x^n=nx^{n-1}$$Works for any real $n$, including negative and fractional powers.",
    "kind": "equation",
    "topics": [
@@ -461,7 +461,7 @@
   },
   {
    "id": "card-calculus-03",
-   "front": "Product rule?",
+   "front": "What is the derivative of a product $f(x)\\,g(x)$?",
    "back": "$$(fg)'=f'g+fg'$$",
    "kind": "equation",
    "topics": [
@@ -470,7 +470,7 @@
   },
   {
    "id": "card-calculus-04",
-   "front": "Quotient rule?",
+   "front": "What is the derivative of a quotient $f(x)/g(x)$?",
    "back": "$$\\left(\\frac{f}{g}\\right)'=\\frac{f'g-fg'}{g^2}$$",
    "kind": "equation",
    "topics": [
@@ -479,7 +479,7 @@
   },
   {
    "id": "card-calculus-05",
-   "front": "Chain rule?",
+   "front": "How do you differentiate a function of a function, $f(g(x))$ (the chain rule)?",
    "back": "$$\\frac{d}{dx}f\\big(g(x)\\big)=f'\\big(g(x)\\big)\\,g'(x)$$Derivative of the outside, evaluated at the inside, times the derivative of the inside.",
    "kind": "equation",
    "topics": [
@@ -488,7 +488,7 @@
   },
   {
    "id": "card-calculus-06",
-   "front": "Derivatives of $\\sin$, $\\cos$ and $\\tan$?",
+   "front": "What are the derivatives of $\\sin x$, $\\cos x$ and $\\tan x$?",
    "back": "$$(\\sin x)'=\\cos x,\\quad(\\cos x)'=-\\sin x,\\quad(\\tan x)'=\\sec^2x$$",
    "kind": "equation",
    "topics": [
@@ -497,7 +497,7 @@
   },
   {
    "id": "card-calculus-07",
-   "front": "Derivatives of $e^{ax}$ and $\\ln x$?",
+   "front": "What are the derivatives of $e^{ax}$ and $\\ln x$?",
    "back": "$$\\frac{d}{dx}e^{ax}=ae^{ax},\\qquad\\frac{d}{dx}\\ln x=\\frac1x$$",
    "kind": "equation",
    "topics": [
@@ -506,7 +506,7 @@
   },
   {
    "id": "card-calculus-08",
-   "front": "Time derivative of $\\cos(\\omega t-\\beta z)$, and its $z$ derivative?",
+   "front": "What are $\\partial/\\partial t$ and $\\partial/\\partial z$ of $\\cos(\\omega t-\\beta z)$?",
    "back": "$$\\frac{\\partial}{\\partial t}=-\\omega\\sin(\\omega t-\\beta z),\\qquad\\frac{\\partial}{\\partial z}=\\beta\\sin(\\omega t-\\beta z)$$Chain rule, holding the other variable fixed.",
    "kind": "equation",
    "topics": [
@@ -533,7 +533,7 @@
   },
   {
    "id": "card-calculus-11",
-   "front": "Total differential of $f(x,y,z)$?",
+   "front": "How do you write the total differential $df$ of $f(x,y,z)$?",
    "back": "$$df=\\frac{\\partial f}{\\partial x}dx+\\frac{\\partial f}{\\partial y}dy+\\frac{\\partial f}{\\partial z}dz=\\nabla f\\cdot d\\mathbf{l}$$",
    "kind": "equation",
    "topics": [
@@ -542,7 +542,7 @@
   },
   {
    "id": "card-calculus-12",
-   "front": "Linear approximation for small changes?",
+   "front": "How do you estimate the change in $f$ caused by a small change $\\Delta x$?",
    "back": "$$\\Delta f\\approx f'(x)\\,\\Delta x,\\qquad\\frac{\\Delta f}{f}\\approx n\\frac{\\Delta x}{x}\\ \\text{ for }f\\propto x^n$$",
    "kind": "equation",
    "topics": [
@@ -551,7 +551,7 @@
   },
   {
    "id": "card-calculus-13",
-   "front": "Fundamental theorem of calculus?",
+   "front": "What does the fundamental theorem of calculus say?",
    "back": "$$\\int_a^bf'(x)\\,dx=f(b)-f(a),\\qquad\\frac{d}{dx}\\int_a^xf(t)\\,dt=f(x)$$",
    "kind": "equation",
    "topics": [
@@ -560,7 +560,7 @@
   },
   {
    "id": "card-calculus-14",
-   "front": "Integration by parts?",
+   "front": "What is the integration by parts formula, and how do you pick $u$?",
    "back": "$$\\int u\\,dv=uv-\\int v\\,du$$Pick $u$ by LIATE: logs, inverse trig, algebraic, trig, exponential.",
    "kind": "equation",
    "topics": [
@@ -569,7 +569,7 @@
   },
   {
    "id": "card-calculus-15",
-   "front": "Substitution rule?",
+   "front": "How does a substitution $u=g(x)$ change an integral?",
    "back": "$$\\int f\\big(g(x)\\big)g'(x)\\,dx=\\int f(u)\\,du,\\quad u=g(x)$$Change the limits too for a definite integral.",
    "kind": "equation",
    "topics": [
@@ -578,7 +578,7 @@
   },
   {
    "id": "card-calculus-16",
-   "front": "Basic antiderivatives?",
+   "front": "What are the antiderivatives of $x^n$, $1/x$ and $e^{ax}$?",
    "back": "$$\\int x^n\\,dx=\\frac{x^{n+1}}{n+1},\\quad\\int\\frac{dx}{x}=\\ln|x|,\\quad\\int e^{ax}dx=\\frac{e^{ax}}{a}$$Plus a constant $C$.",
    "kind": "equation",
    "topics": [
@@ -587,7 +587,7 @@
   },
   {
    "id": "card-calculus-17",
-   "front": "$\\int x e^{ax}\\,dx$?",
+   "front": "What is $\\int x e^{ax}\\,dx$?",
    "back": "$$\\int xe^{ax}\\,dx=\\frac{e^{ax}}{a^2}(ax-1)+C$$By parts with $u=x$.",
    "kind": "equation",
    "topics": [
@@ -596,7 +596,7 @@
   },
   {
    "id": "card-calculus-18",
-   "front": "Average of $\\sin^2$ or $\\cos^2$ over a period?",
+   "front": "What is the average of $\\sin^2$ or $\\cos^2$ over one period?",
    "back": "$$\\frac1T\\int_0^T\\cos^2(\\omega t+\\phi)\\,dt=\\frac12$$Why time-average power has a factor $\\tfrac12$.",
    "kind": "equation",
    "topics": [
@@ -605,7 +605,7 @@
   },
   {
    "id": "card-calculus-19",
-   "front": "$\\int\\dfrac{dx}{x^2+a^2}$?",
+   "front": "What is $\\int\\dfrac{dx}{x^2+a^2}$?",
    "back": "$$\\int\\frac{dx}{x^2+a^2}=\\frac1a\\tan^{-1}\\frac{x}{a}+C$$",
    "kind": "equation",
    "topics": [
@@ -614,7 +614,7 @@
   },
   {
    "id": "card-calculus-20",
-   "front": "$\\int\\dfrac{dx}{(x^2+a^2)^{3/2}}$? (field of a line of charge)",
+   "front": "What is $\\int\\dfrac{dx}{(x^2+a^2)^{3/2}}$? (It appears in the field of a line of charge.)",
    "back": "$$\\int\\frac{dx}{(x^2+a^2)^{3/2}}=\\frac{x}{a^2\\sqrt{x^2+a^2}}+C$$",
    "kind": "equation",
    "topics": [
@@ -623,7 +623,7 @@
   },
   {
    "id": "card-calculus-21",
-   "front": "$\\int\\dfrac{x\\,dx}{(x^2+a^2)^{3/2}}$? (field on the axis of a disk)",
+   "front": "What is $\\int\\dfrac{x\\,dx}{(x^2+a^2)^{3/2}}$? (It appears in the field on the axis of a disk.)",
    "back": "$$\\int\\frac{x\\,dx}{(x^2+a^2)^{3/2}}=-\\frac{1}{\\sqrt{x^2+a^2}}+C$$Substitute $u=x^2+a^2$.",
    "kind": "equation",
    "topics": [
@@ -632,7 +632,7 @@
   },
   {
    "id": "card-calculus-22",
-   "front": "$\\int\\dfrac{dx}{\\sqrt{x^2+a^2}}$? (potential of a line of charge)",
+   "front": "What is $\\int\\dfrac{dx}{\\sqrt{x^2+a^2}}$? (It appears in the potential of a line of charge.)",
    "back": "$$\\int\\frac{dx}{\\sqrt{x^2+a^2}}=\\ln\\left(x+\\sqrt{x^2+a^2}\\right)+C$$",
    "kind": "equation",
    "topics": [
@@ -641,7 +641,7 @@
   },
   {
    "id": "card-calculus-23",
-   "front": "Area element in polar and volume elements in cylindrical and spherical coordinates?",
+   "front": "What is the area element in polar coordinates, and the volume element in cylindrical and spherical coordinates?",
    "back": "$$dA=r\\,dr\\,d\\phi,\\quad dv=r\\,dr\\,d\\phi\\,dz,\\quad dv=R^2\\sin\\theta\\,dR\\,d\\theta\\,d\\phi$$The extra factors are Jacobians.",
    "kind": "equation",
    "topics": [
@@ -650,7 +650,7 @@
   },
   {
    "id": "card-calculus-24",
-   "front": "Taylor series about $x=0$ worth knowing?",
+   "front": "Which small-$x$ approximations (Taylor series about $x=0$) are worth knowing?",
    "back": "$$e^x\\approx1+x,\\quad\\sin x\\approx x,\\quad\\cos x\\approx1-\\frac{x^2}{2},\\quad(1+x)^n\\approx1+nx$$For $|x|\\ll1$. Used for far-field and low-loss approximations.",
    "kind": "equation",
    "topics": [
@@ -659,7 +659,7 @@
   },
   {
    "id": "card-calculus-25",
-   "front": "L'Hôpital's rule?",
+   "front": "How does L'Hôpital's rule evaluate a $0/0$ or $\\infty/\\infty$ limit?",
    "back": "$$\\lim\\frac{f}{g}=\\lim\\frac{f'}{g'}$$When the limit is $0/0$ or $\\infty/\\infty$.",
    "kind": "equation",
    "topics": [
@@ -695,7 +695,7 @@
   },
   {
    "id": "card-calculus-29",
-   "front": "Linearity of integrals?",
+   "front": "How do you integrate a sum $af+bg$ (linearity)?",
    "back": "$$\\int\\big(af+bg\\big)\\,dx=a\\int f\\,dx+b\\int g\\,dx$$",
    "kind": "equation",
    "topics": [
@@ -704,7 +704,7 @@
   },
   {
    "id": "card-calculus-30",
-   "front": "$\\int\\sin ax\\,dx$ and $\\int\\cos ax\\,dx$?",
+   "front": "What are $\\int\\sin ax\\,dx$ and $\\int\\cos ax\\,dx$?",
    "back": "$$\\int\\sin ax\\,dx=-\\frac{\\cos ax}{a}+C,\\qquad\\int\\cos ax\\,dx=\\frac{\\sin ax}{a}+C$$",
    "kind": "equation",
    "topics": [
@@ -713,7 +713,7 @@
   },
   {
    "id": "card-calculus-31",
-   "front": "$\\int\\sec^2x\\,dx$ and $\\int\\tan x\\,dx$?",
+   "front": "What are $\\int\\sec^2x\\,dx$ and $\\int\\tan x\\,dx$?",
    "back": "$$\\int\\sec^2x\\,dx=\\tan x+C,\\qquad\\int\\tan x\\,dx=-\\ln|\\cos x|+C$$",
    "kind": "equation",
    "topics": [
@@ -722,7 +722,7 @@
   },
   {
    "id": "card-calculus-32",
-   "front": "$\\int\\dfrac{dx}{ax+b}$?",
+   "front": "What is $\\int\\dfrac{dx}{ax+b}$?",
    "back": "$$\\int\\frac{dx}{ax+b}=\\frac1a\\ln|ax+b|+C$$",
    "kind": "equation",
    "topics": [
@@ -731,7 +731,7 @@
   },
   {
    "id": "card-calculus-33",
-   "front": "$\\int\\sin^2x\\,dx$ and $\\int\\cos^2x\\,dx$?",
+   "front": "What are $\\int\\sin^2x\\,dx$ and $\\int\\cos^2x\\,dx$?",
    "back": "$$\\int\\sin^2x\\,dx=\\frac x2-\\frac{\\sin2x}{4}+C$$$$\\int\\cos^2x\\,dx=\\frac x2+\\frac{\\sin2x}{4}+C$$From the half-angle identities.",
    "kind": "equation",
    "topics": [
@@ -740,7 +740,7 @@
   },
   {
    "id": "card-calculus-34",
-   "front": "$\\int\\dfrac{dx}{\\sqrt{a^2-x^2}}$?",
+   "front": "What is $\\int\\dfrac{dx}{\\sqrt{a^2-x^2}}$?",
    "back": "$$\\int\\frac{dx}{\\sqrt{a^2-x^2}}=\\sin^{-1}\\frac xa+C$$",
    "kind": "equation",
    "topics": [
@@ -749,7 +749,7 @@
   },
   {
    "id": "card-calculus-35",
-   "front": "$\\int\\dfrac{dx}{x^2-a^2}$? (partial fractions)",
+   "front": "What is $\\int\\dfrac{dx}{x^2-a^2}$? (Use partial fractions.)",
    "back": "$$\\int\\frac{dx}{x^2-a^2}=\\frac{1}{2a}\\ln\\left|\\frac{x-a}{x+a}\\right|+C$$",
    "kind": "equation",
    "topics": [
@@ -758,7 +758,7 @@
   },
   {
    "id": "card-calculus-36",
-   "front": "$\\int e^{ax}\\sin bx\\,dx$?",
+   "front": "What is $\\int e^{ax}\\sin bx\\,dx$?",
    "back": "$$\\int e^{ax}\\sin bx\\,dx=\\frac{e^{ax}\\left(a\\sin bx-b\\cos bx\\right)}{a^2+b^2}+C$$By parts twice; the original integral reappears and you solve for it.",
    "kind": "equation",
    "topics": [
@@ -767,7 +767,7 @@
   },
   {
    "id": "card-conductors-01",
-   "front": "Current through a surface from the current density?",
+   "front": "How do you find the current through a surface from the current density $\\mathbf{J}$?",
    "back": "$$I=\\int_S\\mathbf{J}\\cdot d\\mathbf{s}$$$\\mathbf{J}$ is in A/m².",
    "kind": "equation",
    "topics": [
@@ -776,7 +776,7 @@
   },
   {
    "id": "card-conductors-02",
-   "front": "Point form of Ohm's law?",
+   "front": "What is the point form of Ohm's law?",
    "back": "$$\\mathbf{J}=\\sigma\\mathbf{E}$$",
    "kind": "equation",
    "topics": [
@@ -785,7 +785,7 @@
   },
   {
    "id": "card-conductors-03",
-   "front": "Current density from moving charge?",
+   "front": "What is the current density of charge $\\rho_v$ moving with velocity $\\mathbf{u}$?",
    "back": "$$\\mathbf{J}=\\rho_v\\mathbf{u}$$$\\rho_v$ is the moving charge density and $\\mathbf{u}$ its velocity.",
    "kind": "equation",
    "topics": [
@@ -794,7 +794,7 @@
   },
   {
    "id": "card-conductors-04",
-   "front": "Conduction versus convection current?",
+   "front": "What is the difference between conduction current and convection current?",
    "back": "Conduction current flows in a conductor and obeys $\\mathbf{J}=\\sigma\\mathbf{E}$. Convection current is charge carried through space, such as an electron beam, and does not.",
    "kind": "concept",
    "topics": [
@@ -803,7 +803,7 @@
   },
   {
    "id": "card-conductors-05",
-   "front": "Conductivity from carrier densities and mobilities?",
+   "front": "How does conductivity depend on carrier densities and mobilities?",
    "back": "$$\\sigma=-\\rho_{ve}\\mu_e+\\rho_{vh}\\mu_h=q(N_e\\mu_e+N_h\\mu_h)$$In a metal only electrons matter.",
    "kind": "equation",
    "topics": [
@@ -812,7 +812,7 @@
   },
   {
    "id": "card-conductors-06",
-   "front": "Drift velocity of electrons in a field $\\mathbf{E}$?",
+   "front": "What is the drift velocity of electrons in a field $\\mathbf{E}$?",
    "back": "$$\\mathbf{u}_e=-\\mu_e\\mathbf{E}$$Opposite to $\\mathbf{E}$, and very slow: millimeters per second or less in a metal wire.",
    "kind": "equation",
    "topics": [
@@ -821,7 +821,7 @@
   },
   {
    "id": "card-conductors-07",
-   "front": "Resistance of a uniform conductor?",
+   "front": "What is the resistance of a uniform conductor of length $\\ell$ and cross-section $A$?",
    "back": "$$R=\\frac{\\ell}{\\sigma A}$$",
    "kind": "equation",
    "topics": [
@@ -830,7 +830,7 @@
   },
   {
    "id": "card-conductors-08",
-   "front": "Resistance of any shape from fields?",
+   "front": "How do you find the resistance of a conductor of any shape from its fields?",
    "back": "$$R=\\frac{V}{I}=\\frac{-\\int_l\\mathbf{E}\\cdot d\\mathbf{l}}{\\int_S\\sigma\\mathbf{E}\\cdot d\\mathbf{s}}$$",
    "kind": "equation",
    "topics": [
@@ -839,7 +839,7 @@
   },
   {
    "id": "card-conductors-09",
-   "front": "Power dissipated in a conductor (Joule's law)?",
+   "front": "How much power is dissipated in a conductor (Joule's law)?",
    "back": "$$P=\\int_V\\mathbf{E}\\cdot\\mathbf{J}\\,dV=I^2R$$",
    "kind": "equation",
    "topics": [
@@ -848,7 +848,7 @@
   },
   {
    "id": "card-conductors-10",
-   "front": "Charge continuity equation?",
+   "front": "What does the charge continuity equation say?",
    "back": "$$\\nabla\\cdot\\mathbf{J}=-\\frac{\\partial\\rho_v}{\\partial t}$$Current leaving a point drains its charge. In steady state $\\nabla\\cdot\\mathbf{J}=0$, which is Kirchhoff's current law.",
    "kind": "equation",
    "topics": [
@@ -857,7 +857,7 @@
   },
   {
    "id": "card-conductors-11",
-   "front": "Conductivity of copper, and how it compares to seawater and glass?",
+   "front": "What is the conductivity of copper, and how does it compare with seawater and glass?",
    "back": "Copper: about $5.8\\times10^7$ S/m. Seawater: about 4 S/m. Glass: about $10^{-12}$ S/m.",
    "kind": "concept",
    "topics": [
@@ -875,7 +875,7 @@
   },
   {
    "id": "card-conductors-13",
-   "front": "Boundary condition on $\\mathbf{J}$ between two conductors?",
+   "front": "What boundary conditions hold for $\\mathbf{J}$ between two conductors?",
    "back": "Normal $\\mathbf{J}$ is continuous (steady state): $J_{1n}=J_{2n}$. Tangential $\\mathbf{E}$ is continuous, so $\\dfrac{J_{1t}}{\\sigma_1}=\\dfrac{J_{2t}}{\\sigma_2}$.",
    "kind": "concept",
    "topics": [
@@ -893,7 +893,7 @@
   },
   {
    "id": "card-electrostatics-01",
-   "front": "Coulomb's law: force on $Q_2$ due to $Q_1$?",
+   "front": "What is the force on $Q_2$ due to $Q_1$ (Coulomb's law)?",
    "back": "$$\\mathbf{F}_{12}=\\frac{Q_1Q_2}{4\\pi\\varepsilon R_{12}^2}\\,\\hat{\\mathbf{R}}_{12}$$$\\hat{\\mathbf{R}}_{12}$ points from $Q_1$ to $Q_2$. Like charges repel.",
    "kind": "equation",
    "topics": [
@@ -902,7 +902,7 @@
   },
   {
    "id": "card-electrostatics-02",
-   "front": "Electric field of a point charge $Q$ at the origin?",
+   "front": "What is the electric field of a point charge $Q$ at the origin?",
    "back": "$$\\mathbf{E}=\\hat{\\mathbf{R}}\\,\\frac{Q}{4\\pi\\varepsilon R^2}$$",
    "kind": "equation",
    "topics": [
@@ -911,7 +911,7 @@
   },
   {
    "id": "card-electrostatics-03",
-   "front": "Field of several point charges?",
+   "front": "How do you find the field of several point charges?",
    "back": "Superposition: add the vector fields of each charge.$$\\mathbf{E}(\\mathbf{R})=\\frac{1}{4\\pi\\varepsilon}\\sum_i\\frac{Q_i(\\mathbf{R}-\\mathbf{R}_i)}{|\\mathbf{R}-\\mathbf{R}_i|^3}$$",
    "kind": "equation",
    "topics": [
@@ -920,7 +920,7 @@
   },
   {
    "id": "card-electrostatics-04",
-   "front": "Line, surface and volume charge densities, and their units?",
+   "front": "What are line, surface and volume charge densities, and their units?",
    "back": "$\\rho_l$ (C/m), $\\rho_s$ (C/m²), $\\rho_v$ (C/m³). Total charge: $Q=\\int\\rho_l\\,dl$, $\\int\\rho_s\\,ds$ or $\\int\\rho_v\\,dV$.",
    "kind": "concept",
    "topics": [
@@ -929,7 +929,7 @@
   },
   {
    "id": "card-electrostatics-05",
-   "front": "Field of an infinite line charge $\\rho_l$?",
+   "front": "What is the field of an infinite line charge $\\rho_l$?",
    "back": "$$\\mathbf{E}=\\hat{\\mathbf{r}}\\,\\frac{\\rho_l}{2\\pi\\varepsilon r}$$It falls off as $1/r$, not $1/r^2$.",
    "kind": "equation",
    "topics": [
@@ -938,7 +938,7 @@
   },
   {
    "id": "card-electrostatics-06",
-   "front": "Field of an infinite sheet of charge $\\rho_s$?",
+   "front": "What is the field of an infinite sheet of charge $\\rho_s$?",
    "back": "$$\\mathbf{E}=\\hat{\\mathbf{n}}\\,\\frac{\\rho_s}{2\\varepsilon}$$Uniform, pointing away from the sheet on both sides.",
    "kind": "equation",
    "topics": [
@@ -947,7 +947,7 @@
   },
   {
    "id": "card-electrostatics-07",
-   "front": "Field on the axis of a ring of charge (radius $a$, height $z$)?",
+   "front": "What is the field on the axis of a ring of charge of radius $a$, at height $z$?",
    "back": "$$\\mathbf{E}=\\hat{\\mathbf{z}}\\,\\frac{\\rho_l\\,a\\,z}{2\\varepsilon\\,(a^2+z^2)^{3/2}}$$The radial parts cancel by symmetry.",
    "kind": "equation",
    "topics": [
@@ -956,7 +956,7 @@
   },
   {
    "id": "card-electrostatics-08",
-   "front": "Gauss's law, integral form?",
+   "front": "What is Gauss's law in integral form?",
    "back": "$$\\oint_S\\mathbf{D}\\cdot d\\mathbf{s}=Q_{\\mathrm{enc}}$$",
    "kind": "equation",
    "topics": [
@@ -965,7 +965,7 @@
   },
   {
    "id": "card-electrostatics-09",
-   "front": "Gauss's law, differential form?",
+   "front": "What is Gauss's law in differential form?",
    "back": "$$\\nabla\\cdot\\mathbf{D}=\\rho_v$$",
    "kind": "equation",
    "topics": [
@@ -983,7 +983,7 @@
   },
   {
    "id": "card-electrostatics-11",
-   "front": "Field inside a charged conducting shell or sphere?",
+   "front": "What is the field inside a charged conducting shell or sphere?",
    "back": "Zero. Charge on a conductor sits on its surface, and the static field inside the conductor is zero.",
    "kind": "concept",
    "topics": [
@@ -992,7 +992,7 @@
   },
   {
    "id": "card-electrostatics-12",
-   "front": "Electric potential difference from $A$ to $B$?",
+   "front": "What is the potential difference $V_{BA}$ from point $A$ to point $B$?",
    "back": "$$V_{BA}=V_B-V_A=-\\int_A^B\\mathbf{E}\\cdot d\\mathbf{l}$$It does not depend on the path.",
    "kind": "equation",
    "topics": [
@@ -1010,7 +1010,7 @@
   },
   {
    "id": "card-electrostatics-14",
-   "front": "Potential of a point charge (zero at infinity)?",
+   "front": "What is the potential of a point charge, taking zero at infinity?",
    "back": "$$V=\\frac{Q}{4\\pi\\varepsilon R}$$",
    "kind": "equation",
    "topics": [
@@ -1028,7 +1028,7 @@
   },
   {
    "id": "card-electrostatics-16",
-   "front": "Poisson's and Laplace's equations?",
+   "front": "What are Poisson's and Laplace's equations?",
    "back": "$$\\nabla^2V=-\\frac{\\rho_v}{\\varepsilon}\\qquad\\nabla^2V=0\\ \\text{(no charge)}$$",
    "kind": "equation",
    "topics": [
@@ -1046,7 +1046,7 @@
   },
   {
    "id": "card-electrostatics-18",
-   "front": "Work to move charge $q$ from $A$ to $B$?",
+   "front": "How much work does it take to move charge $q$ from $A$ to $B$?",
    "back": "$$W=q\\,(V_B-V_A)$$",
    "kind": "equation",
    "topics": [
@@ -1055,7 +1055,7 @@
   },
   {
    "id": "card-electrostatics-19",
-   "front": "Boundary condition on tangential $\\mathbf{E}$?",
+   "front": "What boundary condition does tangential $\\mathbf{E}$ satisfy?",
    "back": "$$E_{1t}=E_{2t}$$Tangential $\\mathbf{E}$ is continuous across any boundary.",
    "kind": "equation",
    "topics": [
@@ -1064,7 +1064,7 @@
   },
   {
    "id": "card-electrostatics-20",
-   "front": "Boundary condition on normal $\\mathbf{D}$?",
+   "front": "What boundary condition does normal $\\mathbf{D}$ satisfy?",
    "back": "$$\\hat{\\mathbf{n}}_2\\cdot(\\mathbf{D}_1-\\mathbf{D}_2)=\\rho_s$$$\\hat{\\mathbf{n}}_2$ points from medium 2 into medium 1. With no surface charge, $\\varepsilon_1E_{1n}=\\varepsilon_2E_{2n}$.",
    "kind": "equation",
    "topics": [
@@ -1073,7 +1073,7 @@
   },
   {
    "id": "card-electrostatics-21",
-   "front": "Fields at the surface of a conductor?",
+   "front": "What are $\\mathbf{E}$ and $\\mathbf{D}$ at the surface of a conductor?",
    "back": "Tangential $\\mathbf{E}$ is zero, and $\\mathbf{E}$ just outside is normal:$$D_n=\\varepsilon E_n=\\rho_s$$",
    "kind": "concept",
    "topics": [
@@ -1082,7 +1082,7 @@
   },
   {
    "id": "card-electrostatics-22",
-   "front": "Refraction of $\\mathbf{E}$ at a charge-free dielectric boundary?",
+   "front": "How do field lines bend at a charge-free boundary between two dielectrics?",
    "back": "$$\\frac{\\tan\\theta_1}{\\tan\\theta_2}=\\frac{\\varepsilon_1}{\\varepsilon_2}$$Angles are measured from the normal.",
    "kind": "equation",
    "topics": [
@@ -1091,7 +1091,7 @@
   },
   {
    "id": "card-electrostatics-23",
-   "front": "Definition of capacitance?",
+   "front": "How is capacitance defined?",
    "back": "$$C=\\frac{Q}{V}$$It depends only on geometry and material, not on $Q$ or $V$.",
    "kind": "equation",
    "topics": [
@@ -1100,7 +1100,7 @@
   },
   {
    "id": "card-electrostatics-24",
-   "front": "Parallel-plate capacitor?",
+   "front": "What is the capacitance of a parallel-plate capacitor?",
    "back": "$$C=\\frac{\\varepsilon A}{d}$$",
    "kind": "equation",
    "topics": [
@@ -1109,7 +1109,7 @@
   },
   {
    "id": "card-electrostatics-25",
-   "front": "Coaxial capacitance per unit length?",
+   "front": "What is the capacitance per unit length of a coaxial line?",
    "back": "$$C'=\\frac{2\\pi\\varepsilon}{\\ln(b/a)}$$",
    "kind": "equation",
    "topics": [
@@ -1118,7 +1118,7 @@
   },
   {
    "id": "card-electrostatics-26",
-   "front": "Energy stored in a capacitor, and the energy density of the field?",
+   "front": "What is the energy stored in a capacitor, and the energy density of the field?",
    "back": "$$W_e=\\tfrac12CV^2,\\qquad w_e=\\tfrac12\\varepsilon E^2$$",
    "kind": "equation",
    "topics": [
@@ -1136,7 +1136,7 @@
   },
   {
    "id": "card-electrostatics-28",
-   "front": "Recipe for capacitance from fields?",
+   "front": "What are the steps to find a capacitance from the fields?",
    "back": "Assume $\\pm Q$ on the conductors, find $\\mathbf{E}$ (Gauss's law), integrate to get $V$, then $C=Q/V$.",
    "kind": "concept",
    "topics": [
@@ -1163,7 +1163,7 @@
   },
   {
    "id": "card-phasors-03",
-   "front": "Force on a charge $q$ in an electric field?",
+   "front": "What is the force on a charge $q$ in an electric field $\\mathbf{E}$?",
    "back": "$$\\mathbf{F}=q\\mathbf{E}$$",
    "kind": "equation",
    "topics": [
@@ -1190,7 +1190,7 @@
   },
   {
    "id": "card-phasors-06",
-   "front": "Values of $\\varepsilon_0$ and $\\mu_0$?",
+   "front": "What are the values of $\\varepsilon_0$ and $\\mu_0$?",
    "back": "$$\\varepsilon_0\\approx 8.854\\times10^{-12}\\ \\mathrm{F/m},\\qquad \\mu_0=4\\pi\\times10^{-7}\\ \\mathrm{H/m}$$",
    "kind": "equation",
    "topics": [
@@ -1199,7 +1199,7 @@
   },
   {
    "id": "card-phasors-07",
-   "front": "Speed of light from $\\mu_0$ and $\\varepsilon_0$?",
+   "front": "How is the speed of light related to $\\mu_0$ and $\\varepsilon_0$?",
    "back": "$$c=\\frac{1}{\\sqrt{\\mu_0\\varepsilon_0}}\\approx 3\\times10^{8}\\ \\mathrm{m/s}$$",
    "kind": "equation",
    "topics": [
@@ -1217,7 +1217,7 @@
   },
   {
    "id": "card-phasors-09",
-   "front": "Relations among $f$, $\\omega$ and the period $T$?",
+   "front": "How are $f$, $\\omega$ and the period $T$ related?",
    "back": "$$\\omega=2\\pi f,\\qquad T=\\frac{1}{f}$$",
    "kind": "equation",
    "topics": [
@@ -1226,7 +1226,7 @@
   },
   {
    "id": "card-phasors-10",
-   "front": "Relations among $\\lambda$, $\\beta$, $f$ and $u_p$?",
+   "front": "How are $\\lambda$, $\\beta$, $f$ and $u_p$ related?",
    "back": "$$\\lambda=\\frac{u_p}{f},\\qquad \\beta=\\frac{2\\pi}{\\lambda},\\qquad u_p=\\frac{\\omega}{\\beta}$$",
    "kind": "equation",
    "topics": [
@@ -1244,7 +1244,7 @@
   },
   {
    "id": "card-phasors-12",
-   "front": "Phase velocity in a medium with $\\varepsilon_r$ and $\\mu_r$?",
+   "front": "What is the phase velocity in a medium with $\\varepsilon_r$ and $\\mu_r$?",
    "back": "$$u_p=\\frac{1}{\\sqrt{\\mu\\varepsilon}}=\\frac{c}{\\sqrt{\\mu_r\\varepsilon_r}}$$",
    "kind": "equation",
    "topics": [
@@ -1253,7 +1253,7 @@
   },
   {
    "id": "card-phasors-13",
-   "front": "Wavelength in a non-magnetic dielectric compared with free space?",
+   "front": "How does the wavelength in a non-magnetic dielectric compare with free space?",
    "back": "$$\\lambda=\\frac{\\lambda_0}{\\sqrt{\\varepsilon_r}}$$The wave slows down, so it gets shorter.",
    "kind": "equation",
    "topics": [
@@ -1262,7 +1262,7 @@
   },
   {
    "id": "card-phasors-14",
-   "front": "Euler's identity?",
+   "front": "What does Euler's identity say about $e^{j\\theta}$?",
    "back": "$$e^{j\\theta}=\\cos\\theta+j\\sin\\theta$$",
    "kind": "equation",
    "topics": [
@@ -1280,7 +1280,7 @@
   },
   {
    "id": "card-phasors-16",
-   "front": "Phasor of $A\\cos(\\omega t+\\phi)$?",
+   "front": "What is the phasor of $A\\cos(\\omega t+\\phi)$?",
    "back": "$$\\tilde V=Ae^{j\\phi}=A\\angle\\phi$$",
    "kind": "equation",
    "topics": [
@@ -1289,7 +1289,7 @@
   },
   {
    "id": "card-phasors-17",
-   "front": "Phasor of $A\\sin(\\omega t+\\phi)$?",
+   "front": "What is the phasor of $A\\sin(\\omega t+\\phi)$?",
    "back": "Write it as a cosine first: $\\sin x=\\cos(x-90^\\circ)$.$$\\tilde V=A\\angle(\\phi-90^\\circ)=-jAe^{j\\phi}$$",
    "kind": "equation",
    "topics": [
@@ -1316,7 +1316,7 @@
   },
   {
    "id": "card-phasors-20",
-   "front": "Convert $a+jb$ to polar form.",
+   "front": "How do you convert $a+jb$ to polar form?",
    "back": "$$|z|=\\sqrt{a^2+b^2},\\qquad \\theta=\\operatorname{atan2}(b,a)$$Check the quadrant: $-3-j4$ is at $-126.9^\\circ$, not $53.1^\\circ$.",
    "kind": "equation",
    "topics": [
@@ -1352,7 +1352,7 @@
   },
   {
    "id": "card-phasors-24",
-   "front": "Guided versus unguided waves?",
+   "front": "What is the difference between guided and unguided waves?",
    "back": "Guided waves follow a structure such as a transmission line or waveguide. Unguided waves spread through space from an antenna, like radio and light.",
    "kind": "concept",
    "topics": [
@@ -1361,7 +1361,7 @@
   },
   {
    "id": "card-magnetostatics-01",
-   "front": "Magnetic force on a moving charge?",
+   "front": "What is the magnetic force on a charge $q$ moving with velocity $\\mathbf{u}$ through a field $\\mathbf{B}$?",
    "back": "$$\\mathbf{F}_m=q\\,\\mathbf{u}\\times\\mathbf{B}$$It is perpendicular to the velocity, so it does no work.",
    "kind": "equation",
    "topics": [
@@ -1370,7 +1370,7 @@
   },
   {
    "id": "card-magnetostatics-02",
-   "front": "Lorentz force?",
+   "front": "What is the total (Lorentz) force on a charge moving through both $\\mathbf{E}$ and $\\mathbf{B}$?",
    "back": "$$\\mathbf{F}=q\\mathbf{E}+q\\,\\mathbf{u}\\times\\mathbf{B}$$",
    "kind": "equation",
    "topics": [
@@ -1379,7 +1379,7 @@
   },
   {
    "id": "card-magnetostatics-03",
-   "front": "Force on a straight wire of length $\\ell$ carrying $I$ in a uniform $\\mathbf{B}$?",
+   "front": "What is the force on a straight wire of length $\\ell$ carrying $I$ in a uniform $\\mathbf{B}$?",
    "back": "$$\\mathbf{F}=I\\,\\boldsymbol{\\ell}\\times\\mathbf{B}$$$\\boldsymbol{\\ell}$ points along the current.",
    "kind": "equation",
    "topics": [
@@ -1388,7 +1388,7 @@
   },
   {
    "id": "card-magnetostatics-04",
-   "front": "Biot–Savart law?",
+   "front": "What field $d\\mathbf{H}$ does a current element $I\\,d\\mathbf{l}$ produce (the Biot–Savart law)?",
    "back": "$$d\\mathbf{H}=\\frac{I}{4\\pi}\\,\\frac{d\\mathbf{l}\\times\\hat{\\mathbf{R}}}{R^2}$$$\\hat{\\mathbf{R}}$ points from the current element to the field point.",
    "kind": "equation",
    "topics": [
@@ -1397,7 +1397,7 @@
   },
   {
    "id": "card-magnetostatics-05",
-   "front": "$\\mathbf{H}$ of an infinitely long straight wire?",
+   "front": "What is $\\mathbf{H}$ around an infinitely long straight wire?",
    "back": "$$\\mathbf{H}=\\hat{\\boldsymbol{\\phi}}\\,\\frac{I}{2\\pi r}$$Circles the wire by the right-hand rule.",
    "kind": "equation",
    "topics": [
@@ -1406,7 +1406,7 @@
   },
   {
    "id": "card-magnetostatics-06",
-   "front": "$\\mathbf{H}$ at the center of a circular loop of radius $a$?",
+   "front": "What is $\\mathbf{H}$ at the center of a circular loop of radius $a$?",
    "back": "$$H=\\frac{I}{2a}$$",
    "kind": "equation",
    "topics": [
@@ -1415,7 +1415,7 @@
   },
   {
    "id": "card-magnetostatics-07",
-   "front": "$\\mathbf{H}$ on the axis of a circular loop?",
+   "front": "What is $\\mathbf{H}$ on the axis of a circular loop of radius $a$?",
    "back": "$$\\mathbf{H}=\\hat{\\mathbf{z}}\\,\\frac{Ia^2}{2(a^2+z^2)^{3/2}}$$",
    "kind": "equation",
    "topics": [
@@ -1424,7 +1424,7 @@
   },
   {
    "id": "card-magnetostatics-08",
-   "front": "$\\mathbf{H}$ of a finite straight segment, at distance $r$?",
+   "front": "What is $\\mathbf{H}$ at distance $r$ from a finite straight wire segment?",
    "back": "$$H=\\frac{I}{4\\pi r}\\left(\\cos\\alpha_1-\\cos\\alpha_2\\right)$$$\\alpha_1$ and $\\alpha_2$ are the angles from the wire's direction to the lines joining its two ends to the point.",
    "kind": "equation",
    "topics": [
@@ -1433,7 +1433,7 @@
   },
   {
    "id": "card-magnetostatics-09",
-   "front": "Gauss's law for magnetism?",
+   "front": "What is Gauss's law for magnetism?",
    "back": "$$\\oint_S\\mathbf{B}\\cdot d\\mathbf{s}=0,\\qquad\\nabla\\cdot\\mathbf{B}=0$$There are no magnetic charges; field lines always close.",
    "kind": "equation",
    "topics": [
@@ -1442,7 +1442,7 @@
   },
   {
    "id": "card-magnetostatics-10",
-   "front": "Ampère's law, integral form?",
+   "front": "What is Ampère's law in integral form?",
    "back": "$$\\oint_C\\mathbf{H}\\cdot d\\mathbf{l}=I_{\\mathrm{enc}}$$",
    "kind": "equation",
    "topics": [
@@ -1451,7 +1451,7 @@
   },
   {
    "id": "card-magnetostatics-11",
-   "front": "Ampère's law, differential form (statics)?",
+   "front": "What is Ampère's law in differential form (statics)?",
    "back": "$$\\nabla\\times\\mathbf{H}=\\mathbf{J}$$",
    "kind": "equation",
    "topics": [
@@ -1460,7 +1460,7 @@
   },
   {
    "id": "card-magnetostatics-12",
-   "front": "$\\mathbf{H}$ inside a long solenoid with $n$ turns per meter?",
+   "front": "What is $\\mathbf{H}$ inside a long solenoid with $n$ turns per meter?",
    "back": "$$\\mathbf{H}=\\hat{\\mathbf{z}}\\,nI$$Uniform inside and nearly zero outside.",
    "kind": "equation",
    "topics": [
@@ -1469,7 +1469,7 @@
   },
   {
    "id": "card-magnetostatics-13",
-   "front": "$\\mathbf{H}$ inside a toroid with $N$ turns?",
+   "front": "What is $\\mathbf{H}$ inside a toroid with $N$ turns?",
    "back": "$$H=\\frac{NI}{2\\pi r}$$Zero outside the windings.",
    "kind": "equation",
    "topics": [
@@ -1478,7 +1478,7 @@
   },
   {
    "id": "card-magnetostatics-14",
-   "front": "$\\mathbf{H}$ inside a solid round wire carrying uniform current?",
+   "front": "What is $\\mathbf{H}$ inside a solid round wire carrying a uniform current?",
    "back": "$$H=\\frac{Ir}{2\\pi a^2}\\qquad(r\\le a)$$",
    "kind": "equation",
    "topics": [
@@ -1487,7 +1487,7 @@
   },
   {
    "id": "card-magnetostatics-15",
-   "front": "Force per unit length between two parallel wires?",
+   "front": "What is the force per unit length between two parallel wires?",
    "back": "$$F'=\\frac{\\mu_0I_1I_2}{2\\pi d}$$Currents in the same direction attract; opposite currents repel.",
    "kind": "equation",
    "topics": [
@@ -1496,7 +1496,7 @@
   },
   {
    "id": "card-magnetostatics-16",
-   "front": "Magnetic flux through a surface?",
+   "front": "How is the magnetic flux through a surface defined?",
    "back": "$$\\Phi=\\int_S\\mathbf{B}\\cdot d\\mathbf{s}$$In webers (Wb).",
    "kind": "equation",
    "topics": [
@@ -1505,7 +1505,7 @@
   },
   {
    "id": "card-magnetostatics-17",
-   "front": "Definition of inductance?",
+   "front": "How is inductance defined?",
    "back": "$$L=\\frac{\\Lambda}{I}=\\frac{N\\Phi}{I}$$",
    "kind": "equation",
    "topics": [
@@ -1514,7 +1514,7 @@
   },
   {
    "id": "card-magnetostatics-18",
-   "front": "Inductance of a long solenoid?",
+   "front": "What is the inductance of a long solenoid?",
    "back": "$$L=\\frac{\\mu N^2A}{\\ell}$$",
    "kind": "equation",
    "topics": [
@@ -1523,7 +1523,7 @@
   },
   {
    "id": "card-magnetostatics-19",
-   "front": "Energy stored in an inductor, and the magnetic energy density?",
+   "front": "What is the energy stored in an inductor, and the magnetic energy density?",
    "back": "$$W_m=\\tfrac12LI^2,\\qquad w_m=\\tfrac12\\mu H^2$$",
    "kind": "equation",
    "topics": [
@@ -1532,7 +1532,7 @@
   },
   {
    "id": "card-magnetostatics-20",
-   "front": "Boundary condition on normal $\\mathbf{B}$?",
+   "front": "What boundary condition does normal $\\mathbf{B}$ satisfy?",
    "back": "$$B_{1n}=B_{2n}$$",
    "kind": "equation",
    "topics": [
@@ -1541,7 +1541,7 @@
   },
   {
    "id": "card-magnetostatics-21",
-   "front": "Boundary condition on tangential $\\mathbf{H}$?",
+   "front": "What boundary condition does tangential $\\mathbf{H}$ satisfy?",
    "back": "$$\\hat{\\mathbf{n}}_2\\times(\\mathbf{H}_1-\\mathbf{H}_2)=\\mathbf{J}_s$$With no surface current, $H_{1t}=H_{2t}$.",
    "kind": "equation",
    "topics": [
@@ -1559,7 +1559,7 @@
   },
   {
    "id": "card-magnetostatics-23",
-   "front": "Diamagnetic, paramagnetic and ferromagnetic?",
+   "front": "How do diamagnetic, paramagnetic and ferromagnetic materials differ?",
    "back": "Diamagnetic: $\\mu_r$ slightly below 1 (copper). Paramagnetic: slightly above 1 (aluminum). Ferromagnetic: $\\mu_r\\gg1$ and nonlinear (iron, nickel).",
    "kind": "concept",
    "topics": [
@@ -1568,7 +1568,7 @@
   },
   {
    "id": "card-magnetostatics-24",
-   "front": "Magnetic vector potential?",
+   "front": "How is the magnetic vector potential $\\mathbf{A}$ defined?",
    "back": "$$\\mathbf{B}=\\nabla\\times\\mathbf{A}$$Possible because $\\nabla\\cdot\\mathbf{B}=0$.",
    "kind": "equation",
    "topics": [
@@ -1577,7 +1577,7 @@
   },
   {
    "id": "card-plane-waves-01",
-   "front": "Helmholtz equation for $\\tilde{\\mathbf{E}}$ in a source-free lossless medium?",
+   "front": "What is the Helmholtz equation for $\\tilde{\\mathbf{E}}$ in a source-free lossless medium?",
    "back": "$$\\nabla^2\\tilde{\\mathbf{E}}+k^2\\tilde{\\mathbf{E}}=0,\\qquad k=\\omega\\sqrt{\\mu\\varepsilon}$$",
    "kind": "equation",
    "topics": [
@@ -1604,7 +1604,7 @@
   },
   {
    "id": "card-plane-waves-04",
-   "front": "$\\tilde{\\mathbf{H}}$ from $\\tilde{\\mathbf{E}}$ for a plane wave?",
+   "front": "How do you get $\\tilde{\\mathbf{H}}$ from $\\tilde{\\mathbf{E}}$ for a plane wave?",
    "back": "$$\\tilde{\\mathbf{H}}=\\frac{1}{\\eta}\\,\\hat{\\mathbf{k}}\\times\\tilde{\\mathbf{E}},\\qquad\\tilde{\\mathbf{E}}=-\\eta\\,\\hat{\\mathbf{k}}\\times\\tilde{\\mathbf{H}}$$",
    "kind": "equation",
    "topics": [
@@ -1613,7 +1613,7 @@
   },
   {
    "id": "card-plane-waves-05",
-   "front": "Phase constant, phase velocity and wavelength in a lossless medium?",
+   "front": "What are the phase constant, phase velocity and wavelength in a lossless medium?",
    "back": "$$\\beta=\\omega\\sqrt{\\mu\\varepsilon},\\quad u_p=\\frac{1}{\\sqrt{\\mu\\varepsilon}}=\\frac{c}{\\sqrt{\\mu_r\\varepsilon_r}},\\quad\\lambda=\\frac{2\\pi}{\\beta}$$",
    "kind": "equation",
    "topics": [
@@ -1622,7 +1622,7 @@
   },
   {
    "id": "card-plane-waves-06",
-   "front": "Intrinsic impedance of a lossless medium?",
+   "front": "What is the intrinsic impedance of a lossless medium?",
    "back": "$$\\eta=\\sqrt{\\frac{\\mu}{\\varepsilon}}=\\eta_0\\sqrt{\\frac{\\mu_r}{\\varepsilon_r}}$$",
    "kind": "equation",
    "topics": [
@@ -1631,7 +1631,7 @@
   },
   {
    "id": "card-plane-waves-07",
-   "front": "Intrinsic impedance of free space?",
+   "front": "What is the intrinsic impedance of free space?",
    "back": "$$\\eta_0=\\sqrt{\\frac{\\mu_0}{\\varepsilon_0}}\\approx120\\pi\\approx377\\ \\Omega$$",
    "kind": "equation",
    "topics": [
@@ -1640,7 +1640,7 @@
   },
   {
    "id": "card-plane-waves-08",
-   "front": "Propagation constant of a lossy medium?",
+   "front": "What is the propagation constant of a lossy medium?",
    "back": "$$\\gamma=\\alpha+j\\beta=j\\omega\\sqrt{\\mu\\varepsilon_c},\\qquad\\varepsilon_c=\\varepsilon-j\\frac{\\sigma}{\\omega}$$",
    "kind": "equation",
    "topics": [
@@ -1649,7 +1649,7 @@
   },
   {
    "id": "card-plane-waves-09",
-   "front": "Exact $\\alpha$ and $\\beta$ in a lossy medium?",
+   "front": "What are the exact $\\alpha$ and $\\beta$ in a lossy medium?",
    "back": "$$\\alpha=\\omega\\sqrt{\\frac{\\mu\\varepsilon}{2}\\left[\\sqrt{1+\\left(\\frac{\\sigma}{\\omega\\varepsilon}\\right)^2}-1\\right]}$$$$\\beta=\\omega\\sqrt{\\frac{\\mu\\varepsilon}{2}\\left[\\sqrt{1+\\left(\\frac{\\sigma}{\\omega\\varepsilon}\\right)^2}+1\\right]}$$",
    "kind": "equation",
    "topics": [
@@ -1658,7 +1658,7 @@
   },
   {
    "id": "card-plane-waves-10",
-   "front": "Intrinsic impedance of a lossy medium?",
+   "front": "What is the intrinsic impedance of a lossy medium?",
    "back": "$$\\eta_c=\\sqrt{\\frac{j\\omega\\mu}{\\sigma+j\\omega\\varepsilon}}=|\\eta_c|e^{j\\theta_\\eta}$$$\\mathbf{H}$ lags $\\mathbf{E}$ by $\\theta_\\eta$.",
    "kind": "equation",
    "topics": [
@@ -1667,7 +1667,7 @@
   },
   {
    "id": "card-plane-waves-11",
-   "front": "Low-loss dielectric approximations ($\\sigma/\\omega\\varepsilon\\ll1$)?",
+   "front": "What are the low-loss dielectric approximations ($\\sigma/\\omega\\varepsilon\\ll1$)?",
    "back": "$$\\alpha\\approx\\frac{\\sigma}{2}\\sqrt{\\frac{\\mu}{\\varepsilon}},\\quad\\beta\\approx\\omega\\sqrt{\\mu\\varepsilon},\\quad\\eta_c\\approx\\sqrt{\\frac{\\mu}{\\varepsilon}}$$",
    "kind": "equation",
    "topics": [
@@ -1676,7 +1676,7 @@
   },
   {
    "id": "card-plane-waves-12",
-   "front": "Good-conductor approximations ($\\sigma/\\omega\\varepsilon\\gg1$)?",
+   "front": "What are the good-conductor approximations ($\\sigma/\\omega\\varepsilon\\gg1$)?",
    "back": "$$\\alpha=\\beta\\approx\\sqrt{\\pi f\\mu\\sigma},\\qquad\\eta_c\\approx(1+j)\\frac{\\alpha}{\\sigma}$$",
    "kind": "equation",
    "topics": [
@@ -1685,7 +1685,7 @@
   },
   {
    "id": "card-plane-waves-13",
-   "front": "Skin depth?",
+   "front": "What is the skin depth, and what is it in a good conductor?",
    "back": "$$\\delta_s=\\frac{1}{\\alpha}\\ \\xrightarrow{\\text{good conductor}}\\ \\frac{1}{\\sqrt{\\pi f\\mu\\sigma}}$$The depth where the field falls to $1/e$ (about 37%) of its surface value.",
    "kind": "equation",
    "topics": [
@@ -1694,7 +1694,7 @@
   },
   {
    "id": "card-plane-waves-14",
-   "front": "Skin depth of copper at 60 Hz, 1 MHz and 10 GHz?",
+   "front": "What is the skin depth of copper at 60 Hz, 1 MHz and 10 GHz?",
    "back": "About 8.53 mm, 66.1 µm and 0.661 µm. It scales as $1/\\sqrt{f}$.",
    "kind": "concept",
    "topics": [
@@ -1703,7 +1703,7 @@
   },
   {
    "id": "card-plane-waves-15",
-   "front": "Phase angle of $\\eta_c$ in a good conductor?",
+   "front": "What is the phase angle of $\\eta_c$ in a good conductor?",
    "back": "$45^\\circ$: $\\mathbf{H}$ lags $\\mathbf{E}$ by an eighth of a cycle. In a lossless medium the angle is $0$.",
    "kind": "concept",
    "topics": [
@@ -1712,7 +1712,7 @@
   },
   {
    "id": "card-plane-waves-16",
-   "front": "Poynting vector?",
+   "front": "What is the Poynting vector, and its time average?",
    "back": "$$\\mathbf{S}=\\mathbf{E}\\times\\mathbf{H}\\ \\ (\\mathrm{W/m^2}),\\qquad\\mathbf{S}_{\\mathrm{av}}=\\tfrac12\\mathrm{Re}\\{\\tilde{\\mathbf{E}}\\times\\tilde{\\mathbf{H}}^*\\}$$",
    "kind": "equation",
    "topics": [
@@ -1721,7 +1721,7 @@
   },
   {
    "id": "card-plane-waves-17",
-   "front": "Average power density of a plane wave in a lossless medium?",
+   "front": "What is the average power density of a plane wave in a lossless medium?",
    "back": "$$S_{\\mathrm{av}}=\\frac{|E_0|^2}{2\\eta}$$",
    "kind": "equation",
    "topics": [
@@ -1730,7 +1730,7 @@
   },
   {
    "id": "card-plane-waves-18",
-   "front": "Average power density in a lossy medium?",
+   "front": "What is the average power density of a plane wave in a lossy medium?",
    "back": "$$S_{\\mathrm{av}}(z)=\\frac{|E_0|^2}{2|\\eta_c|}e^{-2\\alpha z}\\cos\\theta_\\eta$$Power decays twice as fast (in nepers) as the field.",
    "kind": "equation",
    "topics": [
@@ -1739,7 +1739,7 @@
   },
   {
    "id": "card-plane-waves-19",
-   "front": "Attenuation in decibels?",
+   "front": "How do you express attenuation in decibels?",
    "back": "$$A=20\\log_{10}e^{\\alpha z}=8.686\\,\\alpha z\\ \\ \\mathrm{dB}$$So 1 Np = 8.686 dB.",
    "kind": "equation",
    "topics": [
@@ -1757,7 +1757,7 @@
   },
   {
    "id": "card-plane-waves-21",
-   "front": "Surface resistance of a good conductor?",
+   "front": "What is the surface resistance of a good conductor?",
    "back": "$$R_s=\\frac{1}{\\sigma\\delta_s}=\\sqrt{\\frac{\\pi f\\mu}{\\sigma}}\\ \\ \\Omega$$It equals the real part of $\\eta_c$, and it is the AC resistance of a skin-depth-thick sheet.",
    "kind": "equation",
    "topics": [
@@ -1784,7 +1784,7 @@
   },
   {
    "id": "card-polarization-02",
-   "front": "General phasor for a wave toward $+z$ with both transverse components?",
+   "front": "What is the general phasor of a wave toward $+z$ with both $x$ and $y$ components?",
    "back": "$$\\tilde{\\mathbf{E}}=(\\hat{\\mathbf{x}}a_x+\\hat{\\mathbf{y}}a_ye^{j\\delta})e^{-jkz}$$$a_x,a_y\\ge0$; $\\delta$ is the phase of the $y$ component relative to $x$.",
    "kind": "equation",
    "topics": [
@@ -1802,7 +1802,7 @@
   },
   {
    "id": "card-polarization-04",
-   "front": "Angle of a linearly polarized field from the $x$ axis?",
+   "front": "At what angle from the $x$ axis does a linearly polarized field point?",
    "back": "$$\\psi_0=\\tan^{-1}\\frac{a_y}{a_x}$$For $\\delta=180^\\circ$ the line has angle $-\\psi_0$.",
    "kind": "equation",
    "topics": [
@@ -1820,7 +1820,7 @@
   },
   {
    "id": "card-polarization-06",
-   "front": "Left- or right-handed: how to tell (wave toward $+z$)?",
+   "front": "How do you tell whether a wave toward $+z$ is left- or right-handed?",
    "back": "$0<\\delta<180^\\circ$: left-handed. $-180^\\circ<\\delta<0$: right-handed. Point the thumb along the direction of travel; the fingers of that hand curl the way $\\mathbf{E}$ turns.",
    "kind": "concept",
    "topics": [
@@ -1838,7 +1838,7 @@
   },
   {
    "id": "card-polarization-08",
-   "front": "Rotation angle $\\gamma$ of the polarization ellipse?",
+   "front": "How do you find the rotation angle $\\gamma$ of the polarization ellipse?",
    "back": "$$\\tan2\\gamma=\\tan2\\psi_0\\cos\\delta$$$\\gamma>0$ when $\\cos\\delta>0$, $\\gamma<0$ when $\\cos\\delta<0$.",
    "kind": "equation",
    "topics": [
@@ -1847,7 +1847,7 @@
   },
   {
    "id": "card-polarization-09",
-   "front": "Ellipticity angle $\\chi$?",
+   "front": "How do you find the ellipticity angle $\\chi$ of the polarization ellipse?",
    "back": "$$\\sin2\\chi=\\sin2\\psi_0\\sin\\delta,\\qquad-45^\\circ\\le\\chi\\le45^\\circ$$$\\chi>0$ is left-handed, $\\chi<0$ right-handed.",
    "kind": "equation",
    "topics": [
@@ -1856,7 +1856,7 @@
   },
   {
    "id": "card-polarization-10",
-   "front": "Axial ratio of the polarization ellipse?",
+   "front": "What is the axial ratio of the polarization ellipse?",
    "back": "$$R=\\frac{a_\\xi}{a_\\eta}=\\frac{1}{|\\tan\\chi|}$$$R=1$ for circular, $R=\\infty$ for linear.",
    "kind": "equation",
    "topics": [
@@ -1865,7 +1865,7 @@
   },
   {
    "id": "card-polarization-11",
-   "front": "Time-domain fields for LHC and RHC waves toward $+z$ with amplitude $a$?",
+   "front": "What are the time-domain fields of LHC and RHC waves toward $+z$ with amplitude $a$?",
    "back": "$$\\text{LHC: }\\hat{\\mathbf{x}}a\\cos(\\omega t-kz)-\\hat{\\mathbf{y}}a\\sin(\\omega t-kz)$$$$\\text{RHC: }\\hat{\\mathbf{x}}a\\cos(\\omega t-kz)+\\hat{\\mathbf{y}}a\\sin(\\omega t-kz)$$",
    "kind": "equation",
    "topics": [
@@ -1874,7 +1874,7 @@
   },
   {
    "id": "card-polarization-12",
-   "front": "Phasor forms of LHC and RHC waves toward $+z$?",
+   "front": "What are the phasor forms of LHC and RHC waves toward $+z$?",
    "back": "$$\\text{LHC: }a(\\hat{\\mathbf{x}}+j\\hat{\\mathbf{y}})e^{-jkz},\\qquad\\text{RHC: }a(\\hat{\\mathbf{x}}-j\\hat{\\mathbf{y}})e^{-jkz}$$",
    "kind": "equation",
    "topics": [
@@ -1910,7 +1910,7 @@
   },
   {
    "id": "card-boundaries-01",
-   "front": "Reflection coefficient at normal incidence?",
+   "front": "What is the reflection coefficient $\\Gamma$ at normal incidence?",
    "back": "$$\\Gamma=\\frac{E^r_0}{E^i_0}=\\frac{\\eta_2-\\eta_1}{\\eta_2+\\eta_1}$$",
    "kind": "equation",
    "topics": [
@@ -1919,7 +1919,7 @@
   },
   {
    "id": "card-boundaries-02",
-   "front": "Transmission coefficient at normal incidence?",
+   "front": "What is the transmission coefficient $\\tau$ at normal incidence?",
    "back": "$$\\tau=\\frac{E^t_0}{E^i_0}=\\frac{2\\eta_2}{\\eta_2+\\eta_1}=1+\\Gamma$$",
    "kind": "equation",
    "topics": [
@@ -1928,7 +1928,7 @@
   },
   {
    "id": "card-boundaries-03",
-   "front": "$\\Gamma$ for nonmagnetic media in terms of refractive index?",
+   "front": "What is $\\Gamma$ between nonmagnetic media in terms of refractive index?",
    "back": "$$\\Gamma=\\frac{n_1-n_2}{n_1+n_2},\\qquad n=\\sqrt{\\varepsilon_r}$$",
    "kind": "equation",
    "topics": [
@@ -1946,7 +1946,7 @@
   },
   {
    "id": "card-boundaries-05",
-   "front": "Reflected and transmitted power fractions at normal incidence?",
+   "front": "What fractions of the power are reflected and transmitted at normal incidence?",
    "back": "$$R=|\\Gamma|^2,\\qquad T=|\\tau|^2\\frac{\\eta_1}{\\eta_2}=1-R$$For lossless media.",
    "kind": "equation",
    "topics": [
@@ -1955,7 +1955,7 @@
   },
   {
    "id": "card-boundaries-06",
-   "front": "Field in medium 1 in front of a perfect conductor?",
+   "front": "What is the field in medium 1 in front of a perfect conductor?",
    "back": "$$\\tilde E_1=E^i_0\\left(e^{-jk_1z}-e^{jk_1z}\\right)=-2jE^i_0\\sin k_1z$$A pure standing wave with nulls every $\\lambda_1/2$, starting at the conductor.",
    "kind": "equation",
    "topics": [
@@ -1964,7 +1964,7 @@
   },
   {
    "id": "card-boundaries-07",
-   "front": "Standing-wave ratio in medium 1?",
+   "front": "What is the standing-wave ratio in medium 1?",
    "back": "$$S=\\frac{|\\tilde E_1|_{\\max}}{|\\tilde E_1|_{\\min}}=\\frac{1+|\\Gamma|}{1-|\\Gamma|}$$",
    "kind": "equation",
    "topics": [
@@ -1982,7 +1982,7 @@
   },
   {
    "id": "card-boundaries-09",
-   "front": "Snell's law of reflection and refraction?",
+   "front": "What do Snell's laws of reflection and refraction say?",
    "back": "$$\\theta_r=\\theta_i,\\qquad n_1\\sin\\theta_i=n_2\\sin\\theta_t$$",
    "kind": "equation",
    "topics": [
@@ -1991,7 +1991,7 @@
   },
   {
    "id": "card-boundaries-10",
-   "front": "Critical angle?",
+   "front": "What is the critical angle, and when does it exist?",
    "back": "$$\\theta_c=\\sin^{-1}\\frac{n_2}{n_1}$$Exists only going from a denser to a less dense medium ($n_1>n_2$). Beyond it, all power reflects.",
    "kind": "equation",
    "topics": [
@@ -2009,7 +2009,7 @@
   },
   {
    "id": "card-boundaries-12",
-   "front": "Numerical aperture and acceptance angle of an optical fibre?",
+   "front": "What are the numerical aperture and acceptance angle of an optical fibre?",
    "back": "$$\\sin\\theta_a=\\frac{1}{n_0}\\sqrt{n_f^2-n_c^2}$$$n_f$: core, $n_c$: cladding.",
    "kind": "equation",
    "topics": [
@@ -2018,7 +2018,7 @@
   },
   {
    "id": "card-boundaries-13",
-   "front": "Plane of incidence?",
+   "front": "What is the plane of incidence?",
    "back": "The plane containing the normal to the boundary and the direction of the incident wave.",
    "kind": "concept",
    "topics": [
@@ -2027,7 +2027,7 @@
   },
   {
    "id": "card-boundaries-14",
-   "front": "Perpendicular (TE) and parallel (TM) polarization?",
+   "front": "What are perpendicular (TE) and parallel (TM) polarization?",
    "back": "Perpendicular, or TE: $\\mathbf{E}$ is normal to the plane of incidence. Parallel, or TM: $\\mathbf{E}$ lies in the plane of incidence. Any wave is a sum of the two.",
    "kind": "concept",
    "topics": [
@@ -2036,7 +2036,7 @@
   },
   {
    "id": "card-boundaries-15",
-   "front": "Reflection coefficient, perpendicular polarization?",
+   "front": "What is the reflection coefficient for perpendicular polarization?",
    "back": "$$\\Gamma_\\perp=\\frac{\\eta_2\\cos\\theta_i-\\eta_1\\cos\\theta_t}{\\eta_2\\cos\\theta_i+\\eta_1\\cos\\theta_t},\\qquad\\tau_\\perp=1+\\Gamma_\\perp$$",
    "kind": "equation",
    "topics": [
@@ -2045,7 +2045,7 @@
   },
   {
    "id": "card-boundaries-16",
-   "front": "Reflection coefficient, parallel polarization?",
+   "front": "What is the reflection coefficient for parallel polarization?",
    "back": "$$\\Gamma_\\parallel=\\frac{\\eta_2\\cos\\theta_t-\\eta_1\\cos\\theta_i}{\\eta_2\\cos\\theta_t+\\eta_1\\cos\\theta_i}$$$$\\tau_\\parallel=(1+\\Gamma_\\parallel)\\frac{\\cos\\theta_i}{\\cos\\theta_t}$$",
    "kind": "equation",
    "topics": [
@@ -2054,7 +2054,7 @@
   },
   {
    "id": "card-boundaries-17",
-   "front": "Brewster angle for nonmagnetic media?",
+   "front": "What is the Brewster angle between nonmagnetic media?",
    "back": "$$\\theta_B=\\tan^{-1}\\frac{n_2}{n_1}=\\tan^{-1}\\sqrt{\\frac{\\varepsilon_2}{\\varepsilon_1}}$$$\\Gamma_\\parallel=0$ there. Nonmagnetic media have no Brewster angle for perpendicular polarization.",
    "kind": "equation",
    "topics": [
@@ -2081,7 +2081,7 @@
   },
   {
    "id": "card-boundaries-20",
-   "front": "Reflectivity and transmissivity at oblique incidence?",
+   "front": "What are the reflectivity and transmissivity at oblique incidence?",
    "back": "$$R=|\\Gamma|^2,\\qquad T=|\\tau|^2\\frac{\\eta_1\\cos\\theta_t}{\\eta_2\\cos\\theta_i},\\qquad R+T=1$$The cosines account for the change in beam cross-section.",
    "kind": "equation",
    "topics": [
@@ -2090,7 +2090,7 @@
   },
   {
    "id": "card-time-varying-01",
-   "front": "Faraday's law, integral form?",
+   "front": "What is Faraday's law in integral form?",
    "back": "$$V_{\\mathrm{emf}}=\\oint_C\\mathbf{E}\\cdot d\\mathbf{l}=-\\frac{d\\Phi}{dt}=-\\frac{d}{dt}\\int_S\\mathbf{B}\\cdot d\\mathbf{s}$$",
    "kind": "equation",
    "topics": [
@@ -2099,7 +2099,7 @@
   },
   {
    "id": "card-time-varying-02",
-   "front": "Faraday's law, differential form?",
+   "front": "What is Faraday's law in differential form?",
    "back": "$$\\nabla\\times\\mathbf{E}=-\\frac{\\partial\\mathbf{B}}{\\partial t}$$",
    "kind": "equation",
    "topics": [
@@ -2108,7 +2108,7 @@
   },
   {
    "id": "card-time-varying-03",
-   "front": "EMF of a coil with $N$ turns?",
+   "front": "What EMF is induced in a coil with $N$ turns?",
    "back": "$$V_{\\mathrm{emf}}=-N\\frac{d\\Phi}{dt}$$",
    "kind": "equation",
    "topics": [
@@ -2126,7 +2126,7 @@
   },
   {
    "id": "card-time-varying-05",
-   "front": "Three ways to change the flux through a loop?",
+   "front": "In what ways can the magnetic flux through a loop change?",
    "back": "Change $\\mathbf{B}$ in time (transformer EMF), move or deform the loop in a static $\\mathbf{B}$ (motional EMF), or both.",
    "kind": "concept",
    "topics": [
@@ -2135,7 +2135,7 @@
   },
   {
    "id": "card-time-varying-06",
-   "front": "Motional EMF of a conductor moving through $\\mathbf{B}$?",
+   "front": "What is the motional EMF of a conductor moving through $\\mathbf{B}$?",
    "back": "$$V_{\\mathrm{emf}}=\\oint(\\mathbf{u}\\times\\mathbf{B})\\cdot d\\mathbf{l}$$For a bar of length $\\ell$ moving at $u$ across $B$: $V=uB\\ell$.",
    "kind": "equation",
    "topics": [
@@ -2144,7 +2144,7 @@
   },
   {
    "id": "card-time-varying-07",
-   "front": "Peak EMF of a loop spinning at $\\omega$ in a uniform field?",
+   "front": "What is the peak EMF of a coil spinning at $\\omega$ in a uniform field?",
    "back": "$$V_{\\mathrm{peak}}=NBA\\omega$$",
    "kind": "equation",
    "topics": [
@@ -2153,7 +2153,7 @@
   },
   {
    "id": "card-time-varying-08",
-   "front": "Ideal transformer voltage and current ratios?",
+   "front": "What are the voltage and current ratios of an ideal transformer?",
    "back": "$$\\frac{V_1}{V_2}=\\frac{N_1}{N_2},\\qquad\\frac{I_1}{I_2}=\\frac{N_2}{N_1}$$",
    "kind": "equation",
    "topics": [
@@ -2162,7 +2162,7 @@
   },
   {
    "id": "card-time-varying-09",
-   "front": "Displacement current density?",
+   "front": "What is the displacement current density?",
    "back": "$$\\mathbf{J}_d=\\frac{\\partial\\mathbf{D}}{\\partial t}\\ \\xrightarrow{\\text{phasor}}\\ j\\omega\\varepsilon\\mathbf{E}$$",
    "kind": "equation",
    "topics": [
@@ -2171,7 +2171,7 @@
   },
   {
    "id": "card-time-varying-10",
-   "front": "Ampère's law with Maxwell's correction?",
+   "front": "What is Ampère's law with Maxwell's correction?",
    "back": "$$\\nabla\\times\\mathbf{H}=\\mathbf{J}+\\frac{\\partial\\mathbf{D}}{\\partial t}$$",
    "kind": "equation",
    "topics": [
@@ -2189,7 +2189,7 @@
   },
   {
    "id": "card-time-varying-12",
-   "front": "Ratio of conduction to displacement current in a material?",
+   "front": "What is the ratio of conduction current to displacement current in a material?",
    "back": "$$\\frac{|J_c|}{|J_d|}=\\frac{\\sigma}{\\omega\\varepsilon}$$Much greater than 1: good conductor. Much less than 1: good dielectric.",
    "kind": "equation",
    "topics": [
@@ -2198,7 +2198,7 @@
   },
   {
    "id": "card-time-varying-13",
-   "front": "Charge relaxation time?",
+   "front": "What is the charge relaxation time?",
    "back": "$$\\tau_r=\\frac{\\varepsilon}{\\sigma}$$Excess charge inside a conductor decays as $e^{-t/\\tau_r}$. Copper: about $10^{-19}$ s.",
    "kind": "equation",
    "topics": [
@@ -2207,7 +2207,7 @@
   },
   {
    "id": "card-time-varying-14",
-   "front": "Maxwell's equations in differential form?",
+   "front": "What are Maxwell's equations in differential form?",
    "back": "$$\\nabla\\cdot\\mathbf{D}=\\rho_v,\\quad\\nabla\\times\\mathbf{E}=-\\frac{\\partial\\mathbf{B}}{\\partial t},\\quad\\nabla\\cdot\\mathbf{B}=0,\\quad\\nabla\\times\\mathbf{H}=\\mathbf{J}+\\frac{\\partial\\mathbf{D}}{\\partial t}$$",
    "kind": "equation",
    "topics": [
@@ -2216,7 +2216,7 @@
   },
   {
    "id": "card-time-varying-15",
-   "front": "Maxwell's curl equations in phasor form?",
+   "front": "What are Maxwell's curl equations in phasor form?",
    "back": "$$\\nabla\\times\\tilde{\\mathbf{E}}=-j\\omega\\mu\\tilde{\\mathbf{H}},\\qquad\\nabla\\times\\tilde{\\mathbf{H}}=(\\sigma+j\\omega\\varepsilon)\\tilde{\\mathbf{E}}$$",
    "kind": "equation",
    "topics": [
@@ -2234,7 +2234,7 @@
   },
   {
    "id": "card-time-varying-17",
-   "front": "Complex permittivity of a lossy material?",
+   "front": "What is the complex permittivity of a lossy material?",
    "back": "$$\\varepsilon_c=\\varepsilon-j\\frac{\\sigma}{\\omega}$$It folds conduction into the displacement term.",
    "kind": "equation",
    "topics": [
@@ -2261,7 +2261,7 @@
   },
   {
    "id": "card-tline-03",
-   "front": "Write $\\gamma$ in terms of $R',L',G',C'$.",
+   "front": "How is $\\gamma$ written in terms of $R'$, $L'$, $G'$ and $C'$?",
    "back": "$$\\gamma=\\alpha+j\\beta=\\sqrt{(R'+j\\omega L')(G'+j\\omega C')}$$",
    "kind": "equation",
    "topics": [
@@ -2270,7 +2270,7 @@
   },
   {
    "id": "card-tline-04",
-   "front": "Write $Z_0$ in terms of $R',L',G',C'$.",
+   "front": "How is $Z_0$ written in terms of $R'$, $L'$, $G'$ and $C'$?",
    "back": "$$Z_0=\\sqrt{\\frac{R'+j\\omega L'}{G'+j\\omega C'}}$$Lossless: $Z_0=\\sqrt{\\dfrac{L'}{C'}}$",
    "kind": "equation",
    "topics": [
@@ -2279,7 +2279,7 @@
   },
   {
    "id": "card-tline-05",
-   "front": "Lossless line: $\\beta$ and $u_p$?",
+   "front": "What are $\\beta$ and $u_p$ on a lossless line?",
    "back": "$$\\beta=\\omega\\sqrt{L'C'},\\qquad u_p=\\frac{1}{\\sqrt{L'C'}}=\\frac{\\omega}{\\beta}$$",
    "kind": "equation",
    "topics": [
@@ -2297,7 +2297,7 @@
   },
   {
    "id": "card-tline-07",
-   "front": "Phase velocity in a non-magnetic dielectric with $\\varepsilon_r$?",
+   "front": "What is the phase velocity on a line filled with a non-magnetic dielectric of permittivity $\\varepsilon_r$?",
    "back": "$$u_p=\\frac{c}{\\sqrt{\\varepsilon_r}}$$",
    "kind": "equation",
    "topics": [
@@ -2306,7 +2306,7 @@
   },
   {
    "id": "card-tline-08",
-   "front": "General phasor voltage on a lossless line?",
+   "front": "What is the general phasor voltage on a lossless line?",
    "back": "$$V(z)=V_0^+e^{-j\\beta z}+V_0^-e^{j\\beta z}$$",
    "kind": "equation",
    "topics": [
@@ -2315,7 +2315,7 @@
   },
   {
    "id": "card-tline-09",
-   "front": "General phasor current on a lossless line?",
+   "front": "What is the general phasor current on a lossless line?",
    "back": "$$I(z)=\\frac{V_0^+}{Z_0}e^{-j\\beta z}-\\frac{V_0^-}{Z_0}e^{j\\beta z}$$Note the minus sign on the reflected term.",
    "kind": "equation",
    "topics": [
@@ -2324,7 +2324,7 @@
   },
   {
    "id": "card-reflection-01",
-   "front": "$\\Gamma_L$ in terms of $Z_L$ and $Z_0$?",
+   "front": "How do you find $\\Gamma_L$ from $Z_L$ and $Z_0$?",
    "back": "$$\\Gamma_L=\\frac{Z_L-Z_0}{Z_L+Z_0}=\\frac{z_L-1}{z_L+1}$$",
    "kind": "equation",
    "topics": [
@@ -2333,7 +2333,7 @@
   },
   {
    "id": "card-reflection-02",
-   "front": "$\\Gamma_L$ for a matched load, a short, and an open?",
+   "front": "What is $\\Gamma_L$ for a matched load, a short and an open?",
    "back": "Matched: $0$. Short: $-1$. Open: $+1$.",
    "kind": "concept",
    "topics": [
@@ -2342,7 +2342,7 @@
   },
   {
    "id": "card-reflection-03",
-   "front": "A purely reactive load gives what $|\\Gamma_L|$ and VSWR?",
+   "front": "What $|\\Gamma_L|$ and VSWR does a purely reactive load give?",
    "back": "$|\\Gamma_L|=1$ and $\\mathrm{VSWR}=\\infty$. All power reflects.",
    "kind": "concept",
    "topics": [
@@ -2351,7 +2351,7 @@
   },
   {
    "id": "card-reflection-04",
-   "front": "VSWR in terms of $|\\Gamma|$?",
+   "front": "How do you find the VSWR from $|\\Gamma|$?",
    "back": "$$S=\\frac{1+|\\Gamma|}{1-|\\Gamma|}$$",
    "kind": "equation",
    "topics": [
@@ -2360,7 +2360,7 @@
   },
   {
    "id": "card-reflection-05",
-   "front": "$|\\Gamma|$ in terms of VSWR?",
+   "front": "How do you find $|\\Gamma|$ from the VSWR?",
    "back": "$$|\\Gamma|=\\frac{S-1}{S+1}$$",
    "kind": "equation",
    "topics": [
@@ -2387,7 +2387,7 @@
   },
   {
    "id": "card-reflection-08",
-   "front": "Line impedance at a voltage maximum and at a voltage minimum?",
+   "front": "What is the line impedance at a voltage maximum and at a voltage minimum?",
    "back": "At $V_{\\mathrm{max}}$: $Z_0S$ (real). At $V_{\\mathrm{min}}$: $\\dfrac{Z_0}{S}$ (real).",
    "kind": "concept",
    "topics": [
@@ -2396,7 +2396,7 @@
   },
   {
    "id": "card-reflection-09",
-   "front": "Transmission coefficient $\\tau$?",
+   "front": "What is the transmission coefficient $\\tau$ at the load?",
    "back": "$\\tau=1+\\Gamma_L$, so $V_L=\\tau V_0^+$.",
    "kind": "equation",
    "topics": [
@@ -2405,7 +2405,7 @@
   },
   {
    "id": "card-tline-10",
-   "front": "Input impedance of a lossless line of length $\\ell$?",
+   "front": "What is the input impedance of a lossless line of length $\\ell$?",
    "back": "$$Z_{\\mathrm{in}}=Z_0\\,\\frac{Z_L+jZ_0\\tan\\beta\\ell}{Z_0+jZ_L\\tan\\beta\\ell}$$",
    "kind": "equation",
    "topics": [
@@ -2414,7 +2414,7 @@
   },
   {
    "id": "card-reflection-10",
-   "front": "$\\Gamma$ at distance $d$ from the load?",
+   "front": "What is $\\Gamma$ at distance $d$ from the load?",
    "back": "$$\\Gamma(d)=\\Gamma_Le^{-j2\\beta d}$$",
    "kind": "equation",
    "topics": [
@@ -2423,7 +2423,7 @@
   },
   {
    "id": "card-tline-11",
-   "front": "Input impedance of a shorted stub?",
+   "front": "What is the input impedance of a shorted stub of length $\\ell$?",
    "back": "$$Z_{\\mathrm{in}}=jZ_0\\tan\\beta\\ell$$",
    "kind": "equation",
    "topics": [
@@ -2432,7 +2432,7 @@
   },
   {
    "id": "card-tline-12",
-   "front": "Input impedance of an open stub?",
+   "front": "What is the input impedance of an open stub of length $\\ell$?",
    "back": "$$Z_{\\mathrm{in}}=-jZ_0\\cot\\beta\\ell$$",
    "kind": "equation",
    "topics": [
@@ -2459,7 +2459,7 @@
   },
   {
    "id": "card-tline-15",
-   "front": "A capacitor at the end of a $\\lambda/4$ line looks like…?",
+   "front": "What does a capacitor at the end of a $\\lambda/4$ line look like from the input?",
    "back": "An inductor.",
    "kind": "concept",
    "topics": [
@@ -2468,7 +2468,7 @@
   },
   {
    "id": "card-matching-01",
-   "front": "Quarter-wave transformer impedance to match $R_L$ to $Z_0$?",
+   "front": "What impedance must a quarter-wave transformer have to match $R_L$ to $Z_0$?",
    "back": "$$Z_1=\\sqrt{Z_0R_L}$$",
    "kind": "equation",
    "topics": [
@@ -2486,7 +2486,7 @@
   },
   {
    "id": "card-tline-16",
-   "front": "Time-average power delivered to the load on a lossless line?",
+   "front": "What time-average power reaches the load on a lossless line?",
    "back": "$$P_{\\mathrm{av}}=\\frac{|V_0^+|^2}{2Z_0}\\left(1-|\\Gamma_L|^2\\right)$$",
    "kind": "equation",
    "topics": [
@@ -2495,7 +2495,7 @@
   },
   {
    "id": "card-tline-17",
-   "front": "If $Z_s=Z_0$, what is $|V_0^+|$?",
+   "front": "If the source impedance $Z_s$ equals $Z_0$, what is $|V_0^+|$?",
    "back": "$\\dfrac{V_s}{2}$, whatever the load.",
    "kind": "concept",
    "topics": [
@@ -2558,7 +2558,7 @@
   },
   {
    "id": "card-matching-04",
-   "front": "Shorted stub admittance?",
+   "front": "What is the normalized admittance of a shorted stub of length $\\ell$?",
    "back": "$$y=-j\\cot\\beta\\ell$$",
    "kind": "equation",
    "topics": [
@@ -2567,7 +2567,7 @@
   },
   {
    "id": "card-matching-05",
-   "front": "Open stub admittance?",
+   "front": "What is the normalized admittance of an open stub of length $\\ell$?",
    "back": "$$y=+j\\tan\\beta\\ell$$",
    "kind": "equation",
    "topics": [
@@ -2585,7 +2585,7 @@
   },
   {
    "id": "card-transients-01",
-   "front": "One-way transit time on a line?",
+   "front": "What is the one-way transit time on a line?",
    "back": "$$T=\\frac{\\ell}{u_p}$$",
    "kind": "equation",
    "topics": [
@@ -2594,7 +2594,7 @@
   },
   {
    "id": "card-transients-02",
-   "front": "First wave launched when a step source switches on?",
+   "front": "What is the first voltage wave launched when a step source switches on?",
    "back": "$$V_1^+=V_s\\,\\frac{Z_0}{R_s+Z_0}$$",
    "kind": "equation",
    "topics": [
@@ -2603,7 +2603,7 @@
   },
   {
    "id": "card-transients-03",
-   "front": "$\\Gamma_s$ for a source with internal resistance $R_s$?",
+   "front": "What is the source reflection coefficient $\\Gamma_s$ for internal resistance $R_s$?",
    "back": "$$\\Gamma_s=\\frac{R_s-Z_0}{R_s+Z_0}$$",
    "kind": "equation",
    "topics": [
@@ -2612,7 +2612,7 @@
   },
   {
    "id": "card-transients-04",
-   "front": "Steady-state voltage after all reflections die out?",
+   "front": "What is the steady-state voltage after all the reflections die out?",
    "back": "The DC voltage divider:$$V_\\infty=V_s\\,\\frac{R_L}{R_s+R_L}$$",
    "kind": "concept",
    "topics": [
@@ -2657,7 +2657,7 @@
   },
   {
    "id": "card-trig-01",
-   "front": "SOH CAH TOA?",
+   "front": "What do sine, cosine and tangent equal in a right triangle (SOH CAH TOA)?",
    "back": "$$\\sin\\theta=\\frac{\\text{opposite}}{\\text{hypotenuse}},\\quad\\cos\\theta=\\frac{\\text{adjacent}}{\\text{hypotenuse}},\\quad\\tan\\theta=\\frac{\\text{opposite}}{\\text{adjacent}}$$For an acute angle $\\theta$ in a right triangle.",
    "kind": "equation",
    "topics": [
@@ -2666,7 +2666,7 @@
   },
   {
    "id": "card-trig-02",
-   "front": "Degrees to radians and back?",
+   "front": "How do you convert between degrees and radians?",
    "back": "$$\\theta_{\\text{rad}}=\\theta_{\\deg}\\cdot\\frac{\\pi}{180},\\qquad\\theta_{\\deg}=\\theta_{\\text{rad}}\\cdot\\frac{180}{\\pi}$$$1\\ \\text{rad}\\approx57.3^\\circ$. Calculators and code expect radians for $\\sin$ and $\\cos$.",
    "kind": "equation",
    "topics": [
@@ -2684,7 +2684,7 @@
   },
   {
    "id": "card-trig-04",
-   "front": "Values at $0$, $30^\\circ$, $45^\\circ$, $60^\\circ$, $90^\\circ$?",
+   "front": "What are $\\sin$ and $\\cos$ at $0$, $30^\\circ$, $45^\\circ$, $60^\\circ$ and $90^\\circ$?",
    "back": "$$\\sin:\\ 0,\\ \\tfrac12,\\ \\tfrac{\\sqrt2}{2},\\ \\tfrac{\\sqrt3}{2},\\ 1$$$$\\cos:\\ 1,\\ \\tfrac{\\sqrt3}{2},\\ \\tfrac{\\sqrt2}{2},\\ \\tfrac12,\\ 0$$Sine counts up as $\\sqrt{0},\\sqrt1,\\sqrt2,\\sqrt3,\\sqrt4$ over 2; cosine counts down.",
    "kind": "equation",
    "topics": [
@@ -2702,7 +2702,7 @@
   },
   {
    "id": "card-trig-06",
-   "front": "Pythagorean identities?",
+   "front": "What are the Pythagorean identities?",
    "back": "$$\\sin^2\\theta+\\cos^2\\theta=1,\\qquad1+\\tan^2\\theta=\\sec^2\\theta$$",
    "kind": "equation",
    "topics": [
@@ -2711,7 +2711,7 @@
   },
   {
    "id": "card-trig-07",
-   "front": "Even and odd symmetry?",
+   "front": "Which of $\\sin$, $\\cos$ and $\\tan$ are even, and which are odd?",
    "back": "$$\\cos(-\\theta)=\\cos\\theta,\\qquad\\sin(-\\theta)=-\\sin\\theta,\\qquad\\tan(-\\theta)=-\\tan\\theta$$",
    "kind": "equation",
    "topics": [
@@ -2720,7 +2720,7 @@
   },
   {
    "id": "card-trig-08",
-   "front": "Shifting between $\\sin$ and $\\cos$?",
+   "front": "How do you shift between $\\sin$ and $\\cos$?",
    "back": "$$\\sin\\theta=\\cos(\\theta-90^\\circ),\\qquad\\cos(\\theta+90^\\circ)=-\\sin\\theta$$Used constantly with phasors, which take cosine as the reference.",
    "kind": "equation",
    "topics": [
@@ -2729,7 +2729,7 @@
   },
   {
    "id": "card-trig-09",
-   "front": "Supplementary angles?",
+   "front": "How are $\\sin(180^\\circ-\\theta)$ and $\\cos(180^\\circ-\\theta)$ related to $\\sin\\theta$ and $\\cos\\theta$?",
    "back": "$$\\sin(180^\\circ-\\theta)=\\sin\\theta,\\qquad\\cos(180^\\circ-\\theta)=-\\cos\\theta$$",
    "kind": "equation",
    "topics": [
@@ -2738,7 +2738,7 @@
   },
   {
    "id": "card-trig-10",
-   "front": "Angle-sum formulas?",
+   "front": "What are the angle-sum formulas?",
    "back": "$$\\sin(a\\pm b)=\\sin a\\cos b\\pm\\cos a\\sin b$$$$\\cos(a\\pm b)=\\cos a\\cos b\\mp\\sin a\\sin b$$",
    "kind": "equation",
    "topics": [
@@ -2747,7 +2747,7 @@
   },
   {
    "id": "card-trig-11",
-   "front": "Double-angle formulas?",
+   "front": "What are the double-angle formulas?",
    "back": "$$\\sin2\\theta=2\\sin\\theta\\cos\\theta$$$$\\cos2\\theta=\\cos^2\\theta-\\sin^2\\theta=1-2\\sin^2\\theta=2\\cos^2\\theta-1$$",
    "kind": "equation",
    "topics": [
@@ -2756,7 +2756,7 @@
   },
   {
    "id": "card-trig-12",
-   "front": "Power-reduction (half-angle) formulas?",
+   "front": "What are the power-reduction (half-angle) formulas?",
    "back": "$$\\cos^2\\theta=\\frac{1+\\cos2\\theta}{2},\\qquad\\sin^2\\theta=\\frac{1-\\cos2\\theta}{2}$$Why instantaneous power oscillates at twice the signal frequency.",
    "kind": "equation",
    "topics": [
@@ -2765,7 +2765,7 @@
   },
   {
    "id": "card-trig-13",
-   "front": "Product-to-sum formula for two cosines?",
+   "front": "What is the product-to-sum formula for two cosines?",
    "back": "$$\\cos a\\cos b=\\tfrac12\\big[\\cos(a-b)+\\cos(a+b)\\big]$$With $a=\\omega t$, $b=\\omega t-\\theta$, the average of $v\\,i$ is $\\tfrac12V_mI_m\\cos\\theta$.",
    "kind": "equation",
    "topics": [
@@ -2792,7 +2792,7 @@
   },
   {
    "id": "card-trig-16",
-   "front": "Ranges of the inverse trig functions?",
+   "front": "What are the output ranges of the inverse trig functions?",
    "back": "$$\\sin^{-1}:[-90^\\circ,90^\\circ],\\quad\\cos^{-1}:[0^\\circ,180^\\circ],\\quad\\tan^{-1}:(-90^\\circ,90^\\circ)$$Every equation like $\\sin x=0.5$ has a second solution the calculator does not show: $180^\\circ-30^\\circ$.",
    "kind": "equation",
    "topics": [
@@ -2801,7 +2801,7 @@
   },
   {
    "id": "card-trig-17",
-   "front": "Law of cosines?",
+   "front": "What does the law of cosines say?",
    "back": "$$c^2=a^2+b^2-2ab\\cos C$$For any triangle; $C$ is the angle opposite side $c$. With $C=90^\\circ$ it is Pythagoras.",
    "kind": "equation",
    "topics": [
@@ -2810,7 +2810,7 @@
   },
   {
    "id": "card-trig-18",
-   "front": "Law of sines?",
+   "front": "What does the law of sines say?",
    "back": "$$\\frac{a}{\\sin A}=\\frac{b}{\\sin B}=\\frac{c}{\\sin C}$$",
    "kind": "equation",
    "topics": [
@@ -2819,7 +2819,7 @@
   },
   {
    "id": "card-trig-19",
-   "front": "Area of a triangle from two sides and the angle between?",
+   "front": "What is the area of a triangle from two sides and the angle between them?",
    "back": "$$A=\\tfrac12ab\\sin C$$",
    "kind": "equation",
    "topics": [
@@ -2828,7 +2828,7 @@
   },
   {
    "id": "card-trig-20",
-   "front": "Euler's formula?",
+   "front": "What does Euler's formula say?",
    "back": "$$e^{j\\theta}=\\cos\\theta+j\\sin\\theta$$The point $e^{j\\theta}$ sits on the unit circle in the complex plane at angle $\\theta$: its real part is $\\cos\\theta$ and its imaginary part is $\\sin\\theta$.",
    "kind": "equation",
    "topics": [
@@ -2837,7 +2837,7 @@
   },
   {
    "id": "card-trig-21",
-   "front": "Euler's formulas for $\\cos$ and $\\sin$?",
+   "front": "How do you write $\\cos\\theta$ and $\\sin\\theta$ with complex exponentials?",
    "back": "$$\\cos\\theta=\\frac{e^{j\\theta}+e^{-j\\theta}}{2},\\qquad\\sin\\theta=\\frac{e^{j\\theta}-e^{-j\\theta}}{2j}$$Add or subtract $e^{j\\theta}$ and $e^{-j\\theta}$; the imaginary or real parts cancel.",
    "kind": "equation",
    "topics": [
@@ -2846,7 +2846,7 @@
   },
   {
    "id": "card-trig-22",
-   "front": "Euler's identity, and $e^{j\\theta}$ at the quarter turns?",
+   "front": "What is Euler's identity, and what is $e^{j\\theta}$ at the quarter turns?",
    "back": "$$e^{j\\pi}=-1,\\qquad e^{j\\pi/2}=j,\\qquad e^{-j\\pi/2}=-j,\\qquad e^{j2\\pi}=1$$Multiplying by $j$ rotates a phasor by $+90^\\circ$.",
    "kind": "equation",
    "topics": [
@@ -2855,7 +2855,7 @@
   },
   {
    "id": "card-trig-23",
-   "front": "Magnitude and conjugate of $e^{j\\theta}$?",
+   "front": "What are the magnitude and conjugate of $e^{j\\theta}$?",
    "back": "$$|e^{j\\theta}|=1,\\qquad\\left(e^{j\\theta}\\right)^*=e^{-j\\theta}$$",
    "kind": "equation",
    "topics": [
@@ -2864,7 +2864,7 @@
   },
   {
    "id": "card-trig-24",
-   "front": "Multiplying and dividing in exponential form?",
+   "front": "How do you multiply and divide numbers in exponential form?",
    "back": "$$Ae^{j\\alpha}\\cdot Be^{j\\beta}=ABe^{j(\\alpha+\\beta)},\\qquad\\frac{Ae^{j\\alpha}}{Be^{j\\beta}}=\\frac{A}{B}e^{j(\\alpha-\\beta)}$$Magnitudes multiply and angles add.",
    "kind": "equation",
    "topics": [
@@ -2873,7 +2873,7 @@
   },
   {
    "id": "card-trig-25",
-   "front": "De Moivre's theorem?",
+   "front": "What does De Moivre's theorem say?",
    "back": "$$\\left(\\cos\\theta+j\\sin\\theta\\right)^n=e^{jn\\theta}=\\cos n\\theta+j\\sin n\\theta$$",
    "kind": "equation",
    "topics": [
@@ -2900,7 +2900,7 @@
   },
   {
    "id": "card-trig-28",
-   "front": "Hyperbolic functions?",
+   "front": "How are the hyperbolic functions defined?",
    "back": "$$\\cosh x=\\frac{e^x+e^{-x}}{2},\\quad\\sinh x=\\frac{e^x-e^{-x}}{2},\\quad\\tanh x=\\frac{\\sinh x}{\\cosh x}$$They appear in lossy lines, where $\\tan\\beta\\ell$ becomes $\\tanh\\gamma\\ell$.",
    "kind": "equation",
    "topics": [
@@ -2909,7 +2909,7 @@
   },
   {
    "id": "card-trig-29",
-   "front": "Distance between two points in 3D?",
+   "front": "What is the distance between two points in 3D?",
    "back": "$$d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}$$Pythagoras twice. It is the magnitude of the vector $\\mathbf{R}_{12}$.",
    "kind": "equation",
    "topics": [
@@ -2918,7 +2918,7 @@
   },
   {
    "id": "card-trig-30",
-   "front": "Arc length and sector area?",
+   "front": "What are the arc length and sector area of a circle?",
    "back": "$$s=r\\theta,\\qquad A=\\tfrac12r^2\\theta$$With $\\theta$ in radians. A full circle gives $2\\pi r$ and $\\pi r^2$.",
    "kind": "equation",
    "topics": [
@@ -2927,7 +2927,7 @@
   },
   {
    "id": "card-trig-31",
-   "front": "Sphere: surface area and volume?",
+   "front": "What are the surface area and volume of a sphere?",
    "back": "$$A=4\\pi r^2,\\qquad V=\\tfrac43\\pi r^3$$Note $dV/dr=A$: a sphere is built from thin shells.",
    "kind": "equation",
    "topics": [
@@ -2936,7 +2936,7 @@
   },
   {
    "id": "card-trig-32",
-   "front": "Cylinder: side area and volume?",
+   "front": "What are the side area and volume of a cylinder?",
    "back": "$$A_{\\text{side}}=2\\pi rh,\\qquad V=\\pi r^2h$$The side area is the Gaussian surface around a line charge.",
    "kind": "equation",
    "topics": [
@@ -2945,7 +2945,7 @@
   },
   {
    "id": "card-trig-33",
-   "front": "Cross-section area of a coaxial cable's dielectric?",
+   "front": "What is the cross-section area of a coaxial cable's dielectric?",
    "back": "$$A=\\pi\\left(b^2-a^2\\right)$$Inner conductor radius $a$, outer radius $b$.",
    "kind": "equation",
    "topics": [
@@ -2963,7 +2963,7 @@
   },
   {
    "id": "card-trig-35",
-   "front": "Cylindrical and spherical to Cartesian?",
+   "front": "How do you convert cylindrical and spherical coordinates to Cartesian?",
    "back": "$$x=r\\cos\\phi,\\quad y=r\\sin\\phi$$$$x=R\\sin\\theta\\cos\\phi,\\quad y=R\\sin\\theta\\sin\\phi,\\quad z=R\\cos\\theta$$$\\theta$ is measured from the $+z$ axis, $\\phi$ from $+x$ in the $xy$ plane.",
    "kind": "equation",
    "topics": [
@@ -2972,7 +2972,7 @@
   },
   {
    "id": "card-trig-36",
-   "front": "Angle sum of a triangle, and similar triangles?",
+   "front": "What do a triangle's angles add to, and when are two triangles similar?",
    "back": "The angles add to $180^\\circ$. Triangles with the same angles are similar: their sides are in the same ratios, which is why $\\sin\\theta$ depends only on $\\theta$.",
    "kind": "concept",
    "topics": [
@@ -2981,7 +2981,7 @@
   },
   {
    "id": "card-trig-37",
-   "front": "Ellipse with semi-axes $a$ and $b$?",
+   "front": "What are the equation and area of an ellipse with semi-axes $a$ and $b$?",
    "back": "$$\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1,\\qquad A=\\pi ab$$The shape traced by an elliptically polarized field.",
    "kind": "equation",
    "topics": [
@@ -2990,7 +2990,7 @@
   },
   {
    "id": "card-vectors-01",
-   "front": "Dot product of $\\mathbf{A}$ and $\\mathbf{B}$?",
+   "front": "How do you compute the dot product of $\\mathbf{A}$ and $\\mathbf{B}$?",
    "back": "$$\\mathbf{A}\\cdot\\mathbf{B}=|\\mathbf{A}||\\mathbf{B}|\\cos\\theta_{AB}=A_xB_x+A_yB_y+A_zB_z$$It is a scalar, and zero when the vectors are perpendicular.",
    "kind": "equation",
    "topics": [
@@ -2999,7 +2999,7 @@
   },
   {
    "id": "card-vectors-02",
-   "front": "Magnitude of the cross product, and its direction?",
+   "front": "What are the magnitude and direction of a cross product?",
    "back": "$$|\\mathbf{A}\\times\\mathbf{B}|=|\\mathbf{A}||\\mathbf{B}|\\sin\\theta_{AB}$$Perpendicular to both, by the right-hand rule. Zero when the vectors are parallel.",
    "kind": "equation",
    "topics": [
@@ -3008,7 +3008,7 @@
   },
   {
    "id": "card-vectors-03",
-   "front": "Cross product in Cartesian components?",
+   "front": "How do you compute a cross product from Cartesian components?",
    "back": "$$\\mathbf{A}\\times\\mathbf{B}=\\begin{vmatrix}\\hat{\\mathbf{x}}&\\hat{\\mathbf{y}}&\\hat{\\mathbf{z}}\\\\A_x&A_y&A_z\\\\B_x&B_y&B_z\\end{vmatrix}$$",
    "kind": "equation",
    "topics": [
@@ -3017,7 +3017,7 @@
   },
   {
    "id": "card-vectors-04",
-   "front": "$\\hat{\\mathbf{x}}\\times\\hat{\\mathbf{y}}$, $\\hat{\\mathbf{r}}\\times\\hat{\\boldsymbol{\\phi}}$, $\\hat{\\mathbf{R}}\\times\\hat{\\boldsymbol{\\theta}}$?",
+   "front": "What are $\\hat{\\mathbf{x}}\\times\\hat{\\mathbf{y}}$, $\\hat{\\mathbf{r}}\\times\\hat{\\boldsymbol{\\phi}}$ and $\\hat{\\mathbf{R}}\\times\\hat{\\boldsymbol{\\theta}}$?",
    "back": "$\\hat{\\mathbf{z}}$, $\\hat{\\mathbf{z}}$, and $\\hat{\\boldsymbol{\\phi}}$. Each set is right-handed in the order $(x,y,z)$, $(r,\\phi,z)$, $(R,\\theta,\\phi)$.",
    "kind": "concept",
    "topics": [
@@ -3026,7 +3026,7 @@
   },
   {
    "id": "card-vectors-05",
-   "front": "Cartesian to cylindrical?",
+   "front": "How do you convert Cartesian coordinates to cylindrical?",
    "back": "$$r=\\sqrt{x^2+y^2},\\qquad \\phi=\\tan^{-1}\\frac{y}{x},\\qquad z=z$$Pick the quadrant of $\\phi$ from the signs of $x$ and $y$.",
    "kind": "equation",
    "topics": [
@@ -3035,7 +3035,7 @@
   },
   {
    "id": "card-vectors-06",
-   "front": "Spherical to Cartesian?",
+   "front": "How do you convert spherical coordinates to Cartesian?",
    "back": "$$x=R\\sin\\theta\\cos\\phi,\\quad y=R\\sin\\theta\\sin\\phi,\\quad z=R\\cos\\theta$$",
    "kind": "equation",
    "topics": [
@@ -3044,7 +3044,7 @@
   },
   {
    "id": "card-vectors-07",
-   "front": "Ranges of $\\theta$ and $\\phi$ in spherical coordinates?",
+   "front": "What are the ranges of $\\theta$ and $\\phi$ in spherical coordinates?",
    "back": "$0\\le\\theta\\le\\pi$, measured down from the $+z$ axis. $0\\le\\phi<2\\pi$, measured from the $+x$ axis in the $xy$-plane.",
    "kind": "concept",
    "topics": [
@@ -3062,7 +3062,7 @@
   },
   {
    "id": "card-vectors-09",
-   "front": "Differential length in cylindrical coordinates?",
+   "front": "What is the differential length $d\\mathbf{l}$ in cylindrical coordinates?",
    "back": "$$d\\mathbf{l}=\\hat{\\mathbf{r}}\\,dr+\\hat{\\boldsymbol{\\phi}}\\,r\\,d\\phi+\\hat{\\mathbf{z}}\\,dz$$",
    "kind": "equation",
    "topics": [
@@ -3071,7 +3071,7 @@
   },
   {
    "id": "card-vectors-10",
-   "front": "Differential volume in cylindrical and spherical coordinates?",
+   "front": "What is the differential volume in cylindrical and spherical coordinates?",
    "back": "$$dV=r\\,dr\\,d\\phi\\,dz,\\qquad dV=R^2\\sin\\theta\\,dR\\,d\\theta\\,d\\phi$$",
    "kind": "equation",
    "topics": [
@@ -3080,7 +3080,7 @@
   },
   {
    "id": "card-vectors-11",
-   "front": "Differential area on a sphere of radius $R$?",
+   "front": "What is the differential area on a sphere of radius $R$?",
    "back": "$$d\\mathbf{s}=\\hat{\\mathbf{R}}\\,R^2\\sin\\theta\\,d\\theta\\,d\\phi$$",
    "kind": "equation",
    "topics": [
@@ -3098,7 +3098,7 @@
   },
   {
    "id": "card-vectors-13",
-   "front": "Gradient in Cartesian coordinates?",
+   "front": "What is the gradient in Cartesian coordinates?",
    "back": "$$\\nabla V=\\hat{\\mathbf{x}}\\frac{\\partial V}{\\partial x}+\\hat{\\mathbf{y}}\\frac{\\partial V}{\\partial y}+\\hat{\\mathbf{z}}\\frac{\\partial V}{\\partial z}$$",
    "kind": "equation",
    "topics": [
@@ -3107,7 +3107,7 @@
   },
   {
    "id": "card-vectors-14",
-   "front": "Directional derivative of $V$ along unit vector $\\hat{\\mathbf{a}}$?",
+   "front": "What is the directional derivative of $V$ along a unit vector $\\hat{\\mathbf{a}}$?",
    "back": "$$\\frac{dV}{dl}=\\nabla V\\cdot\\hat{\\mathbf{a}}$$",
    "kind": "equation",
    "topics": [
@@ -3125,7 +3125,7 @@
   },
   {
    "id": "card-vectors-16",
-   "front": "Divergence in Cartesian coordinates?",
+   "front": "What is the divergence in Cartesian coordinates?",
    "back": "$$\\nabla\\cdot\\mathbf{A}=\\frac{\\partial A_x}{\\partial x}+\\frac{\\partial A_y}{\\partial y}+\\frac{\\partial A_z}{\\partial z}$$",
    "kind": "equation",
    "topics": [
@@ -3134,7 +3134,7 @@
   },
   {
    "id": "card-vectors-17",
-   "front": "Divergence in cylindrical coordinates?",
+   "front": "What is the divergence in cylindrical coordinates?",
    "back": "$$\\nabla\\cdot\\mathbf{A}=\\frac{1}{r}\\frac{\\partial(rA_r)}{\\partial r}+\\frac{1}{r}\\frac{\\partial A_\\phi}{\\partial\\phi}+\\frac{\\partial A_z}{\\partial z}$$",
    "kind": "equation",
    "topics": [
@@ -3143,7 +3143,7 @@
   },
   {
    "id": "card-vectors-18",
-   "front": "Divergence theorem?",
+   "front": "What does the divergence theorem say?",
    "back": "$$\\int_V\\nabla\\cdot\\mathbf{A}\\,dV=\\oint_S\\mathbf{A}\\cdot d\\mathbf{s}$$",
    "kind": "equation",
    "topics": [
@@ -3161,7 +3161,7 @@
   },
   {
    "id": "card-vectors-20",
-   "front": "Curl in Cartesian coordinates?",
+   "front": "What is the curl in Cartesian coordinates?",
    "back": "$$\\nabla\\times\\mathbf{A}=\\begin{vmatrix}\\hat{\\mathbf{x}}&\\hat{\\mathbf{y}}&\\hat{\\mathbf{z}}\\\\\\partial_x&\\partial_y&\\partial_z\\\\A_x&A_y&A_z\\end{vmatrix}$$",
    "kind": "equation",
    "topics": [
@@ -3170,7 +3170,7 @@
   },
   {
    "id": "card-vectors-21",
-   "front": "Stokes's theorem?",
+   "front": "What does Stokes's theorem say?",
    "back": "$$\\int_S(\\nabla\\times\\mathbf{A})\\cdot d\\mathbf{s}=\\oint_C\\mathbf{A}\\cdot d\\mathbf{l}$$$C$ bounds $S$; walk $C$ so the right-hand rule gives the direction of $d\\mathbf{s}$.",
    "kind": "equation",
    "topics": [
@@ -3179,7 +3179,7 @@
   },
   {
    "id": "card-vectors-22",
-   "front": "Two identities that are always zero?",
+   "front": "Which two vector identities are always zero?",
    "back": "$$\\nabla\\times(\\nabla V)=0,\\qquad \\nabla\\cdot(\\nabla\\times\\mathbf{A})=0$$",
    "kind": "equation",
    "topics": [
@@ -3188,7 +3188,7 @@
   },
   {
    "id": "card-vectors-23",
-   "front": "Solenoidal versus conservative field?",
+   "front": "What is the difference between a solenoidal field and a conservative field?",
    "back": "Solenoidal: $\\nabla\\cdot\\mathbf{A}=0$, so $\\mathbf{A}=\\nabla\\times\\mathbf{B}$ for some $\\mathbf{B}$. Conservative (irrotational): $\\nabla\\times\\mathbf{A}=0$, so $\\mathbf{A}=\\nabla V$ and line integrals depend only on the endpoints.",
    "kind": "concept",
    "topics": [
@@ -3197,7 +3197,7 @@
   },
   {
    "id": "card-vectors-24",
-   "front": "Laplacian of a scalar in Cartesian coordinates?",
+   "front": "What is the Laplacian of a scalar in Cartesian coordinates?",
    "back": "$$\\nabla^2V=\\nabla\\cdot\\nabla V=\\frac{\\partial^2V}{\\partial x^2}+\\frac{\\partial^2V}{\\partial y^2}+\\frac{\\partial^2V}{\\partial z^2}$$",
    "kind": "equation",
    "topics": [
@@ -3206,7 +3206,7 @@
   },
   {
    "id": "card-vectors-25",
-   "front": "Distance vector from point $P_1$ to point $P_2$?",
+   "front": "What is the distance vector from point $P_1$ to point $P_2$?",
    "back": "$$\\mathbf{R}_{12}=\\mathbf{R}_2-\\mathbf{R}_1=\\hat{\\mathbf{x}}(x_2-x_1)+\\hat{\\mathbf{y}}(y_2-y_1)+\\hat{\\mathbf{z}}(z_2-z_1)$$Always from the first point to the second.",
    "kind": "equation",
    "topics": [

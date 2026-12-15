@@ -4,7 +4,7 @@
  "cards": [
   {
    "id": "card-electrostatics-01",
-   "front": "Coulomb's law: force on $Q_2$ due to $Q_1$?",
+   "front": "What is the force on $Q_2$ due to $Q_1$ (Coulomb's law)?",
    "back": "$$\\mathbf{F}_{12}=\\frac{Q_1Q_2}{4\\pi\\varepsilon R_{12}^2}\\,\\hat{\\mathbf{R}}_{12}$$$\\hat{\\mathbf{R}}_{12}$ points from $Q_1$ to $Q_2$. Like charges repel.",
    "kind": "equation",
    "topics": [
@@ -13,7 +13,7 @@
   },
   {
    "id": "card-electrostatics-02",
-   "front": "Electric field of a point charge $Q$ at the origin?",
+   "front": "What is the electric field of a point charge $Q$ at the origin?",
    "back": "$$\\mathbf{E}=\\hat{\\mathbf{R}}\\,\\frac{Q}{4\\pi\\varepsilon R^2}$$",
    "kind": "equation",
    "topics": [
@@ -22,7 +22,7 @@
   },
   {
    "id": "card-electrostatics-03",
-   "front": "Field of several point charges?",
+   "front": "How do you find the field of several point charges?",
    "back": "Superposition: add the vector fields of each charge.$$\\mathbf{E}(\\mathbf{R})=\\frac{1}{4\\pi\\varepsilon}\\sum_i\\frac{Q_i(\\mathbf{R}-\\mathbf{R}_i)}{|\\mathbf{R}-\\mathbf{R}_i|^3}$$",
    "kind": "equation",
    "topics": [
@@ -31,7 +31,7 @@
   },
   {
    "id": "card-electrostatics-04",
-   "front": "Line, surface and volume charge densities, and their units?",
+   "front": "What are line, surface and volume charge densities, and their units?",
    "back": "$\\rho_l$ (C/m), $\\rho_s$ (C/m²), $\\rho_v$ (C/m³). Total charge: $Q=\\int\\rho_l\\,dl$, $\\int\\rho_s\\,ds$ or $\\int\\rho_v\\,dV$.",
    "kind": "concept",
    "topics": [
@@ -40,7 +40,7 @@
   },
   {
    "id": "card-electrostatics-05",
-   "front": "Field of an infinite line charge $\\rho_l$?",
+   "front": "What is the field of an infinite line charge $\\rho_l$?",
    "back": "$$\\mathbf{E}=\\hat{\\mathbf{r}}\\,\\frac{\\rho_l}{2\\pi\\varepsilon r}$$It falls off as $1/r$, not $1/r^2$.",
    "kind": "equation",
    "topics": [
@@ -49,7 +49,7 @@
   },
   {
    "id": "card-electrostatics-06",
-   "front": "Field of an infinite sheet of charge $\\rho_s$?",
+   "front": "What is the field of an infinite sheet of charge $\\rho_s$?",
    "back": "$$\\mathbf{E}=\\hat{\\mathbf{n}}\\,\\frac{\\rho_s}{2\\varepsilon}$$Uniform, pointing away from the sheet on both sides.",
    "kind": "equation",
    "topics": [
@@ -58,7 +58,7 @@
   },
   {
    "id": "card-electrostatics-07",
-   "front": "Field on the axis of a ring of charge (radius $a$, height $z$)?",
+   "front": "What is the field on the axis of a ring of charge of radius $a$, at height $z$?",
    "back": "$$\\mathbf{E}=\\hat{\\mathbf{z}}\\,\\frac{\\rho_l\\,a\\,z}{2\\varepsilon\\,(a^2+z^2)^{3/2}}$$The radial parts cancel by symmetry.",
    "kind": "equation",
    "topics": [
@@ -67,7 +67,7 @@
   },
   {
    "id": "card-electrostatics-08",
-   "front": "Gauss's law, integral form?",
+   "front": "What is Gauss's law in integral form?",
    "back": "$$\\oint_S\\mathbf{D}\\cdot d\\mathbf{s}=Q_{\\mathrm{enc}}$$",
    "kind": "equation",
    "topics": [
@@ -76,7 +76,7 @@
   },
   {
    "id": "card-electrostatics-09",
-   "front": "Gauss's law, differential form?",
+   "front": "What is Gauss's law in differential form?",
    "back": "$$\\nabla\\cdot\\mathbf{D}=\\rho_v$$",
    "kind": "equation",
    "topics": [
@@ -94,7 +94,7 @@
   },
   {
    "id": "card-electrostatics-11",
-   "front": "Field inside a charged conducting shell or sphere?",
+   "front": "What is the field inside a charged conducting shell or sphere?",
    "back": "Zero. Charge on a conductor sits on its surface, and the static field inside the conductor is zero.",
    "kind": "concept",
    "topics": [
@@ -103,7 +103,7 @@
   },
   {
    "id": "card-electrostatics-12",
-   "front": "Electric potential difference from $A$ to $B$?",
+   "front": "What is the potential difference $V_{BA}$ from point $A$ to point $B$?",
    "back": "$$V_{BA}=V_B-V_A=-\\int_A^B\\mathbf{E}\\cdot d\\mathbf{l}$$It does not depend on the path.",
    "kind": "equation",
    "topics": [
@@ -121,7 +121,7 @@
   },
   {
    "id": "card-electrostatics-14",
-   "front": "Potential of a point charge (zero at infinity)?",
+   "front": "What is the potential of a point charge, taking zero at infinity?",
    "back": "$$V=\\frac{Q}{4\\pi\\varepsilon R}$$",
    "kind": "equation",
    "topics": [
@@ -139,7 +139,7 @@
   },
   {
    "id": "card-electrostatics-16",
-   "front": "Poisson's and Laplace's equations?",
+   "front": "What are Poisson's and Laplace's equations?",
    "back": "$$\\nabla^2V=-\\frac{\\rho_v}{\\varepsilon}\\qquad\\nabla^2V=0\\ \\text{(no charge)}$$",
    "kind": "equation",
    "topics": [
@@ -157,7 +157,7 @@
   },
   {
    "id": "card-electrostatics-18",
-   "front": "Work to move charge $q$ from $A$ to $B$?",
+   "front": "How much work does it take to move charge $q$ from $A$ to $B$?",
    "back": "$$W=q\\,(V_B-V_A)$$",
    "kind": "equation",
    "topics": [
@@ -166,7 +166,7 @@
   },
   {
    "id": "card-electrostatics-19",
-   "front": "Boundary condition on tangential $\\mathbf{E}$?",
+   "front": "What boundary condition does tangential $\\mathbf{E}$ satisfy?",
    "back": "$$E_{1t}=E_{2t}$$Tangential $\\mathbf{E}$ is continuous across any boundary.",
    "kind": "equation",
    "topics": [
@@ -175,7 +175,7 @@
   },
   {
    "id": "card-electrostatics-20",
-   "front": "Boundary condition on normal $\\mathbf{D}$?",
+   "front": "What boundary condition does normal $\\mathbf{D}$ satisfy?",
    "back": "$$\\hat{\\mathbf{n}}_2\\cdot(\\mathbf{D}_1-\\mathbf{D}_2)=\\rho_s$$$\\hat{\\mathbf{n}}_2$ points from medium 2 into medium 1. With no surface charge, $\\varepsilon_1E_{1n}=\\varepsilon_2E_{2n}$.",
    "kind": "equation",
    "topics": [
@@ -184,7 +184,7 @@
   },
   {
    "id": "card-electrostatics-21",
-   "front": "Fields at the surface of a conductor?",
+   "front": "What are $\\mathbf{E}$ and $\\mathbf{D}$ at the surface of a conductor?",
    "back": "Tangential $\\mathbf{E}$ is zero, and $\\mathbf{E}$ just outside is normal:$$D_n=\\varepsilon E_n=\\rho_s$$",
    "kind": "concept",
    "topics": [
@@ -193,7 +193,7 @@
   },
   {
    "id": "card-electrostatics-22",
-   "front": "Refraction of $\\mathbf{E}$ at a charge-free dielectric boundary?",
+   "front": "How do field lines bend at a charge-free boundary between two dielectrics?",
    "back": "$$\\frac{\\tan\\theta_1}{\\tan\\theta_2}=\\frac{\\varepsilon_1}{\\varepsilon_2}$$Angles are measured from the normal.",
    "kind": "equation",
    "topics": [
@@ -202,7 +202,7 @@
   },
   {
    "id": "card-electrostatics-23",
-   "front": "Definition of capacitance?",
+   "front": "How is capacitance defined?",
    "back": "$$C=\\frac{Q}{V}$$It depends only on geometry and material, not on $Q$ or $V$.",
    "kind": "equation",
    "topics": [
@@ -211,7 +211,7 @@
   },
   {
    "id": "card-electrostatics-24",
-   "front": "Parallel-plate capacitor?",
+   "front": "What is the capacitance of a parallel-plate capacitor?",
    "back": "$$C=\\frac{\\varepsilon A}{d}$$",
    "kind": "equation",
    "topics": [
@@ -220,7 +220,7 @@
   },
   {
    "id": "card-electrostatics-25",
-   "front": "Coaxial capacitance per unit length?",
+   "front": "What is the capacitance per unit length of a coaxial line?",
    "back": "$$C'=\\frac{2\\pi\\varepsilon}{\\ln(b/a)}$$",
    "kind": "equation",
    "topics": [
@@ -229,7 +229,7 @@
   },
   {
    "id": "card-electrostatics-26",
-   "front": "Energy stored in a capacitor, and the energy density of the field?",
+   "front": "What is the energy stored in a capacitor, and the energy density of the field?",
    "back": "$$W_e=\\tfrac12CV^2,\\qquad w_e=\\tfrac12\\varepsilon E^2$$",
    "kind": "equation",
    "topics": [
@@ -247,7 +247,7 @@
   },
   {
    "id": "card-electrostatics-28",
-   "front": "Recipe for capacitance from fields?",
+   "front": "What are the steps to find a capacitance from the fields?",
    "back": "Assume $\\pm Q$ on the conductors, find $\\mathbf{E}$ (Gauss's law), integrate to get $V$, then $C=Q/V$.",
    "kind": "concept",
    "topics": [

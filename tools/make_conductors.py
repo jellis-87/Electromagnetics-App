@@ -8,19 +8,19 @@ EPS0=8.854187817e-12; QE=1.602176634e-19
 T=["conductors"]
 
 C=[
-("Current through a surface from the current density?",D(r"I=\int_S\mathbf{J}\cdot d\mathbf{s}")+"$\\mathbf{J}$ is in A/m².","equation",T),
-("Point form of Ohm's law?",D(r"\mathbf{J}=\sigma\mathbf{E}"),"equation",T),
-("Current density from moving charge?",D(r"\mathbf{J}=\rho_v\mathbf{u}")+"$\\rho_v$ is the moving charge density and $\\mathbf{u}$ its velocity.","equation",T),
-("Conduction versus convection current?","Conduction current flows in a conductor and obeys $\\mathbf{J}=\\sigma\\mathbf{E}$. Convection current is charge carried through space, such as an electron beam, and does not.","concept",T),
-("Conductivity from carrier densities and mobilities?",D(r"\sigma=-\rho_{ve}\mu_e+\rho_{vh}\mu_h=q(N_e\mu_e+N_h\mu_h)")+"In a metal only electrons matter.","equation",T),
-("Drift velocity of electrons in a field $\\mathbf{E}$?",D(r"\mathbf{u}_e=-\mu_e\mathbf{E}")+"Opposite to $\\mathbf{E}$, and very slow: millimeters per second or less in a metal wire.","equation",T),
-("Resistance of a uniform conductor?",D(r"R=\frac{\ell}{\sigma A}"),"equation",T),
-("Resistance of any shape from fields?",D(r"R=\frac{V}{I}=\frac{-\int_l\mathbf{E}\cdot d\mathbf{l}}{\int_S\sigma\mathbf{E}\cdot d\mathbf{s}}"),"equation",T),
-("Power dissipated in a conductor (Joule's law)?",D(r"P=\int_V\mathbf{E}\cdot\mathbf{J}\,dV=I^2R"),"equation",T),
-("Charge continuity equation?",D(r"\nabla\cdot\mathbf{J}=-\frac{\partial\rho_v}{\partial t}")+"Current leaving a point drains its charge. In steady state $\\nabla\\cdot\\mathbf{J}=0$, which is Kirchhoff's current law.","equation",T),
-("Conductivity of copper, and how it compares to seawater and glass?","Copper: about $5.8\\times10^7$ S/m. Seawater: about 4 S/m. Glass: about $10^{-12}$ S/m.","concept",T),
+("How do you find the current through a surface from the current density $\\mathbf{J}$?",D(r"I=\int_S\mathbf{J}\cdot d\mathbf{s}")+"$\\mathbf{J}$ is in A/m².","equation",T),
+("What is the point form of Ohm's law?",D(r"\mathbf{J}=\sigma\mathbf{E}"),"equation",T),
+("What is the current density of charge $\\rho_v$ moving with velocity $\\mathbf{u}$?",D(r"\mathbf{J}=\rho_v\mathbf{u}")+"$\\rho_v$ is the moving charge density and $\\mathbf{u}$ its velocity.","equation",T),
+("What is the difference between conduction current and convection current?","Conduction current flows in a conductor and obeys $\\mathbf{J}=\\sigma\\mathbf{E}$. Convection current is charge carried through space, such as an electron beam, and does not.","concept",T),
+("How does conductivity depend on carrier densities and mobilities?",D(r"\sigma=-\rho_{ve}\mu_e+\rho_{vh}\mu_h=q(N_e\mu_e+N_h\mu_h)")+"In a metal only electrons matter.","equation",T),
+("What is the drift velocity of electrons in a field $\\mathbf{E}$?",D(r"\mathbf{u}_e=-\mu_e\mathbf{E}")+"Opposite to $\\mathbf{E}$, and very slow: millimeters per second or less in a metal wire.","equation",T),
+("What is the resistance of a uniform conductor of length $\\ell$ and cross-section $A$?",D(r"R=\frac{\ell}{\sigma A}"),"equation",T),
+("How do you find the resistance of a conductor of any shape from its fields?",D(r"R=\frac{V}{I}=\frac{-\int_l\mathbf{E}\cdot d\mathbf{l}}{\int_S\sigma\mathbf{E}\cdot d\mathbf{s}}"),"equation",T),
+("How much power is dissipated in a conductor (Joule's law)?",D(r"P=\int_V\mathbf{E}\cdot\mathbf{J}\,dV=I^2R"),"equation",T),
+("What does the charge continuity equation say?",D(r"\nabla\cdot\mathbf{J}=-\frac{\partial\rho_v}{\partial t}")+"Current leaving a point drains its charge. In steady state $\\nabla\\cdot\\mathbf{J}=0$, which is Kirchhoff's current law.","equation",T),
+("What is the conductivity of copper, and how does it compare with seawater and glass?","Copper: about $5.8\\times10^7$ S/m. Seawater: about 4 S/m. Glass: about $10^{-12}$ S/m.","concept",T),
 ("What is a perfect conductor?","$\\sigma\\to\\infty$. The field inside is zero, so it is an equipotential, and current flows only on its surface.","concept",T),
-("Boundary condition on $\\mathbf{J}$ between two conductors?","Normal $\\mathbf{J}$ is continuous (steady state): $J_{1n}=J_{2n}$. Tangential $\\mathbf{E}$ is continuous, so $\\dfrac{J_{1t}}{\\sigma_1}=\\dfrac{J_{2t}}{\\sigma_2}$.","concept",T),
+("What boundary conditions hold for $\\mathbf{J}$ between two conductors?","Normal $\\mathbf{J}$ is continuous (steady state): $J_{1n}=J_{2n}$. Tangential $\\mathbf{E}$ is continuous, so $\\dfrac{J_{1t}}{\\sigma_1}=\\dfrac{J_{2t}}{\\sigma_2}$.","concept",T),
 ("Why doesn't a static field exist inside a conductor?","Free charges move until their own field cancels the applied field. In a good conductor this takes far less than a nanosecond.","concept",T),
 ]
 
