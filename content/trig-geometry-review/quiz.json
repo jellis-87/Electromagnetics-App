@@ -196,6 +196,81 @@
    "topics": [
     "trig"
    ]
+  },
+  {
+   "id": "quiz-trig-14",
+   "question": "What is $e^{j\\pi/2}$?",
+   "choices": [
+    "$j$",
+    "$-j$",
+    "$1$",
+    "$-1$"
+   ],
+   "answer": 0,
+   "explain": "$\\cos90^\\circ+j\\sin90^\\circ=0+j$.",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "quiz-trig-15",
+   "question": "What is $e^{j\\pi}$?",
+   "choices": [
+    "$-1$",
+    "$1$",
+    "$j$",
+    "$0$"
+   ],
+   "answer": 0,
+   "explain": "Euler's identity: $\\cos180^\\circ+j\\sin180^\\circ=-1$.",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "quiz-trig-16",
+   "question": "$|e^{j\\theta}|$ equals",
+   "choices": [
+    "$1$ for every real $\\theta$",
+    "$\\theta$",
+    "$e^{\\theta}$",
+    "$\\cos\\theta$"
+   ],
+   "answer": 0,
+   "explain": "$\\sqrt{\\cos^2\\theta+\\sin^2\\theta}=1$: it always lies on the unit circle.",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "quiz-trig-17",
+   "question": "$\\dfrac{e^{j\\theta}+e^{-j\\theta}}{2}=$",
+   "choices": [
+    "$\\cos\\theta$",
+    "$\\sin\\theta$",
+    "$j\\sin\\theta$",
+    "$1$"
+   ],
+   "answer": 0,
+   "explain": "The imaginary parts $\\pm j\\sin\\theta$ cancel.",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "quiz-trig-18",
+   "question": "$2e^{j30^\\circ}\\cdot3e^{j60^\\circ}=$",
+   "choices": [
+    "$6e^{j90^\\circ}=6j$",
+    "$5e^{j90^\\circ}$",
+    "$6e^{j1800^\\circ}$",
+    "$6e^{j30^\\circ}$"
+   ],
+   "answer": 0,
+   "explain": "Magnitudes multiply and angles add.",
+   "topics": [
+    "trig"
+   ]
   }
  ]
 }

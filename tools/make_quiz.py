@@ -30,6 +30,11 @@ q(F,T,"Surface area of a sphere of radius $r$?","$4\\pi r^2$",["$\\tfrac43\\pi r
 q(F,T,"Arc length cut by $2\\ \\text{rad}$ on a circle of radius $3\\ \\text{m}$?","$6\\ \\text{m}$",["$1.5\\ \\text{m}$","$3\\ \\text{m}$","$12\\ \\text{m}$"],"$s=r\\theta$.")
 q(F,T,"How many steradians in a whole sphere?","$4\\pi$",["$2\\pi$","$\\pi$","$360$"],"$\\Omega=A/R^2=4\\pi R^2/R^2$.")
 q(F,T,"In spherical coordinates, $z=$","$R\\cos\\theta$",["$R\\sin\\theta$","$R\\sin\\theta\\cos\\phi$","$R\\cos\\phi$"],"$\\theta$ is measured from the $+z$ axis.")
+q(F,T,"What is $e^{j\\pi/2}$?","$j$",["$-j$","$1$","$-1$"],"$\\cos90^\\circ+j\\sin90^\\circ=0+j$.")
+q(F,T,"What is $e^{j\\pi}$?","$-1$",["$1$","$j$","$0$"],"Euler's identity: $\\cos180^\\circ+j\\sin180^\\circ=-1$.")
+q(F,T,"$|e^{j\\theta}|$ equals","$1$ for every real $\\theta$",["$\\theta$","$e^{\\theta}$","$\\cos\\theta$"],"$\\sqrt{\\cos^2\\theta+\\sin^2\\theta}=1$: it always lies on the unit circle.")
+q(F,T,"$\\dfrac{e^{j\\theta}+e^{-j\\theta}}{2}=$","$\\cos\\theta$",["$\\sin\\theta$","$j\\sin\\theta$","$1$"],"The imaginary parts $\\pm j\\sin\\theta$ cancel.")
+q(F,T,"$2e^{j30^\\circ}\\cdot3e^{j60^\\circ}=$","$6e^{j90^\\circ}=6j$",["$5e^{j90^\\circ}$","$6e^{j1800^\\circ}$","$6e^{j30^\\circ}$"],"Magnitudes multiply and angles add.")
 
 # ---------------- Calculus review ----------------
 F,T="calculus-review",["calculus"]

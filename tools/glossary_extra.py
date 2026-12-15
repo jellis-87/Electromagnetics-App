@@ -20,6 +20,9 @@ EQ={
 "Steradian":r"1\ \text{sr}:\ A=R^2\ \text{on a sphere of radius }R",
 "Hyperbolic functions":r"\cosh x=\frac{e^x+e^{-x}}{2}\qquad\sinh x=\frac{e^x-e^{-x}}{2}\qquad\tanh x=\frac{\sinh x}{\cosh x}",
 "Similar triangles":r"\frac{a}{a'}=\frac{b}{b'}=\frac{c}{c'}",
+"Euler's formula":r"e^{j\theta}=\cos\theta+j\sin\theta\qquad\cos\theta=\frac{e^{j\theta}+e^{-j\theta}}{2}\qquad\sin\theta=\frac{e^{j\theta}-e^{-j\theta}}{2j}",
+"Complex exponential":r"Ae^{j\theta}=A\cos\theta+jA\sin\theta=A\angle\theta",
+"De Moivre's theorem":r"\left(e^{j\theta}\right)^n=e^{jn\theta}=\cos n\theta+j\sin n\theta",
 "Complementary angles":r"\alpha+\beta=90^\circ,\qquad\sin\alpha=\cos\beta",
 # ---- calculus
 "Derivative":r"f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}{h}",
@@ -222,7 +225,7 @@ DEF={
 # Diagrams (ids are drawn in glossary_figs.py)
 FIG={
 "Radian":"radian","Unit circle":"unitcircle","Reference angle":"refangle","Hypotenuse":"righttri","Law of cosines":"triangle","Law of sines":"triangle",
-"atan2":"atan2","Phase shift":"phaseshift","Arc length":"radian","Solid angle":"solidangle","Steradian":"solidangle","Similar triangles":"similar","Complementary angles":"righttri",
+"atan2":"atan2","Phase shift":"phaseshift","Arc length":"radian","Solid angle":"solidangle","Steradian":"solidangle","Similar triangles":"similar","Complementary angles":"righttri","Euler's formula":"polar","Complex exponential":"polar",
 "Derivative":"tangent","Definite integral":"area","Riemann sum":"riemann","Antiderivative":"family","Indefinite integral":"family","calculus-review:Gradient":"gradient",
 "Unit vector":"unitvec","Position vector":"posvec","Distance vector":"distvec","Dot product":"dot","Cross product":"cross",
 "Cartesian coordinates":"cart","Cylindrical coordinates":"cyl","Spherical coordinates":"sph",

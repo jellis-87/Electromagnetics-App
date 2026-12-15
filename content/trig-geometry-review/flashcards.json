@@ -175,8 +175,8 @@
   },
   {
    "id": "card-trig-20",
-   "front": "Euler's formulas for $\\cos$ and $\\sin$?",
-   "back": "$$\\cos\\theta=\\frac{e^{j\\theta}+e^{-j\\theta}}{2},\\qquad\\sin\\theta=\\frac{e^{j\\theta}-e^{-j\\theta}}{2j}$$",
+   "front": "Euler's formula?",
+   "back": "$$e^{j\\theta}=\\cos\\theta+j\\sin\\theta$$The point $e^{j\\theta}$ sits on the unit circle in the complex plane at angle $\\theta$: its real part is $\\cos\\theta$ and its imaginary part is $\\sin\\theta$.",
    "kind": "equation",
    "topics": [
     "trig"
@@ -184,6 +184,69 @@
   },
   {
    "id": "card-trig-21",
+   "front": "Euler's formulas for $\\cos$ and $\\sin$?",
+   "back": "$$\\cos\\theta=\\frac{e^{j\\theta}+e^{-j\\theta}}{2},\\qquad\\sin\\theta=\\frac{e^{j\\theta}-e^{-j\\theta}}{2j}$$Add or subtract $e^{j\\theta}$ and $e^{-j\\theta}$; the imaginary or real parts cancel.",
+   "kind": "equation",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-22",
+   "front": "Euler's identity, and $e^{j\\theta}$ at the quarter turns?",
+   "back": "$$e^{j\\pi}=-1,\\qquad e^{j\\pi/2}=j,\\qquad e^{-j\\pi/2}=-j,\\qquad e^{j2\\pi}=1$$Multiplying by $j$ rotates a phasor by $+90^\\circ$.",
+   "kind": "equation",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-23",
+   "front": "Magnitude and conjugate of $e^{j\\theta}$?",
+   "back": "$$|e^{j\\theta}|=1,\\qquad\\left(e^{j\\theta}\\right)^*=e^{-j\\theta}$$",
+   "kind": "equation",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-24",
+   "front": "Multiplying and dividing in exponential form?",
+   "back": "$$Ae^{j\\alpha}\\cdot Be^{j\\beta}=ABe^{j(\\alpha+\\beta)},\\qquad\\frac{Ae^{j\\alpha}}{Be^{j\\beta}}=\\frac{A}{B}e^{j(\\alpha-\\beta)}$$Magnitudes multiply and angles add.",
+   "kind": "equation",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-25",
+   "front": "De Moivre's theorem?",
+   "back": "$$\\left(\\cos\\theta+j\\sin\\theta\\right)^n=e^{jn\\theta}=\\cos n\\theta+j\\sin n\\theta$$",
+   "kind": "equation",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-26",
+   "front": "How do you get the angle-sum formulas from Euler's formula?",
+   "back": "$$e^{j(a+b)}=e^{ja}e^{jb}=(\\cos a+j\\sin a)(\\cos b+j\\sin b)$$Expand and match real and imaginary parts: $\\cos(a+b)=\\cos a\\cos b-\\sin a\\sin b$ and $\\sin(a+b)=\\sin a\\cos b+\\cos a\\sin b$.",
+   "kind": "concept",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-27",
+   "front": "Why does $\\cos\\omega t=\\mathrm{Re}\\{e^{j\\omega t}\\}$ matter?",
+   "back": "It is the basis of phasors. A sinusoid is the real part of a rotating complex number, so $d/dt$ becomes multiplication by $j\\omega$ and differential equations become algebra.",
+   "kind": "concept",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "card-trig-28",
    "front": "Hyperbolic functions?",
    "back": "$$\\cosh x=\\frac{e^x+e^{-x}}{2},\\quad\\sinh x=\\frac{e^x-e^{-x}}{2},\\quad\\tanh x=\\frac{\\sinh x}{\\cosh x}$$They appear in lossy lines, where $\\tan\\beta\\ell$ becomes $\\tanh\\gamma\\ell$.",
    "kind": "equation",
@@ -192,7 +255,7 @@
    ]
   },
   {
-   "id": "card-trig-22",
+   "id": "card-trig-29",
    "front": "Distance between two points in 3D?",
    "back": "$$d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}$$Pythagoras twice. It is the magnitude of the vector $\\mathbf{R}_{12}$.",
    "kind": "equation",
@@ -201,7 +264,7 @@
    ]
   },
   {
-   "id": "card-trig-23",
+   "id": "card-trig-30",
    "front": "Arc length and sector area?",
    "back": "$$s=r\\theta,\\qquad A=\\tfrac12r^2\\theta$$With $\\theta$ in radians. A full circle gives $2\\pi r$ and $\\pi r^2$.",
    "kind": "equation",
@@ -210,7 +273,7 @@
    ]
   },
   {
-   "id": "card-trig-24",
+   "id": "card-trig-31",
    "front": "Sphere: surface area and volume?",
    "back": "$$A=4\\pi r^2,\\qquad V=\\tfrac43\\pi r^3$$Note $dV/dr=A$: a sphere is built from thin shells.",
    "kind": "equation",
@@ -219,7 +282,7 @@
    ]
   },
   {
-   "id": "card-trig-25",
+   "id": "card-trig-32",
    "front": "Cylinder: side area and volume?",
    "back": "$$A_{\\text{side}}=2\\pi rh,\\qquad V=\\pi r^2h$$The side area is the Gaussian surface around a line charge.",
    "kind": "equation",
@@ -228,7 +291,7 @@
    ]
   },
   {
-   "id": "card-trig-26",
+   "id": "card-trig-33",
    "front": "Cross-section area of a coaxial cable's dielectric?",
    "back": "$$A=\\pi\\left(b^2-a^2\\right)$$Inner conductor radius $a$, outer radius $b$.",
    "kind": "equation",
@@ -237,7 +300,7 @@
    ]
   },
   {
-   "id": "card-trig-27",
+   "id": "card-trig-34",
    "front": "What is a solid angle?",
    "back": "$$\\Omega=\\frac{A}{R^2}\\ \\text{steradians}$$The 3D version of a radian: the area a cone cuts from a sphere, divided by $R^2$. A whole sphere is $4\\pi\\ \\text{sr}$.",
    "kind": "equation",
@@ -246,7 +309,7 @@
    ]
   },
   {
-   "id": "card-trig-28",
+   "id": "card-trig-35",
    "front": "Cylindrical and spherical to Cartesian?",
    "back": "$$x=r\\cos\\phi,\\quad y=r\\sin\\phi$$$$x=R\\sin\\theta\\cos\\phi,\\quad y=R\\sin\\theta\\sin\\phi,\\quad z=R\\cos\\theta$$$\\theta$ is measured from the $+z$ axis, $\\phi$ from $+x$ in the $xy$ plane.",
    "kind": "equation",
@@ -255,7 +318,7 @@
    ]
   },
   {
-   "id": "card-trig-29",
+   "id": "card-trig-36",
    "front": "Angle sum of a triangle, and similar triangles?",
    "back": "The angles add to $180^\\circ$. Triangles with the same angles are similar: their sides are in the same ratios, which is why $\\sin\\theta$ depends only on $\\theta$.",
    "kind": "concept",
@@ -264,7 +327,7 @@
    ]
   },
   {
-   "id": "card-trig-30",
+   "id": "card-trig-37",
    "front": "Ellipse with semi-axes $a$ and $b$?",
    "back": "$$\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1,\\qquad A=\\pi ab$$The shape traced by an elliptically polarized field.",
    "kind": "equation",

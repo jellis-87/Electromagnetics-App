@@ -46,7 +46,14 @@ C=[
 ("Law of cosines?",D(r"c^2=a^2+b^2-2ab\cos C")+"For any triangle; $C$ is the angle opposite side $c$. With $C=90^\\circ$ it is Pythagoras.","equation",T),
 ("Law of sines?",D(r"\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}"),"equation",T),
 ("Area of a triangle from two sides and the angle between?",D(r"A=\tfrac12ab\sin C"),"equation",T),
-("Euler's formulas for $\\cos$ and $\\sin$?",D(r"\cos\theta=\frac{e^{j\theta}+e^{-j\theta}}{2},\qquad\sin\theta=\frac{e^{j\theta}-e^{-j\theta}}{2j}"),"equation",T),
+("Euler's formula?",D(r"e^{j\theta}=\cos\theta+j\sin\theta")+"The point $e^{j\\theta}$ sits on the unit circle in the complex plane at angle $\\theta$: its real part is $\\cos\\theta$ and its imaginary part is $\\sin\\theta$.","equation",T),
+("Euler's formulas for $\\cos$ and $\\sin$?",D(r"\cos\theta=\frac{e^{j\theta}+e^{-j\theta}}{2},\qquad\sin\theta=\frac{e^{j\theta}-e^{-j\theta}}{2j}")+"Add or subtract $e^{j\\theta}$ and $e^{-j\\theta}$; the imaginary or real parts cancel.","equation",T),
+("Euler's identity, and $e^{j\\theta}$ at the quarter turns?",D(r"e^{j\pi}=-1,\qquad e^{j\pi/2}=j,\qquad e^{-j\pi/2}=-j,\qquad e^{j2\pi}=1")+"Multiplying by $j$ rotates a phasor by $+90^\\circ$.","equation",T),
+("Magnitude and conjugate of $e^{j\\theta}$?",D(r"|e^{j\theta}|=1,\qquad\left(e^{j\theta}\right)^*=e^{-j\theta}"),"equation",T),
+("Multiplying and dividing in exponential form?",D(r"Ae^{j\alpha}\cdot Be^{j\beta}=ABe^{j(\alpha+\beta)},\qquad\frac{Ae^{j\alpha}}{Be^{j\beta}}=\frac{A}{B}e^{j(\alpha-\beta)}")+"Magnitudes multiply and angles add.","equation",T),
+("De Moivre's theorem?",D(r"\left(\cos\theta+j\sin\theta\right)^n=e^{jn\theta}=\cos n\theta+j\sin n\theta"),"equation",T),
+("How do you get the angle-sum formulas from Euler's formula?",D(r"e^{j(a+b)}=e^{ja}e^{jb}=(\cos a+j\sin a)(\cos b+j\sin b)")+"Expand and match real and imaginary parts: $\\cos(a+b)=\\cos a\\cos b-\\sin a\\sin b$ and $\\sin(a+b)=\\sin a\\cos b+\\cos a\\sin b$.","concept",T),
+("Why does $\\cos\\omega t=\\mathrm{Re}\\{e^{j\\omega t}\\}$ matter?","It is the basis of phasors. A sinusoid is the real part of a rotating complex number, so $d/dt$ becomes multiplication by $j\\omega$ and differential equations become algebra.","concept",T),
 ("Hyperbolic functions?",D(r"\cosh x=\frac{e^x+e^{-x}}{2},\quad\sinh x=\frac{e^x-e^{-x}}{2},\quad\tanh x=\frac{\sinh x}{\cosh x}")+"They appear in lossy lines, where $\\tan\\beta\\ell$ becomes $\\tanh\\gamma\\ell$.","equation",T),
 ("Distance between two points in 3D?",D(r"d=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}")+"Pythagoras twice. It is the magnitude of the vector $\\mathbf{R}_{12}$.","equation",T),
 ("Arc length and sector area?",D(r"s=r\theta,\qquad A=\tfrac12r^2\theta")+"With $\\theta$ in radians. A full circle gives $2\\pi r$ and $\\pi r^2$.","equation",T),
@@ -73,6 +80,9 @@ G=[
 ("Steradian","\\text{sr}","","The unit of solid angle.",None,T),
 ("Hyperbolic functions","\\cosh,\\ \\sinh,\\ \\tanh","","Exponential cousins of the trig functions: $\\cosh x=\\tfrac12(e^x+e^{-x})$.",None,T),
 ("Similar triangles","","","Triangles with equal angles; their sides are proportional.","triangle",T),
+("Euler's formula","e^{j\\theta}","","Writes a point on the unit circle in the complex plane as a complex exponential.","unitcircle",T),
+("Complex exponential","Ae^{j\\theta}","","A complex number written as a magnitude $A$ and an angle $\\theta$; the exponential form of polar form.","unitcircle",T),
+("De Moivre's theorem","","","Raising $e^{j\\theta}$ to the $n$th power multiplies its angle by $n$.",None,T),
 ("Complementary angles","","","Two angles adding to $90^\\circ$. $\\sin\\theta=\\cos(90^\\circ-\\theta)$.","unitcircle",T),
 ]
 
@@ -204,5 +214,37 @@ add(difficulty=2,title="Why power pulses at twice the frequency",
  hints=["$\\cos^2\\theta=\\tfrac12(1+\\cos2\\theta)$."],
  steps=[D(r"p(t)=I_m^2R\cos^2\omega t=\frac{I_m^2R}{2}+\frac{I_m^2R}{2}\cos2\omega t"),"The power swings at $2\\omega$, between $0$ and $I_m^2R$, around its average $\\tfrac12I_m^2R$."],
  answers=[{"label":"P_{\\mathrm{av}}","value":r"\tfrac12I_m^2R"},{"label":"\\text{frequency}","value":r"2\omega"}],widget="unitcircle")
+
+import cmath
+z=cmath.exp(1j*math.pi/3); same(z.real,0.5); same(z.imag,math.sqrt(3)/2)
+add(difficulty=1,title="Evaluating e to the j theta",
+ prompt="Write $e^{j\\pi/3}$, $e^{-j\\pi/2}$ and $e^{j3\\pi/4}$ in rectangular form $x+jy$.",
+ hints=["$e^{j\\theta}=\\cos\\theta+j\\sin\\theta$. Use the unit-circle values."],
+ steps=[D(r"e^{j\pi/3}=\cos60^\circ+j\sin60^\circ=\tfrac12+j\tfrac{\sqrt3}{2}"),D(r"e^{-j\pi/2}=\cos(-90^\circ)+j\sin(-90^\circ)=-j"),D(r"e^{j3\pi/4}=\cos135^\circ+j\sin135^\circ=-\tfrac{\sqrt2}{2}+j\tfrac{\sqrt2}{2}")],
+ answers=[{"label":"e^{j\\pi/3}","value":f"\\tfrac12+j\\tfrac{{\\sqrt3}}{{2}}={tr(z.real)}+j{tr(z.imag)}"},{"label":"e^{-j\\pi/2}","value":"-j"},{"label":"e^{j3\\pi/4}","value":f"{tr(cmath.exp(3j*math.pi/4).real)}+j{tr(cmath.exp(3j*math.pi/4).imag)}"}],widget="unitcircle")
+same(cmath.exp(-1j*math.pi/2).imag,-1)
+
+w1=2*cmath.exp(1j*math.radians(30)); w2=4*cmath.exp(1j*math.radians(45)); pr_=w1*w2; qu=w2/w1
+same(abs(pr_),8); same(math.degrees(cmath.phase(pr_)),75); same(abs(qu),2); same(math.degrees(cmath.phase(qu)),15)
+add(difficulty=1,title="Multiplying in exponential form",
+ prompt="With $z_1=2e^{j30^\\circ}$ and $z_2=4e^{j45^\\circ}$, find $z_1z_2$ and $z_2/z_1$, then write $z_1z_2$ in rectangular form.",
+ hints=["Multiply magnitudes and add angles; divide magnitudes and subtract angles."],
+ steps=[D(r"z_1z_2=(2)(4)e^{j(30^\circ+45^\circ)}=8e^{j75^\circ}"),D(r"\frac{z_2}{z_1}=\frac42e^{j(45^\circ-30^\circ)}=2e^{j15^\circ}"),D(f"8e^{{j75^\\circ}}=8\\cos75^\\circ+j8\\sin75^\\circ={tc(pr_)}")],
+ answers=[{"label":"z_1z_2","value":f"8e^{{j75^\\circ}}={tc(pr_)}"},{"label":"z_2/z_1","value":"2e^{j15^\\circ}"}],widget=None,topics=["trig","phasors"])
+
+for a in (0.3,1.1,2.5):
+    same(Co(3*a),4*Co(a)**3-3*Co(a)); same(S(3*a),3*S(a)-4*S(a)**3)
+add(difficulty=2,title="Triple-angle formulas from De Moivre",
+ prompt="Use $(\\cos\\theta+j\\sin\\theta)^3=\\cos3\\theta+j\\sin3\\theta$ to find $\\cos3\\theta$ and $\\sin3\\theta$ in terms of $\\cos\\theta$ and $\\sin\\theta$.",
+ hints=["Expand the cube with the binomial theorem, using $j^2=-1$ and $j^3=-j$.","Match real parts and imaginary parts, then use $\\sin^2\\theta=1-\\cos^2\\theta$."],
+ steps=[D(r"(c+js)^3=c^3+3c^2(js)+3c(js)^2+(js)^3=\left(c^3-3cs^2\right)+j\left(3c^2s-s^3\right)"),D(r"\cos3\theta=\cos^3\theta-3\cos\theta\sin^2\theta=4\cos^3\theta-3\cos\theta"),D(r"\sin3\theta=3\cos^2\theta\sin\theta-\sin^3\theta=3\sin\theta-4\sin^3\theta")],
+ answers=[{"label":"\\cos3\\theta","value":r"4\cos^3\theta-3\cos\theta"},{"label":"\\sin3\\theta","value":r"3\sin\theta-4\sin^3\theta"}],widget=None)
+
+for a in (0.4,1.3,2.9): same(Co(a)**2,(1+Co(2*a))/2)
+add(difficulty=2,title="A power-reduction formula from Euler",
+ prompt="Use $\\cos\\theta=\\tfrac12\\left(e^{j\\theta}+e^{-j\\theta}\\right)$ to show that $\\cos^2\\theta=\\tfrac12(1+\\cos2\\theta)$.",
+ hints=["Square the sum. The cross term is $2e^{j\\theta}e^{-j\\theta}=2$."],
+ steps=[D(r"\cos^2\theta=\frac14\left(e^{j2\theta}+2+e^{-j2\theta}\right)"),D(r"=\frac12+\frac12\cdot\frac{e^{j2\theta}+e^{-j2\theta}}{2}=\frac12\left(1+\cos2\theta\right)")],
+ answers=[{"label":"\\cos^2\\theta","value":r"\tfrac12(1+\cos2\theta)"}],widget=None)
 
 write_unit("trig-geometry-review","Trigonometry and geometry review",C,G,P)

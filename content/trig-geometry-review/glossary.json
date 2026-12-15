@@ -158,6 +158,41 @@
    "figure": "similar"
   },
   {
+   "term": "Euler's formula",
+   "symbol": "e^{j\\theta}",
+   "units": "",
+   "definition": "Writes a point on the unit circle in the complex plane as a complex exponential.",
+   "widget": "unitcircle",
+   "topics": [
+    "trig"
+   ],
+   "equation": "e^{j\\theta}=\\cos\\theta+j\\sin\\theta\\qquad\\cos\\theta=\\frac{e^{j\\theta}+e^{-j\\theta}}{2}\\qquad\\sin\\theta=\\frac{e^{j\\theta}-e^{-j\\theta}}{2j}",
+   "figure": "polar"
+  },
+  {
+   "term": "Complex exponential",
+   "symbol": "Ae^{j\\theta}",
+   "units": "",
+   "definition": "A complex number written as a magnitude $A$ and an angle $\\theta$; the exponential form of polar form.",
+   "widget": "unitcircle",
+   "topics": [
+    "trig"
+   ],
+   "equation": "Ae^{j\\theta}=A\\cos\\theta+jA\\sin\\theta=A\\angle\\theta",
+   "figure": "polar"
+  },
+  {
+   "term": "De Moivre's theorem",
+   "symbol": "",
+   "units": "",
+   "definition": "Raising $e^{j\\theta}$ to the $n$th power multiplies its angle by $n$.",
+   "widget": null,
+   "topics": [
+    "trig"
+   ],
+   "equation": "\\left(e^{j\\theta}\\right)^n=e^{jn\\theta}=\\cos n\\theta+j\\sin n\\theta"
+  },
+  {
    "term": "Complementary angles",
    "symbol": "",
    "units": "",

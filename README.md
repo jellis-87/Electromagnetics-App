@@ -37,7 +37,7 @@ Everything is labeled by topic, not by textbook chapter. Each card, problem and 
 
 Every topic in the course now has content.
 
-Topics are listed in course order, after trigonometry, geometry and calculus reviews. Content so far: 301 flashcards, 127 quiz questions, 197 glossary terms, 182 practice problems (16 from the course practice sets with worked keys, 166 new).
+Topics are listed in course order, after trigonometry, geometry and calculus reviews. Content so far: 308 flashcards, 132 quiz questions, 200 glossary terms, 186 practice problems (16 from the course practice sets with worked keys, 170 new).
 
 ## The iPhone app
 

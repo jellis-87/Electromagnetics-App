@@ -477,6 +477,123 @@
    "topics": [
     "trig"
    ]
+  },
+  {
+   "id": "trig-18",
+   "difficulty": 1,
+   "title": "Evaluating e to the j theta",
+   "prompt": "Write $e^{j\\pi/3}$, $e^{-j\\pi/2}$ and $e^{j3\\pi/4}$ in rectangular form $x+jy$.",
+   "hints": [
+    "$e^{j\\theta}=\\cos\\theta+j\\sin\\theta$. Use the unit-circle values."
+   ],
+   "steps": [
+    "$$e^{j\\pi/3}=\\cos60^\\circ+j\\sin60^\\circ=\\tfrac12+j\\tfrac{\\sqrt3}{2}$$",
+    "$$e^{-j\\pi/2}=\\cos(-90^\\circ)+j\\sin(-90^\\circ)=-j$$",
+    "$$e^{j3\\pi/4}=\\cos135^\\circ+j\\sin135^\\circ=-\\tfrac{\\sqrt2}{2}+j\\tfrac{\\sqrt2}{2}$$"
+   ],
+   "answers": [
+    {
+     "label": "e^{j\\pi/3}",
+     "value": "\\tfrac12+j\\tfrac{\\sqrt3}{2}=0.500+j0.866"
+    },
+    {
+     "label": "e^{-j\\pi/2}",
+     "value": "-j"
+    },
+    {
+     "label": "e^{j3\\pi/4}",
+     "value": "-0.707+j0.707"
+    }
+   ],
+   "widget": "unitcircle",
+   "source": "original",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "trig-19",
+   "difficulty": 1,
+   "title": "Multiplying in exponential form",
+   "prompt": "With $z_1=2e^{j30^\\circ}$ and $z_2=4e^{j45^\\circ}$, find $z_1z_2$ and $z_2/z_1$, then write $z_1z_2$ in rectangular form.",
+   "hints": [
+    "Multiply magnitudes and add angles; divide magnitudes and subtract angles."
+   ],
+   "steps": [
+    "$$z_1z_2=(2)(4)e^{j(30^\\circ+45^\\circ)}=8e^{j75^\\circ}$$",
+    "$$\\frac{z_2}{z_1}=\\frac42e^{j(45^\\circ-30^\\circ)}=2e^{j15^\\circ}$$",
+    "$$8e^{j75^\\circ}=8\\cos75^\\circ+j8\\sin75^\\circ=2.07 + j7.73$$"
+   ],
+   "answers": [
+    {
+     "label": "z_1z_2",
+     "value": "8e^{j75^\\circ}=2.07 + j7.73"
+    },
+    {
+     "label": "z_2/z_1",
+     "value": "2e^{j15^\\circ}"
+    }
+   ],
+   "widget": null,
+   "source": "original",
+   "topics": [
+    "trig",
+    "phasors"
+   ]
+  },
+  {
+   "id": "trig-20",
+   "difficulty": 2,
+   "title": "Triple-angle formulas from De Moivre",
+   "prompt": "Use $(\\cos\\theta+j\\sin\\theta)^3=\\cos3\\theta+j\\sin3\\theta$ to find $\\cos3\\theta$ and $\\sin3\\theta$ in terms of $\\cos\\theta$ and $\\sin\\theta$.",
+   "hints": [
+    "Expand the cube with the binomial theorem, using $j^2=-1$ and $j^3=-j$.",
+    "Match real parts and imaginary parts, then use $\\sin^2\\theta=1-\\cos^2\\theta$."
+   ],
+   "steps": [
+    "$$(c+js)^3=c^3+3c^2(js)+3c(js)^2+(js)^3=\\left(c^3-3cs^2\\right)+j\\left(3c^2s-s^3\\right)$$",
+    "$$\\cos3\\theta=\\cos^3\\theta-3\\cos\\theta\\sin^2\\theta=4\\cos^3\\theta-3\\cos\\theta$$",
+    "$$\\sin3\\theta=3\\cos^2\\theta\\sin\\theta-\\sin^3\\theta=3\\sin\\theta-4\\sin^3\\theta$$"
+   ],
+   "answers": [
+    {
+     "label": "\\cos3\\theta",
+     "value": "4\\cos^3\\theta-3\\cos\\theta"
+    },
+    {
+     "label": "\\sin3\\theta",
+     "value": "3\\sin\\theta-4\\sin^3\\theta"
+    }
+   ],
+   "widget": null,
+   "source": "original",
+   "topics": [
+    "trig"
+   ]
+  },
+  {
+   "id": "trig-21",
+   "difficulty": 2,
+   "title": "A power-reduction formula from Euler",
+   "prompt": "Use $\\cos\\theta=\\tfrac12\\left(e^{j\\theta}+e^{-j\\theta}\\right)$ to show that $\\cos^2\\theta=\\tfrac12(1+\\cos2\\theta)$.",
+   "hints": [
+    "Square the sum. The cross term is $2e^{j\\theta}e^{-j\\theta}=2$."
+   ],
+   "steps": [
+    "$$\\cos^2\\theta=\\frac14\\left(e^{j2\\theta}+2+e^{-j2\\theta}\\right)$$",
+    "$$=\\frac12+\\frac12\\cdot\\frac{e^{j2\\theta}+e^{-j2\\theta}}{2}=\\frac12\\left(1+\\cos2\\theta\\right)$$"
+   ],
+   "answers": [
+    {
+     "label": "\\cos^2\\theta",
+     "value": "\\tfrac12(1+\\cos2\\theta)"
+    }
+   ],
+   "widget": null,
+   "source": "original",
+   "topics": [
+    "trig"
+   ]
   }
  ]
 }
