@@ -10,10 +10,10 @@
    ],
    "available": true,
    "counts": {
-    "cards": 25,
-    "problems": 14,
-    "terms": 13,
-    "quiz": 10
+    "cards": 36,
+    "problems": 22,
+    "terms": 15,
+    "quiz": 16
    }
   },
   {
@@ -572,6 +572,105 @@
    "id": "card-calculus-25",
    "front": "L'Hôpital's rule?",
    "back": "$$\\lim\\frac{f}{g}=\\lim\\frac{f'}{g'}$$When the limit is $0/0$ or $\\infty/\\infty$.",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-26",
+   "front": "What does an indefinite integral $\\int f(x)\\,dx$ mean?",
+   "back": "The whole family of antiderivatives $F(x)+C$: every function whose derivative is $f$. They differ only by the constant $C$, which shifts the curve up or down.",
+   "kind": "concept",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-27",
+   "front": "Why does an indefinite integral need $+C$?",
+   "back": "The derivative of a constant is zero, so $F(x)$ and $F(x)+C$ have the same derivative. An initial condition such as $F(0)=2$ fixes $C$.",
+   "kind": "concept",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-28",
+   "front": "How do you check an indefinite integral?",
+   "back": "Differentiate your answer. You should get back the integrand exactly.",
+   "kind": "concept",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-29",
+   "front": "Linearity of integrals?",
+   "back": "$$\\int\\big(af+bg\\big)\\,dx=a\\int f\\,dx+b\\int g\\,dx$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-30",
+   "front": "$\\int\\sin ax\\,dx$ and $\\int\\cos ax\\,dx$?",
+   "back": "$$\\int\\sin ax\\,dx=-\\frac{\\cos ax}{a}+C,\\qquad\\int\\cos ax\\,dx=\\frac{\\sin ax}{a}+C$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-31",
+   "front": "$\\int\\sec^2x\\,dx$ and $\\int\\tan x\\,dx$?",
+   "back": "$$\\int\\sec^2x\\,dx=\\tan x+C,\\qquad\\int\\tan x\\,dx=-\\ln|\\cos x|+C$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-32",
+   "front": "$\\int\\dfrac{dx}{ax+b}$?",
+   "back": "$$\\int\\frac{dx}{ax+b}=\\frac1a\\ln|ax+b|+C$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-33",
+   "front": "$\\int\\sin^2x\\,dx$ and $\\int\\cos^2x\\,dx$?",
+   "back": "$$\\int\\sin^2x\\,dx=\\frac x2-\\frac{\\sin2x}{4}+C$$$$\\int\\cos^2x\\,dx=\\frac x2+\\frac{\\sin2x}{4}+C$$From the half-angle identities.",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-34",
+   "front": "$\\int\\dfrac{dx}{\\sqrt{a^2-x^2}}$?",
+   "back": "$$\\int\\frac{dx}{\\sqrt{a^2-x^2}}=\\sin^{-1}\\frac xa+C$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-35",
+   "front": "$\\int\\dfrac{dx}{x^2-a^2}$? (partial fractions)",
+   "back": "$$\\int\\frac{dx}{x^2-a^2}=\\frac{1}{2a}\\ln\\left|\\frac{x-a}{x+a}\\right|+C$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-36",
+   "front": "$\\int e^{ax}\\sin bx\\,dx$?",
+   "back": "$$\\int e^{ax}\\sin bx\\,dx=\\frac{e^{ax}\\left(a\\sin bx-b\\cos bx\\right)}{a^2+b^2}+C$$By parts twice; the original integral reappears and you solve for it.",
    "kind": "equation",
    "topics": [
     "calculus"
@@ -3094,6 +3193,210 @@
     "calculus"
    ],
    "titleText": "Small changes with the differential"
+  },
+  {
+   "id": "calculus-15",
+   "difficulty": 1,
+   "title": "Term by term",
+   "prompt": "Find $\\displaystyle\\int\\left(3x^2-\\frac4x+2e^{2x}\\right)dx$.",
+   "hints": [
+    "Integrate each term separately; one constant $C$ covers them all."
+   ],
+   "steps": [
+    "$$\\int3x^2\\,dx=x^3,\\qquad\\int\\frac4x\\,dx=4\\ln|x|,\\qquad\\int2e^{2x}\\,dx=e^{2x}$$",
+    "$$\\int\\left(3x^2-\\frac4x+2e^{2x}\\right)dx=x^3-4\\ln|x|+e^{2x}+C$$",
+    "Check: the derivative is $3x^2-4/x+2e^{2x}$."
+   ],
+   "answers": [
+    {
+     "label": "I",
+     "value": "x^3-4\\ln|x|+e^{2x}+C"
+    }
+   ],
+   "widget": "calcviz",
+   "source": "original",
+   "topics": [
+    "calculus"
+   ],
+   "titleText": "Term by term"
+  },
+  {
+   "id": "calculus-16",
+   "difficulty": 1,
+   "title": "A shifted cosine",
+   "prompt": "Find $\\displaystyle\\int\\cos(3x+1)\\,dx$.",
+   "hints": [
+    "Let $u=3x+1$, so $dx=du/3$."
+   ],
+   "steps": [
+    "$$\\int\\cos u\\,\\frac{du}{3}=\\frac{\\sin u}{3}+C=\\frac{\\sin(3x+1)}{3}+C$$"
+   ],
+   "answers": [
+    {
+     "label": "I",
+     "value": "\\tfrac13\\sin(3x+1)+C"
+    }
+   ],
+   "widget": "calcviz",
+   "source": "original",
+   "topics": [
+    "calculus"
+   ],
+   "titleText": "A shifted cosine"
+  },
+  {
+   "id": "calculus-17",
+   "difficulty": 2,
+   "title": "Sine squared",
+   "prompt": "Find $\\displaystyle\\int\\sin^2x\\,dx$.",
+   "hints": [
+    "Use $\\sin^2x=\\tfrac12(1-\\cos2x)$ first."
+   ],
+   "steps": [
+    "$$\\int\\sin^2x\\,dx=\\int\\frac{1-\\cos2x}{2}\\,dx=\\frac x2-\\frac{\\sin2x}{4}+C$$"
+   ],
+   "answers": [
+    {
+     "label": "I",
+     "value": "\\frac x2-\\frac{\\sin2x}{4}+C"
+    }
+   ],
+   "widget": "calcviz",
+   "source": "original",
+   "topics": [
+    "calculus"
+   ],
+   "titleText": "Sine squared"
+  },
+  {
+   "id": "calculus-18",
+   "difficulty": 1,
+   "title": "Substitution in an indefinite integral",
+   "prompt": "Find $\\displaystyle\\int x\\sqrt{x^2+1}\\,dx$.",
+   "hints": [
+    "$u=x^2+1$, $du=2x\\,dx$. Put $x$ back at the end."
+   ],
+   "steps": [
+    "$$\\int\\sqrt u\\,\\frac{du}{2}=\\frac12\\cdot\\frac23u^{3/2}+C$$",
+    "$$=\\frac13\\left(x^2+1\\right)^{3/2}+C$$"
+   ],
+   "answers": [
+    {
+     "label": "I",
+     "value": "\\tfrac13(x^2+1)^{3/2}+C"
+    }
+   ],
+   "widget": null,
+   "source": "original",
+   "topics": [
+    "calculus"
+   ],
+   "titleText": "Substitution in an indefinite integral"
+  },
+  {
+   "id": "calculus-19",
+   "difficulty": 2,
+   "title": "Partial fractions",
+   "prompt": "Find $\\displaystyle\\int\\frac{dx}{x^2-1}$.",
+   "hints": [
+    "Write $\\dfrac{1}{(x-1)(x+1)}=\\dfrac{A}{x-1}+\\dfrac{B}{x+1}$ and solve for $A$ and $B$."
+   ],
+   "steps": [
+    "$$1=A(x+1)+B(x-1):\\quad x=1\\Rightarrow A=\\tfrac12,\\quad x=-1\\Rightarrow B=-\\tfrac12$$",
+    "$$\\int\\left(\\frac{1/2}{x-1}-\\frac{1/2}{x+1}\\right)dx=\\frac12\\ln|x-1|-\\frac12\\ln|x+1|+C$$",
+    "$$=\\frac12\\ln\\left|\\frac{x-1}{x+1}\\right|+C$$"
+   ],
+   "answers": [
+    {
+     "label": "I",
+     "value": "\\frac12\\ln\\left|\\frac{x-1}{x+1}\\right|+C"
+    }
+   ],
+   "widget": null,
+   "source": "original",
+   "topics": [
+    "calculus"
+   ],
+   "titleText": "Partial fractions"
+  },
+  {
+   "id": "calculus-20",
+   "difficulty": 3,
+   "title": "The integral that comes back",
+   "prompt": "Find $\\displaystyle\\int e^x\\sin x\\,dx$.",
+   "hints": [
+    "Integrate by parts twice. After the second time, the original integral appears on the right.",
+    "Call the integral $I$, move it to the left side and solve."
+   ],
+   "steps": [
+    "$$I=\\int e^x\\sin x\\,dx=e^x\\sin x-\\int e^x\\cos x\\,dx$$",
+    "$$\\int e^x\\cos x\\,dx=e^x\\cos x+\\int e^x\\sin x\\,dx=e^x\\cos x+I$$",
+    "$$I=e^x\\sin x-e^x\\cos x-I\\ \\Rightarrow\\ 2I=e^x(\\sin x-\\cos x)$$",
+    "$$I=\\frac{e^x(\\sin x-\\cos x)}{2}+C$$"
+   ],
+   "answers": [
+    {
+     "label": "I",
+     "value": "\\tfrac12e^x(\\sin x-\\cos x)+C"
+    }
+   ],
+   "widget": null,
+   "source": "original",
+   "topics": [
+    "calculus"
+   ],
+   "titleText": "The integral that comes back"
+  },
+  {
+   "id": "calculus-21",
+   "difficulty": 2,
+   "title": "An inverse sine",
+   "prompt": "Find $\\displaystyle\\int\\frac{dx}{\\sqrt{4-x^2}}$.",
+   "hints": [
+    "Match it to $\\int dx/\\sqrt{a^2-x^2}$, or substitute $x=2\\sin\\theta$."
+   ],
+   "steps": [
+    "$$x=2\\sin\\theta,\\quad dx=2\\cos\\theta\\,d\\theta,\\quad\\sqrt{4-x^2}=2\\cos\\theta$$",
+    "$$\\int\\frac{2\\cos\\theta\\,d\\theta}{2\\cos\\theta}=\\theta+C=\\sin^{-1}\\frac x2+C$$"
+   ],
+   "answers": [
+    {
+     "label": "I",
+     "value": "\\sin^{-1}(x/2)+C"
+    }
+   ],
+   "widget": null,
+   "source": "original",
+   "topics": [
+    "calculus"
+   ],
+   "titleText": "An inverse sine"
+  },
+  {
+   "id": "calculus-22",
+   "difficulty": 1,
+   "title": "Fixing the constant",
+   "prompt": "Find $F(x)$ if $F'(x)=6x+\\cos x$ and $F(0)=2$.",
+   "hints": [
+    "Integrate to get the family $F(x)+C$, then use $F(0)=2$ to pick $C$."
+   ],
+   "steps": [
+    "$$F(x)=\\int(6x+\\cos x)\\,dx=3x^2+\\sin x+C$$",
+    "$$F(0)=0+0+C=2\\ \\Rightarrow\\ C=2$$",
+    "$$F(x)=3x^2+\\sin x+2$$"
+   ],
+   "answers": [
+    {
+     "label": "F(x)",
+     "value": "3x^2+\\sin x+2"
+    }
+   ],
+   "widget": "calcviz",
+   "source": "original",
+   "topics": [
+    "calculus"
+   ],
+   "titleText": "Fixing the constant"
   },
   {
    "id": "conductors-01",
@@ -7763,6 +8066,26 @@
    ]
   },
   {
+   "term": "Indefinite integral",
+   "symbol": "\\int f\\,dx",
+   "units": "",
+   "definition": "The family of all antiderivatives, $F(x)+C$.",
+   "widget": "calcviz",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "term": "Partial fractions",
+   "symbol": "",
+   "units": "",
+   "definition": "Splitting a rational function into simple fractions that integrate to logs and inverse tangents.",
+   "widget": null,
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
    "term": "Definite integral",
    "symbol": "\\int_a^bf\\,dx",
    "units": "",
@@ -9661,6 +9984,96 @@
    ],
    "answer": 0,
    "explain": "$(1+x)^n\\approx1+nx$ with $n=\\tfrac12$.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-11",
+   "question": "What is $\\int\\cos 2x\\,dx$?",
+   "choices": [
+    "$\\tfrac12\\sin 2x+C$",
+    "$2\\sin 2x+C$",
+    "$-\\tfrac12\\sin 2x+C$",
+    "$\\sin 2x+C$"
+   ],
+   "answer": 0,
+   "explain": "Undo the chain rule: $\\frac{d}{dx}\\sin 2x=2\\cos 2x$, so divide by 2.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-12",
+   "question": "What is $\\int\\dfrac{dx}{x}$?",
+   "choices": [
+    "$\\ln|x|+C$",
+    "$-\\dfrac{1}{x^2}+C$",
+    "$\\ln x^2+C$",
+    "$\\dfrac{x^0}{0}+C$"
+   ],
+   "answer": 0,
+   "explain": "The power rule fails at $n=-1$; the logarithm fills the gap, with $|x|$ so it also works for $x<0$.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-13",
+   "question": "Why does an indefinite integral carry $+C$?",
+   "choices": [
+    "Every function with the same derivative differs by a constant",
+    "$C$ is the value of the integral at $x=0$",
+    "It accounts for rounding error",
+    "It is only needed for definite integrals"
+   ],
+   "answer": 0,
+   "explain": "$\\frac{d}{dx}C=0$, so $F(x)+C$ is a whole family of antiderivatives.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-14",
+   "question": "What is $\\int\\sec^2\\theta\\,d\\theta$?",
+   "choices": [
+    "$\\tan\\theta+C$",
+    "$\\sec\\theta\\tan\\theta+C$",
+    "$\\tfrac13\\sec^3\\theta+C$",
+    "$-\\cot\\theta+C$"
+   ],
+   "answer": 0,
+   "explain": "$\\frac{d}{d\\theta}\\tan\\theta=\\sec^2\\theta$.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-15",
+   "question": "What is $\\int\\sin^2x\\,dx$?",
+   "choices": [
+    "$\\dfrac{x}{2}-\\dfrac{\\sin 2x}{4}+C$",
+    "$\\dfrac{\\sin^3x}{3}+C$",
+    "$\\dfrac{x}{2}+\\dfrac{\\sin 2x}{4}+C$",
+    "$-\\cos^2x+C$"
+   ],
+   "answer": 0,
+   "explain": "Use $\\sin^2x=\\tfrac12(1-\\cos 2x)$ and integrate term by term.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-16",
+   "question": "How can you check an indefinite integral?",
+   "choices": [
+    "Differentiate the answer and compare with the integrand",
+    "Integrate the answer again",
+    "Set $C=0$ and evaluate at $x=0$",
+    "Compare it with the area under the curve"
+   ],
+   "answer": 0,
+   "explain": "If $F'(x)=f(x)$, then $F$ is an antiderivative of $f$.",
    "topics": [
     "calculus"
    ]

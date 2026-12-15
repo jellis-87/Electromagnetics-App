@@ -53,6 +53,26 @@
    ]
   },
   {
+   "term": "Indefinite integral",
+   "symbol": "\\int f\\,dx",
+   "units": "",
+   "definition": "The family of all antiderivatives, $F(x)+C$.",
+   "widget": "calcviz",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "term": "Partial fractions",
+   "symbol": "",
+   "units": "",
+   "definition": "Splitting a rational function into simple fractions that integrate to logs and inverse tangents.",
+   "widget": null,
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
    "term": "Definite integral",
    "symbol": "\\int_a^bf\\,dx",
    "units": "",

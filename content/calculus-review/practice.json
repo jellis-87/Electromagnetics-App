@@ -388,6 +388,202 @@
    "topics": [
     "calculus"
    ]
+  },
+  {
+   "id": "calculus-15",
+   "difficulty": 1,
+   "title": "Term by term",
+   "prompt": "Find $\\displaystyle\\int\\left(3x^2-\\frac4x+2e^{2x}\\right)dx$.",
+   "hints": [
+    "Integrate each term separately; one constant $C$ covers them all."
+   ],
+   "steps": [
+    "$$\\int3x^2\\,dx=x^3,\\qquad\\int\\frac4x\\,dx=4\\ln|x|,\\qquad\\int2e^{2x}\\,dx=e^{2x}$$",
+    "$$\\int\\left(3x^2-\\frac4x+2e^{2x}\\right)dx=x^3-4\\ln|x|+e^{2x}+C$$",
+    "Check: the derivative is $3x^2-4/x+2e^{2x}$."
+   ],
+   "answers": [
+    {
+     "label": "I",
+     "value": "x^3-4\\ln|x|+e^{2x}+C"
+    }
+   ],
+   "widget": "calcviz",
+   "source": "original",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "calculus-16",
+   "difficulty": 1,
+   "title": "A shifted cosine",
+   "prompt": "Find $\\displaystyle\\int\\cos(3x+1)\\,dx$.",
+   "hints": [
+    "Let $u=3x+1$, so $dx=du/3$."
+   ],
+   "steps": [
+    "$$\\int\\cos u\\,\\frac{du}{3}=\\frac{\\sin u}{3}+C=\\frac{\\sin(3x+1)}{3}+C$$"
+   ],
+   "answers": [
+    {
+     "label": "I",
+     "value": "\\tfrac13\\sin(3x+1)+C"
+    }
+   ],
+   "widget": "calcviz",
+   "source": "original",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "calculus-17",
+   "difficulty": 2,
+   "title": "Sine squared",
+   "prompt": "Find $\\displaystyle\\int\\sin^2x\\,dx$.",
+   "hints": [
+    "Use $\\sin^2x=\\tfrac12(1-\\cos2x)$ first."
+   ],
+   "steps": [
+    "$$\\int\\sin^2x\\,dx=\\int\\frac{1-\\cos2x}{2}\\,dx=\\frac x2-\\frac{\\sin2x}{4}+C$$"
+   ],
+   "answers": [
+    {
+     "label": "I",
+     "value": "\\frac x2-\\frac{\\sin2x}{4}+C"
+    }
+   ],
+   "widget": "calcviz",
+   "source": "original",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "calculus-18",
+   "difficulty": 1,
+   "title": "Substitution in an indefinite integral",
+   "prompt": "Find $\\displaystyle\\int x\\sqrt{x^2+1}\\,dx$.",
+   "hints": [
+    "$u=x^2+1$, $du=2x\\,dx$. Put $x$ back at the end."
+   ],
+   "steps": [
+    "$$\\int\\sqrt u\\,\\frac{du}{2}=\\frac12\\cdot\\frac23u^{3/2}+C$$",
+    "$$=\\frac13\\left(x^2+1\\right)^{3/2}+C$$"
+   ],
+   "answers": [
+    {
+     "label": "I",
+     "value": "\\tfrac13(x^2+1)^{3/2}+C"
+    }
+   ],
+   "widget": null,
+   "source": "original",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "calculus-19",
+   "difficulty": 2,
+   "title": "Partial fractions",
+   "prompt": "Find $\\displaystyle\\int\\frac{dx}{x^2-1}$.",
+   "hints": [
+    "Write $\\dfrac{1}{(x-1)(x+1)}=\\dfrac{A}{x-1}+\\dfrac{B}{x+1}$ and solve for $A$ and $B$."
+   ],
+   "steps": [
+    "$$1=A(x+1)+B(x-1):\\quad x=1\\Rightarrow A=\\tfrac12,\\quad x=-1\\Rightarrow B=-\\tfrac12$$",
+    "$$\\int\\left(\\frac{1/2}{x-1}-\\frac{1/2}{x+1}\\right)dx=\\frac12\\ln|x-1|-\\frac12\\ln|x+1|+C$$",
+    "$$=\\frac12\\ln\\left|\\frac{x-1}{x+1}\\right|+C$$"
+   ],
+   "answers": [
+    {
+     "label": "I",
+     "value": "\\frac12\\ln\\left|\\frac{x-1}{x+1}\\right|+C"
+    }
+   ],
+   "widget": null,
+   "source": "original",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "calculus-20",
+   "difficulty": 3,
+   "title": "The integral that comes back",
+   "prompt": "Find $\\displaystyle\\int e^x\\sin x\\,dx$.",
+   "hints": [
+    "Integrate by parts twice. After the second time, the original integral appears on the right.",
+    "Call the integral $I$, move it to the left side and solve."
+   ],
+   "steps": [
+    "$$I=\\int e^x\\sin x\\,dx=e^x\\sin x-\\int e^x\\cos x\\,dx$$",
+    "$$\\int e^x\\cos x\\,dx=e^x\\cos x+\\int e^x\\sin x\\,dx=e^x\\cos x+I$$",
+    "$$I=e^x\\sin x-e^x\\cos x-I\\ \\Rightarrow\\ 2I=e^x(\\sin x-\\cos x)$$",
+    "$$I=\\frac{e^x(\\sin x-\\cos x)}{2}+C$$"
+   ],
+   "answers": [
+    {
+     "label": "I",
+     "value": "\\tfrac12e^x(\\sin x-\\cos x)+C"
+    }
+   ],
+   "widget": null,
+   "source": "original",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "calculus-21",
+   "difficulty": 2,
+   "title": "An inverse sine",
+   "prompt": "Find $\\displaystyle\\int\\frac{dx}{\\sqrt{4-x^2}}$.",
+   "hints": [
+    "Match it to $\\int dx/\\sqrt{a^2-x^2}$, or substitute $x=2\\sin\\theta$."
+   ],
+   "steps": [
+    "$$x=2\\sin\\theta,\\quad dx=2\\cos\\theta\\,d\\theta,\\quad\\sqrt{4-x^2}=2\\cos\\theta$$",
+    "$$\\int\\frac{2\\cos\\theta\\,d\\theta}{2\\cos\\theta}=\\theta+C=\\sin^{-1}\\frac x2+C$$"
+   ],
+   "answers": [
+    {
+     "label": "I",
+     "value": "\\sin^{-1}(x/2)+C"
+    }
+   ],
+   "widget": null,
+   "source": "original",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "calculus-22",
+   "difficulty": 1,
+   "title": "Fixing the constant",
+   "prompt": "Find $F(x)$ if $F'(x)=6x+\\cos x$ and $F(0)=2$.",
+   "hints": [
+    "Integrate to get the family $F(x)+C$, then use $F(0)=2$ to pick $C$."
+   ],
+   "steps": [
+    "$$F(x)=\\int(6x+\\cos x)\\,dx=3x^2+\\sin x+C$$",
+    "$$F(0)=0+0+C=2\\ \\Rightarrow\\ C=2$$",
+    "$$F(x)=3x^2+\\sin x+2$$"
+   ],
+   "answers": [
+    {
+     "label": "F(x)",
+     "value": "3x^2+\\sin x+2"
+    }
+   ],
+   "widget": "calcviz",
+   "source": "original",
+   "topics": [
+    "calculus"
+   ]
   }
  ]
 }

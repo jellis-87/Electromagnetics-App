@@ -151,6 +151,96 @@
    "topics": [
     "calculus"
    ]
+  },
+  {
+   "id": "quiz-calculus-11",
+   "question": "What is $\\int\\cos 2x\\,dx$?",
+   "choices": [
+    "$\\tfrac12\\sin 2x+C$",
+    "$2\\sin 2x+C$",
+    "$-\\tfrac12\\sin 2x+C$",
+    "$\\sin 2x+C$"
+   ],
+   "answer": 0,
+   "explain": "Undo the chain rule: $\\frac{d}{dx}\\sin 2x=2\\cos 2x$, so divide by 2.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-12",
+   "question": "What is $\\int\\dfrac{dx}{x}$?",
+   "choices": [
+    "$\\ln|x|+C$",
+    "$-\\dfrac{1}{x^2}+C$",
+    "$\\ln x^2+C$",
+    "$\\dfrac{x^0}{0}+C$"
+   ],
+   "answer": 0,
+   "explain": "The power rule fails at $n=-1$; the logarithm fills the gap, with $|x|$ so it also works for $x<0$.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-13",
+   "question": "Why does an indefinite integral carry $+C$?",
+   "choices": [
+    "Every function with the same derivative differs by a constant",
+    "$C$ is the value of the integral at $x=0$",
+    "It accounts for rounding error",
+    "It is only needed for definite integrals"
+   ],
+   "answer": 0,
+   "explain": "$\\frac{d}{dx}C=0$, so $F(x)+C$ is a whole family of antiderivatives.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-14",
+   "question": "What is $\\int\\sec^2\\theta\\,d\\theta$?",
+   "choices": [
+    "$\\tan\\theta+C$",
+    "$\\sec\\theta\\tan\\theta+C$",
+    "$\\tfrac13\\sec^3\\theta+C$",
+    "$-\\cot\\theta+C$"
+   ],
+   "answer": 0,
+   "explain": "$\\frac{d}{d\\theta}\\tan\\theta=\\sec^2\\theta$.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-15",
+   "question": "What is $\\int\\sin^2x\\,dx$?",
+   "choices": [
+    "$\\dfrac{x}{2}-\\dfrac{\\sin 2x}{4}+C$",
+    "$\\dfrac{\\sin^3x}{3}+C$",
+    "$\\dfrac{x}{2}+\\dfrac{\\sin 2x}{4}+C$",
+    "$-\\cos^2x+C$"
+   ],
+   "answer": 0,
+   "explain": "Use $\\sin^2x=\\tfrac12(1-\\cos 2x)$ and integrate term by term.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-16",
+   "question": "How can you check an indefinite integral?",
+   "choices": [
+    "Differentiate the answer and compare with the integrand",
+    "Integrate the answer again",
+    "Set $C=0$ and evaluate at $x=0$",
+    "Compare it with the area under the curve"
+   ],
+   "answer": 0,
+   "explain": "If $F'(x)=f(x)$, then $F$ is an antiderivative of $f$.",
+   "topics": [
+    "calculus"
+   ]
   }
  ]
 }

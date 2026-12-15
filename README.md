@@ -36,7 +36,7 @@ Everything is labeled by topic, not by textbook chapter. Each card, problem and 
 
 Every topic in the course now has content.
 
-Topics are listed in course order, after a calculus review. Content so far: 260 flashcards, 108 quiz questions, 180 glossary terms, 155 practice problems (16 from the course practice sets with worked keys, 139 new).
+Topics are listed in course order, after a calculus review. Content so far: 271 flashcards, 114 quiz questions, 182 glossary terms, 163 practice problems (16 from the course practice sets with worked keys, 147 new).
 
 ## The iPhone app
 

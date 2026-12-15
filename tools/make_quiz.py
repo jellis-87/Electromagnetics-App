@@ -27,6 +27,12 @@ q(F,T,"What is $\\displaystyle\\int_0^{2\\pi}\\cos^2\\theta\\,d\\theta$?","$\\pi
 q(F,T,"To integrate over a disk in polar coordinates, $dA=$","$r\\,dr\\,d\\phi$",["$dr\\,d\\phi$","$r^2\\,dr\\,d\\phi$","$dr\\,d\\phi/r$"],"A patch has sides $dr$ and $r\\,d\\phi$.")
 q(F,T,"Which substitution suits $\\int\\dfrac{x\\,dx}{(x^2+a^2)^{3/2}}$?","$u=x^2+a^2$",["$u=x$","$x=a\\sin\\theta$","$u=(x^2+a^2)^{3/2}$"],"Then $du=2x\\,dx$ and the integral becomes $\\tfrac12\\int u^{-3/2}du$.")
 q(F,T,"For small $x$, $\\sqrt{1+x}\\approx$","$1+x/2$",["$1+x$","$1+2x$","$1-x/2$"],"$(1+x)^n\\approx1+nx$ with $n=\\tfrac12$.")
+q(F,T,"What is $\\int\\cos 2x\\,dx$?","$\\tfrac12\\sin 2x+C$",["$2\\sin 2x+C$","$-\\tfrac12\\sin 2x+C$","$\\sin 2x+C$"],"Undo the chain rule: $\\frac{d}{dx}\\sin 2x=2\\cos 2x$, so divide by 2.")
+q(F,T,"What is $\\int\\dfrac{dx}{x}$?","$\\ln|x|+C$",["$-\\dfrac{1}{x^2}+C$","$\\ln x^2+C$","$\\dfrac{x^0}{0}+C$"],"The power rule fails at $n=-1$; the logarithm fills the gap, with $|x|$ so it also works for $x<0$.")
+q(F,T,"Why does an indefinite integral carry $+C$?","Every function with the same derivative differs by a constant",["$C$ is the value of the integral at $x=0$","It accounts for rounding error","It is only needed for definite integrals"],"$\\frac{d}{dx}C=0$, so $F(x)+C$ is a whole family of antiderivatives.")
+q(F,T,"What is $\\int\\sec^2\\theta\\,d\\theta$?","$\\tan\\theta+C$",["$\\sec\\theta\\tan\\theta+C$","$\\tfrac13\\sec^3\\theta+C$","$-\\cot\\theta+C$"],"$\\frac{d}{d\\theta}\\tan\\theta=\\sec^2\\theta$.")
+q(F,T,"What is $\\int\\sin^2x\\,dx$?","$\\dfrac{x}{2}-\\dfrac{\\sin 2x}{4}+C$",["$\\dfrac{\\sin^3x}{3}+C$","$\\dfrac{x}{2}+\\dfrac{\\sin 2x}{4}+C$","$-\\cos^2x+C$"],"Use $\\sin^2x=\\tfrac12(1-\\cos 2x)$ and integrate term by term.")
+q(F,T,"How can you check an indefinite integral?","Differentiate the answer and compare with the integrand",["Integrate the answer again","Set $C=0$ and evaluate at $x=0$","Compare it with the area under the curve"],"If $F'(x)=f(x)$, then $F$ is an antiderivative of $f$.")
 
 # ---------------- Fields and phasors ----------------
 F,T="fields-and-phasors",["phasors"]

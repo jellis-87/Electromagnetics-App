@@ -226,6 +226,105 @@
    "topics": [
     "calculus"
    ]
+  },
+  {
+   "id": "card-calculus-26",
+   "front": "What does an indefinite integral $\\int f(x)\\,dx$ mean?",
+   "back": "The whole family of antiderivatives $F(x)+C$: every function whose derivative is $f$. They differ only by the constant $C$, which shifts the curve up or down.",
+   "kind": "concept",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-27",
+   "front": "Why does an indefinite integral need $+C$?",
+   "back": "The derivative of a constant is zero, so $F(x)$ and $F(x)+C$ have the same derivative. An initial condition such as $F(0)=2$ fixes $C$.",
+   "kind": "concept",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-28",
+   "front": "How do you check an indefinite integral?",
+   "back": "Differentiate your answer. You should get back the integrand exactly.",
+   "kind": "concept",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-29",
+   "front": "Linearity of integrals?",
+   "back": "$$\\int\\big(af+bg\\big)\\,dx=a\\int f\\,dx+b\\int g\\,dx$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-30",
+   "front": "$\\int\\sin ax\\,dx$ and $\\int\\cos ax\\,dx$?",
+   "back": "$$\\int\\sin ax\\,dx=-\\frac{\\cos ax}{a}+C,\\qquad\\int\\cos ax\\,dx=\\frac{\\sin ax}{a}+C$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-31",
+   "front": "$\\int\\sec^2x\\,dx$ and $\\int\\tan x\\,dx$?",
+   "back": "$$\\int\\sec^2x\\,dx=\\tan x+C,\\qquad\\int\\tan x\\,dx=-\\ln|\\cos x|+C$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-32",
+   "front": "$\\int\\dfrac{dx}{ax+b}$?",
+   "back": "$$\\int\\frac{dx}{ax+b}=\\frac1a\\ln|ax+b|+C$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-33",
+   "front": "$\\int\\sin^2x\\,dx$ and $\\int\\cos^2x\\,dx$?",
+   "back": "$$\\int\\sin^2x\\,dx=\\frac x2-\\frac{\\sin2x}{4}+C$$$$\\int\\cos^2x\\,dx=\\frac x2+\\frac{\\sin2x}{4}+C$$From the half-angle identities.",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-34",
+   "front": "$\\int\\dfrac{dx}{\\sqrt{a^2-x^2}}$?",
+   "back": "$$\\int\\frac{dx}{\\sqrt{a^2-x^2}}=\\sin^{-1}\\frac xa+C$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-35",
+   "front": "$\\int\\dfrac{dx}{x^2-a^2}$? (partial fractions)",
+   "back": "$$\\int\\frac{dx}{x^2-a^2}=\\frac{1}{2a}\\ln\\left|\\frac{x-a}{x+a}\\right|+C$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-36",
+   "front": "$\\int e^{ax}\\sin bx\\,dx$?",
+   "back": "$$\\int e^{ax}\\sin bx\\,dx=\\frac{e^{ax}\\left(a\\sin bx-b\\cos bx\\right)}{a^2+b^2}+C$$By parts twice; the original integral reappears and you solve for it.",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
   }
  ]
 }
