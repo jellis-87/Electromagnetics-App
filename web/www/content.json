@@ -14011,6 +14011,152 @@
       ]
      ]
     ],
+    "tl": [
+     "Logarithms and exponentials",
+     [
+      [
+       "Definitions",
+       [
+        [
+         "Logarithm",
+         "y = \\log_b x \\iff b^y = x,\\quad x > 0,\\ b > 0,\\ b \\ne 1"
+        ],
+        [
+         "Natural log",
+         "\\ln x = \\log_e x,\\quad e \\approx 2.71828"
+        ],
+        [
+         "Inverses",
+         "b^{\\log_b x} = x,\\quad \\log_b b^x = x,\\quad e^{\\ln x} = x"
+        ],
+        [
+         "Special values",
+         "\\log_b 1 = 0,\\quad \\log_b b = 1,\\quad \\ln e = 1,\\quad \\ln 1 = 0"
+        ]
+       ]
+      ],
+      [
+       "Log rules",
+       [
+        [
+         "Product",
+         "\\log_b (xy) = \\log_b x + \\log_b y"
+        ],
+        [
+         "Quotient",
+         "\\log_b \\frac{x}{y} = \\log_b x - \\log_b y"
+        ],
+        [
+         "Power",
+         "\\log_b x^n = n\\log_b x"
+        ],
+        [
+         "Reciprocal",
+         "\\log_b \\frac{1}{x} = -\\log_b x"
+        ],
+        [
+         "Root",
+         "\\log_b \\sqrt[n]{x} = \\frac{1}{n}\\log_b x"
+        ],
+        [
+         "Change of base",
+         "\\log_b x = \\frac{\\ln x}{\\ln b} = \\frac{\\log_{10} x}{\\log_{10} b}"
+        ],
+        [
+         "Swap base",
+         "\\log_b a = \\frac{1}{\\log_a b}"
+        ],
+        [
+         "Base 10 and e",
+         "\\ln x \\approx 2.3026\\,\\log_{10} x,\\quad \\log_{10} x \\approx 0.4343\\,\\ln x"
+        ]
+       ]
+      ],
+      [
+       "Exponent rules",
+       [
+        [
+         "Product",
+         "b^x b^y = b^{x+y}"
+        ],
+        [
+         "Quotient",
+         "\\frac{b^x}{b^y} = b^{x-y}"
+        ],
+        [
+         "Power",
+         "(b^x)^y = b^{xy},\\quad (ab)^x = a^x b^x"
+        ],
+        [
+         "Zero and negative",
+         "b^0 = 1,\\quad b^{-x} = \\frac{1}{b^x}"
+        ],
+        [
+         "Any base as e",
+         "b^x = e^{x\\ln b}"
+        ],
+        [
+         "Complex exponential",
+         "\\ln\\!\\left(re^{j\\theta}\\right) = \\ln r + j\\theta"
+        ]
+       ]
+      ],
+      [
+       "Decibels and nepers",
+       [
+        [
+         "Power ratio",
+         "G_{\\text{dB}} = 10\\log_{10}\\frac{P_2}{P_1}"
+        ],
+        [
+         "Voltage or field ratio",
+         "G_{\\text{dB}} = 20\\log_{10}\\frac{|V_2|}{|V_1|}"
+        ],
+        [
+         "Back from dB",
+         "\\frac{P_2}{P_1} = 10^{G/10},\\quad \\frac{|V_2|}{|V_1|} = 10^{G/20}"
+        ],
+        [
+         "Common values",
+         "3\\ \\text{dB} \\approx 2\\times,\\quad 10\\ \\text{dB} = 10\\times,\\quad 20\\ \\text{dB} = 100\\times \\text{ in power}"
+        ],
+        [
+         "Nepers",
+         "\\text{Np} = \\ln\\frac{|V_2|}{|V_1|},\\quad 1\\ \\text{Np} = 8.686\\ \\text{dB}"
+        ],
+        [
+         "Attenuation",
+         "e^{-\\alpha z}:\\quad \\text{loss in dB} = 8.686\\,\\alpha z"
+        ],
+        [
+         "Return loss",
+         "RL = -20\\log_{10}|\\Gamma|\\ \\text{dB}"
+        ]
+       ]
+      ],
+      [
+       "Calculus of logs and exponentials",
+       [
+        [
+         "Derivatives",
+         "\\frac{d}{dx}\\ln x = \\frac{1}{x},\\quad \\frac{d}{dx}\\log_b x = \\frac{1}{x\\ln b},\\quad \\frac{d}{dx}b^x = b^x\\ln b"
+        ],
+        [
+         "Log differentiation",
+         "\\frac{d}{dx}\\ln f(x) = \\frac{f'(x)}{f(x)}"
+        ],
+        [
+         "Integrals",
+         "\\int \\frac{dx}{x} = \\ln|x|,\\quad \\int e^{ax}dx = \\frac{e^{ax}}{a},\\quad \\int b^x dx = \\frac{b^x}{\\ln b}"
+        ],
+        [
+         "Limits",
+         "\\lim_{x\\to\\infty}\\frac{\\ln x}{x} = 0,\\quad \\lim_{n\\to\\infty}\\left(1+\\frac{1}{n}\\right)^n = e"
+        ]
+       ]
+      ]
+     ]
+    ],
     "cd": [
      "Derivatives",
      [

@@ -545,6 +545,49 @@ TL = {
  ]],
 }
 
+# Logarithms and exponentials, listed after the trig sets.
+TRIG["l"] = ["Logarithms and exponentials", [
+  ["Definitions", [
+   ("Logarithm", r"y = \log_b x \iff b^y = x,\quad x > 0,\ b > 0,\ b \ne 1"),
+   ("Natural log", r"\ln x = \log_e x,\quad e \approx 2.71828"),
+   ("Inverses", r"b^{\log_b x} = x,\quad \log_b b^x = x,\quad e^{\ln x} = x"),
+   ("Special values", r"\log_b 1 = 0,\quad \log_b b = 1,\quad \ln e = 1,\quad \ln 1 = 0"),
+  ]],
+  ["Log rules", [
+   ("Product", r"\log_b (xy) = \log_b x + \log_b y"),
+   ("Quotient", r"\log_b \frac{x}{y} = \log_b x - \log_b y"),
+   ("Power", r"\log_b x^n = n\log_b x"),
+   ("Reciprocal", r"\log_b \frac{1}{x} = -\log_b x"),
+   ("Root", r"\log_b \sqrt[n]{x} = \frac{1}{n}\log_b x"),
+   ("Change of base", r"\log_b x = \frac{\ln x}{\ln b} = \frac{\log_{10} x}{\log_{10} b}"),
+   ("Swap base", r"\log_b a = \frac{1}{\log_a b}"),
+   ("Base 10 and e", r"\ln x \approx 2.3026\,\log_{10} x,\quad \log_{10} x \approx 0.4343\,\ln x"),
+  ]],
+  ["Exponent rules", [
+   ("Product", r"b^x b^y = b^{x+y}"),
+   ("Quotient", r"\frac{b^x}{b^y} = b^{x-y}"),
+   ("Power", r"(b^x)^y = b^{xy},\quad (ab)^x = a^x b^x"),
+   ("Zero and negative", r"b^0 = 1,\quad b^{-x} = \frac{1}{b^x}"),
+   ("Any base as e", r"b^x = e^{x\ln b}"),
+   ("Complex exponential", r"\ln\!\left(re^{j\theta}\right) = \ln r + j\theta"),
+  ]],
+  ["Decibels and nepers", [
+   ("Power ratio", r"G_{\text{dB}} = 10\log_{10}\frac{P_2}{P_1}"),
+   ("Voltage or field ratio", r"G_{\text{dB}} = 20\log_{10}\frac{|V_2|}{|V_1|}"),
+   ("Back from dB", r"\frac{P_2}{P_1} = 10^{G/10},\quad \frac{|V_2|}{|V_1|} = 10^{G/20}"),
+   ("Common values", r"3\ \text{dB} \approx 2\times,\quad 10\ \text{dB} = 10\times,\quad 20\ \text{dB} = 100\times \text{ in power}"),
+   ("Nepers", r"\text{Np} = \ln\frac{|V_2|}{|V_1|},\quad 1\ \text{Np} = 8.686\ \text{dB}"),
+   ("Attenuation", r"e^{-\alpha z}:\quad \text{loss in dB} = 8.686\,\alpha z"),
+   ("Return loss", r"RL = -20\log_{10}|\Gamma|\ \text{dB}"),
+  ]],
+  ["Calculus of logs and exponentials", [
+   ("Derivatives", r"\frac{d}{dx}\ln x = \frac{1}{x},\quad \frac{d}{dx}\log_b x = \frac{1}{x\ln b},\quad \frac{d}{dx}b^x = b^x\ln b"),
+   ("Log differentiation", r"\frac{d}{dx}\ln f(x) = \frac{f'(x)}{f(x)}"),
+   ("Integrals", r"\int \frac{dx}{x} = \ln|x|,\quad \int e^{ax}dx = \frac{e^{ax}}{a},\quad \int b^x dx = \frac{b^x}{\ln b}"),
+   ("Limits", r"\lim_{x\to\infty}\frac{\ln x}{x} = 0,\quad \lim_{n\to\infty}\left(1+\frac{1}{n}\right)^n = e"),
+  ]],
+ ]]
+
 def merge(*parts):
     """Combine several tables' sets into one, prefixing keys so they stay unique."""
     out = {}
@@ -556,7 +599,7 @@ def merge(*parts):
 # One table widget per group (see content/topics.json); each is listed under every topic of its group.
 TABLES = {
  "mathtable": {"title": "Math tables", "topics": ["trig", "calculus", "vectors"],
-   "lead": r"Trig values and identities, geometry, derivatives and integrals (including the ones that keep showing up in EM problems), and vector calculus in all three coordinate systems. Here $a$ and $b$ are constants, and every indefinite integral gets its own $+\,C$.",
+   "lead": r"Trig values and identities, geometry, logarithms and decibels, derivatives and integrals (including the ones that keep showing up in EM problems), and vector calculus in all three coordinate systems. Here $a$ and $b$ are constants, and every indefinite integral gets its own $+\,C$.",
    "sets": merge(("t", TRIG), ("c", CALC), ("v", VEC))},
  "tltable": {"title": "Wave and transmission line tables", "topics": ["phasors", "tline", "reflection", "smith", "matching", "transients"],
    "lead": "Phasors and wave relations, line parameters for coax, two-wire and parallel-plate lines, input impedance, reflection, the Smith chart, matching and transients.",
