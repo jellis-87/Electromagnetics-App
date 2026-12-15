@@ -18,6 +18,7 @@ Everything is labeled by topic, not by textbook chapter. Each card, problem and 
 
 | Topic | Widgets |
 | --- | --- |
+| Calculus review | Derivatives and integrals, Partial derivatives |
 | Fields and phasors | Phasor rotator, Traveling wave |
 | Transmission lines | Line calculator, Line parameters |
 | Reflection and standing waves | Standing waves, Line calculator |
@@ -35,7 +36,7 @@ Everything is labeled by topic, not by textbook chapter. Each card, problem and 
 
 Every topic in the course now has content.
 
-Topics are listed in course order. Content so far: 235 flashcards, 98 quiz questions, 167 glossary terms, 141 practice problems (16 from the course practice sets with worked keys, 125 new).
+Topics are listed in course order, after a calculus review. Content so far: 260 flashcards, 108 quiz questions, 180 glossary terms, 155 practice problems (16 from the course practice sets with worked keys, 139 new).
 
 ## The iPhone app
 
@@ -77,6 +78,7 @@ python3 tools/make_timevarying.py
 python3 tools/make_planewaves.py
 python3 tools/make_polarization.py
 python3 tools/make_boundaries.py
+python3 tools/make_calculus.py
 python3 tools/make_quiz.py         # multiple-choice questions for every topic
 python3 tools/build_web.py      # rebuilds web/widgets.html and web/www/
 python3 tools/vendor_web.py     # only when updating MathJax or the fonts (needs npm)

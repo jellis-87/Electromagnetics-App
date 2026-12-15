@@ -15,6 +15,19 @@ def num(v,u="",n=3):
     """A number with units as inline TeX."""
     return "$"+(teng(v,u,n) if u else tr(v,n))+"$"
 
+# ---------------- Calculus review ----------------
+F,T="calculus-review",["calculus"]
+q(F,T,"What is $\\dfrac{d}{dx}\\left(x^2e^{3x}\\right)$?","$(2x+3x^2)e^{3x}$",["$6xe^{3x}$","$2xe^{3x}$","$x^2e^{3x}$"],"Product rule: $2x\\cdot e^{3x}+x^2\\cdot3e^{3x}$.")
+q(F,T,"What is $\\dfrac{d}{dt}\\sin(\\omega t+\\phi)$?","$\\omega\\cos(\\omega t+\\phi)$",["$\\cos(\\omega t+\\phi)$","$-\\omega\\cos(\\omega t+\\phi)$","$\\omega\\sin(\\omega t+\\phi)$"],"Chain rule: the inside $\\omega t+\\phi$ has derivative $\\omega$.")
+q(F,T,"For $f=x^2y^3$, what is $\\partial f/\\partial y$?","$3x^2y^2$",["$2xy^3$","$6xy^2$","$5x^2y^3$"],"Hold $x$ constant: $x^2$ is just a coefficient.")
+q(F,T,"For $f=e^{xy}$, what is $\\partial^2f/\\partial x\\,\\partial y$?","$(1+xy)e^{xy}$",["$xye^{xy}$","$e^{xy}$","$x^2e^{xy}$"],"$\\partial f/\\partial x=ye^{xy}$; then $\\partial/\\partial y$ by the product rule gives $e^{xy}+xye^{xy}$.")
+q(F,T,"In $\\int x\\cos x\\,dx$ by parts, the best choice of $u$ is","$u=x$",["$u=\\cos x$","$u=x\\cos x$","$u=1$"],"Choosing the algebraic factor makes $du=dx$ simpler, and $v=\\sin x$ is easy (LIATE).")
+q(F,T,"What is $\\int xe^{x}\\,dx$?","$(x-1)e^x+C$",["$xe^x+C$","$\\tfrac12x^2e^x+C$","$(x+1)e^x+C$"],"By parts: $xe^x-\\int e^xdx$.")
+q(F,T,"What is $\\displaystyle\\int_0^{2\\pi}\\cos^2\\theta\\,d\\theta$?","$\\pi$",["$2\\pi$","$0$","$\\pi/2$"],"The average of $\\cos^2$ is $\\tfrac12$, times the interval $2\\pi$.")
+q(F,T,"To integrate over a disk in polar coordinates, $dA=$","$r\\,dr\\,d\\phi$",["$dr\\,d\\phi$","$r^2\\,dr\\,d\\phi$","$dr\\,d\\phi/r$"],"A patch has sides $dr$ and $r\\,d\\phi$.")
+q(F,T,"Which substitution suits $\\int\\dfrac{x\\,dx}{(x^2+a^2)^{3/2}}$?","$u=x^2+a^2$",["$u=x$","$x=a\\sin\\theta$","$u=(x^2+a^2)^{3/2}$"],"Then $du=2x\\,dx$ and the integral becomes $\\tfrac12\\int u^{-3/2}du$.")
+q(F,T,"For small $x$, $\\sqrt{1+x}\\approx$","$1+x/2$",["$1+x$","$1+2x$","$1-x/2$"],"$(1+x)^n\\approx1+nx$ with $n=\\tfrac12$.")
+
 # ---------------- Fields and phasors ----------------
 F,T="fields-and-phasors",["phasors"]
 q(F,T,"What is the phasor of $v(t)=10\\cos(\\omega t-30^\\circ)$?","$10\\angle-30^\\circ$",["$10\\angle30^\\circ$","$10\\angle60^\\circ$","$-10j$"],"A phasor keeps the amplitude and the phase of the cosine: $10e^{-j30^\\circ}$.")

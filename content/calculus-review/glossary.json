@@ -1,0 +1,136 @@
+{
+ "unit": "Calculus review",
+ "format": "Text with inline TeX in $...$ and display TeX in $$...$$. Glossary symbol and units fields are TeX without delimiters.",
+ "terms": [
+  {
+   "term": "Derivative",
+   "symbol": "f'(x)",
+   "units": "",
+   "definition": "The instantaneous rate of change of a function: the slope of its tangent line.",
+   "widget": "calcviz",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "term": "Partial derivative",
+   "symbol": "\\partial f/\\partial x",
+   "units": "",
+   "definition": "Rate of change with respect to one variable while the others are held fixed.",
+   "widget": "partials",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "term": "Chain rule",
+   "symbol": "",
+   "units": "",
+   "definition": "$\\frac{d}{dx}f(g(x))=f'(g(x))\\,g'(x)$.",
+   "widget": null,
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "term": "Product rule",
+   "symbol": "",
+   "units": "",
+   "definition": "$(fg)'=f'g+fg'$.",
+   "widget": null,
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "term": "Antiderivative",
+   "symbol": "F(x)",
+   "units": "",
+   "definition": "A function whose derivative is $f$. Unique up to an added constant.",
+   "widget": "calcviz",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "term": "Definite integral",
+   "symbol": "\\int_a^bf\\,dx",
+   "units": "",
+   "definition": "The signed area under $f$ from $a$ to $b$; the limit of Riemann sums.",
+   "widget": "calcviz",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "term": "Riemann sum",
+   "symbol": "",
+   "units": "",
+   "definition": "An approximation of an integral by a sum of thin rectangles, $\\sum f(x_i)\\,\\Delta x$.",
+   "widget": "calcviz",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "term": "Integration by parts",
+   "symbol": "",
+   "units": "",
+   "definition": "$\\int u\\,dv=uv-\\int v\\,du$: trades one integral for an easier one.",
+   "widget": null,
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "term": "Substitution",
+   "symbol": "",
+   "units": "",
+   "definition": "Changing variables, $u=g(x)$, to turn an integral into a simpler one.",
+   "widget": null,
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "term": "Gradient",
+   "symbol": "\\nabla f",
+   "units": "",
+   "definition": "The vector of partial derivatives. It points uphill, with magnitude equal to the steepest slope.",
+   "widget": "partials",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "term": "Total differential",
+   "symbol": "df",
+   "units": "",
+   "definition": "The change in $f$ from small changes in all its variables: $\\sum(\\partial f/\\partial x_i)\\,dx_i$.",
+   "widget": "partials",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "term": "Jacobian",
+   "symbol": "",
+   "units": "",
+   "definition": "The scale factor between coordinate systems in an integral, such as the $r$ in $r\\,dr\\,d\\phi$.",
+   "widget": null,
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "term": "Taylor series",
+   "symbol": "",
+   "units": "",
+   "definition": "A power-series expansion of a function about a point, used to approximate it near that point.",
+   "widget": null,
+   "topics": [
+    "calculus"
+   ]
+  }
+ ]
+}

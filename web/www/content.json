@@ -1,6 +1,22 @@
 {
  "topics": [
   {
+   "id": "calculus",
+   "title": "Calculus review",
+   "blurb": "Derivatives, partial derivatives and integration techniques used throughout the course.",
+   "widgets": [
+    "calcviz",
+    "partials"
+   ],
+   "available": true,
+   "counts": {
+    "cards": 25,
+    "problems": 14,
+    "terms": 13,
+    "quiz": 10
+   }
+  },
+  {
    "id": "phasors",
    "title": "Fields and phasors",
    "blurb": "Scalar and vector fields, phasors and Euler's identity.",
@@ -123,7 +139,7 @@
    "available": true,
    "counts": {
     "cards": 28,
-    "problems": 16,
+    "problems": 19,
     "terms": 21,
     "quiz": 10
    }
@@ -325,9 +341,242 @@
   "oblique": {
    "title": "Oblique incidence",
    "topic": "boundaries"
+  },
+  "calcviz": {
+   "title": "Derivatives and integrals",
+   "topic": "calculus"
+  },
+  "partials": {
+   "title": "Partial derivatives",
+   "topic": "calculus"
   }
  },
  "cards": [
+  {
+   "id": "card-calculus-01",
+   "front": "Definition of the derivative?",
+   "back": "$$f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$$The slope of the tangent line, or the instantaneous rate of change.",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-02",
+   "front": "Power rule?",
+   "back": "$$\\frac{d}{dx}x^n=nx^{n-1}$$Works for any real $n$, including negative and fractional powers.",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-03",
+   "front": "Product rule?",
+   "back": "$$(fg)'=f'g+fg'$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-04",
+   "front": "Quotient rule?",
+   "back": "$$\\left(\\frac{f}{g}\\right)'=\\frac{f'g-fg'}{g^2}$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-05",
+   "front": "Chain rule?",
+   "back": "$$\\frac{d}{dx}f\\big(g(x)\\big)=f'\\big(g(x)\\big)\\,g'(x)$$Derivative of the outside, evaluated at the inside, times the derivative of the inside.",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-06",
+   "front": "Derivatives of $\\sin$, $\\cos$ and $\\tan$?",
+   "back": "$$(\\sin x)'=\\cos x,\\quad(\\cos x)'=-\\sin x,\\quad(\\tan x)'=\\sec^2x$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-07",
+   "front": "Derivatives of $e^{ax}$ and $\\ln x$?",
+   "back": "$$\\frac{d}{dx}e^{ax}=ae^{ax},\\qquad\\frac{d}{dx}\\ln x=\\frac1x$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-08",
+   "front": "Time derivative of $\\cos(\\omega t-\\beta z)$, and its $z$ derivative?",
+   "back": "$$\\frac{\\partial}{\\partial t}=-\\omega\\sin(\\omega t-\\beta z),\\qquad\\frac{\\partial}{\\partial z}=\\beta\\sin(\\omega t-\\beta z)$$Chain rule, holding the other variable fixed.",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-09",
+   "front": "What is a partial derivative?",
+   "back": "The rate of change of a function of several variables with respect to one of them, holding all the others constant. $\\partial f/\\partial x$ is the slope of the slice of $f$ along $x$.",
+   "kind": "concept",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-10",
+   "front": "Do mixed partial derivatives depend on the order?",
+   "back": "$$\\frac{\\partial^2f}{\\partial x\\,\\partial y}=\\frac{\\partial^2f}{\\partial y\\,\\partial x}$$No, for any smooth function (Clairaut's theorem).",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-11",
+   "front": "Total differential of $f(x,y,z)$?",
+   "back": "$$df=\\frac{\\partial f}{\\partial x}dx+\\frac{\\partial f}{\\partial y}dy+\\frac{\\partial f}{\\partial z}dz=\\nabla f\\cdot d\\mathbf{l}$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-12",
+   "front": "Linear approximation for small changes?",
+   "back": "$$\\Delta f\\approx f'(x)\\,\\Delta x,\\qquad\\frac{\\Delta f}{f}\\approx n\\frac{\\Delta x}{x}\\ \\text{ for }f\\propto x^n$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-13",
+   "front": "Fundamental theorem of calculus?",
+   "back": "$$\\int_a^bf'(x)\\,dx=f(b)-f(a),\\qquad\\frac{d}{dx}\\int_a^xf(t)\\,dt=f(x)$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-14",
+   "front": "Integration by parts?",
+   "back": "$$\\int u\\,dv=uv-\\int v\\,du$$Pick $u$ by LIATE: logs, inverse trig, algebraic, trig, exponential.",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-15",
+   "front": "Substitution rule?",
+   "back": "$$\\int f\\big(g(x)\\big)g'(x)\\,dx=\\int f(u)\\,du,\\quad u=g(x)$$Change the limits too for a definite integral.",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-16",
+   "front": "Basic antiderivatives?",
+   "back": "$$\\int x^n\\,dx=\\frac{x^{n+1}}{n+1},\\quad\\int\\frac{dx}{x}=\\ln|x|,\\quad\\int e^{ax}dx=\\frac{e^{ax}}{a}$$Plus a constant $C$.",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-17",
+   "front": "$\\int x e^{ax}\\,dx$?",
+   "back": "$$\\int xe^{ax}\\,dx=\\frac{e^{ax}}{a^2}(ax-1)+C$$By parts with $u=x$.",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-18",
+   "front": "Average of $\\sin^2$ or $\\cos^2$ over a period?",
+   "back": "$$\\frac1T\\int_0^T\\cos^2(\\omega t+\\phi)\\,dt=\\frac12$$Why time-average power has a factor $\\tfrac12$.",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-19",
+   "front": "$\\int\\dfrac{dx}{x^2+a^2}$?",
+   "back": "$$\\int\\frac{dx}{x^2+a^2}=\\frac1a\\tan^{-1}\\frac{x}{a}+C$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-20",
+   "front": "$\\int\\dfrac{dx}{(x^2+a^2)^{3/2}}$? (field of a line of charge)",
+   "back": "$$\\int\\frac{dx}{(x^2+a^2)^{3/2}}=\\frac{x}{a^2\\sqrt{x^2+a^2}}+C$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-21",
+   "front": "$\\int\\dfrac{x\\,dx}{(x^2+a^2)^{3/2}}$? (field on the axis of a disk)",
+   "back": "$$\\int\\frac{x\\,dx}{(x^2+a^2)^{3/2}}=-\\frac{1}{\\sqrt{x^2+a^2}}+C$$Substitute $u=x^2+a^2$.",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-22",
+   "front": "$\\int\\dfrac{dx}{\\sqrt{x^2+a^2}}$? (potential of a line of charge)",
+   "back": "$$\\int\\frac{dx}{\\sqrt{x^2+a^2}}=\\ln\\left(x+\\sqrt{x^2+a^2}\\right)+C$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-23",
+   "front": "Area element in polar and volume elements in cylindrical and spherical coordinates?",
+   "back": "$$dA=r\\,dr\\,d\\phi,\\quad dv=r\\,dr\\,d\\phi\\,dz,\\quad dv=R^2\\sin\\theta\\,dR\\,d\\theta\\,d\\phi$$The extra factors are Jacobians.",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-24",
+   "front": "Taylor series about $x=0$ worth knowing?",
+   "back": "$$e^x\\approx1+x,\\quad\\sin x\\approx x,\\quad\\cos x\\approx1-\\frac{x^2}{2},\\quad(1+x)^n\\approx1+nx$$For $|x|\\ll1$. Used for far-field and low-loss approximations.",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-25",
+   "front": "L'Hôpital's rule?",
+   "back": "$$\\lim\\frac{f}{g}=\\lim\\frac{f'}{g'}$$When the limit is $0/0$ or $\\infty/\\infty$.",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
   {
    "id": "card-conductors-01",
    "front": "Current through a surface from the current density?",
@@ -2445,6 +2694,407 @@
   }
  ],
  "problems": [
+  {
+   "id": "calculus-01",
+   "difficulty": 1,
+   "title": "Product rule",
+   "prompt": "Differentiate $f(x)=x^3\\sin x$.",
+   "hints": [
+    "Use $(uv)'=u'v+uv'$ with $u=x^3$, $v=\\sin x$."
+   ],
+   "steps": [
+    "$$f'(x)=(x^3)'\\sin x+x^3(\\sin x)'$$",
+    "$$f'(x)=3x^2\\sin x+x^3\\cos x$$"
+   ],
+   "answers": [
+    {
+     "label": "f'(x)",
+     "value": "3x^2\\sin x+x^3\\cos x"
+    }
+   ],
+   "widget": "calcviz",
+   "source": "original",
+   "topics": [
+    "calculus"
+   ],
+   "titleText": "Product rule"
+  },
+  {
+   "id": "calculus-02",
+   "difficulty": 1,
+   "title": "Quotient rule",
+   "prompt": "Differentiate $f(x)=\\dfrac{x}{x^2+1}$ and find where $f'(x)=0$.",
+   "hints": [
+    "$(f/g)'=(f'g-fg')/g^2$."
+   ],
+   "steps": [
+    "$$f'(x)=\\frac{(1)(x^2+1)-x(2x)}{(x^2+1)^2}=\\frac{1-x^2}{(x^2+1)^2}$$",
+    "The numerator is zero at $x=\\pm1$: a maximum of $\\tfrac12$ at $x=1$ and a minimum of $-\\tfrac12$ at $x=-1$."
+   ],
+   "answers": [
+    {
+     "label": "f'(x)",
+     "value": "\\frac{1-x^2}{(x^2+1)^2}"
+    },
+    {
+     "label": "f'(x)=0",
+     "value": "x=\\pm1"
+    }
+   ],
+   "widget": "calcviz",
+   "source": "original",
+   "topics": [
+    "calculus"
+   ],
+   "titleText": "Quotient rule"
+  },
+  {
+   "id": "calculus-03",
+   "difficulty": 1,
+   "title": "Chain rule",
+   "prompt": "Differentiate $g(x)=e^{-x^2/2}$ and $h(t)=\\sin^2(\\omega t)$.",
+   "hints": [
+    "Outside function first, then multiply by the derivative of the inside.",
+    "$\\sin^2(\\omega t)=\\big(\\sin(\\omega t)\\big)^2$ has two layers of chain rule."
+   ],
+   "steps": [
+    "$$g'(x)=e^{-x^2/2}\\cdot\\frac{d}{dx}\\left(-\\frac{x^2}{2}\\right)=-x\\,e^{-x^2/2}$$",
+    "$$h'(t)=2\\sin(\\omega t)\\cdot\\cos(\\omega t)\\cdot\\omega=\\omega\\sin(2\\omega t)$$"
+   ],
+   "answers": [
+    {
+     "label": "g'(x)",
+     "value": "-x\\,e^{-x^2/2}"
+    },
+    {
+     "label": "h'(t)",
+     "value": "2\\omega\\sin\\omega t\\cos\\omega t=\\omega\\sin2\\omega t"
+    }
+   ],
+   "widget": "calcviz",
+   "source": "original",
+   "topics": [
+    "calculus"
+   ],
+   "titleText": "Chain rule"
+  },
+  {
+   "id": "calculus-04",
+   "difficulty": 2,
+   "title": "Partial derivatives and mixed partials",
+   "prompt": "For $f(x,y)=x^2y+e^{xy}$, find $\\partial f/\\partial x$, $\\partial f/\\partial y$, and check that the two mixed partials agree.",
+   "hints": [
+    "For $\\partial/\\partial x$, treat $y$ as a constant, and the other way round.",
+    "$\\frac{\\partial}{\\partial x}e^{xy}=y\\,e^{xy}$ by the chain rule."
+   ],
+   "steps": [
+    "$$\\frac{\\partial f}{\\partial x}=2xy+y\\,e^{xy},\\qquad\\frac{\\partial f}{\\partial y}=x^2+x\\,e^{xy}$$",
+    "$$\\frac{\\partial^2f}{\\partial y\\,\\partial x}=\\frac{\\partial}{\\partial y}\\left(2xy+ye^{xy}\\right)=2x+e^{xy}+xy\\,e^{xy}$$",
+    "$$\\frac{\\partial^2f}{\\partial x\\,\\partial y}=\\frac{\\partial}{\\partial x}\\left(x^2+xe^{xy}\\right)=2x+e^{xy}+xy\\,e^{xy}$$",
+    "They agree, as they must for a smooth function."
+   ],
+   "answers": [
+    {
+     "label": "\\partial f/\\partial x",
+     "value": "2xy+y\\,e^{xy}"
+    },
+    {
+     "label": "\\partial f/\\partial y",
+     "value": "x^2+x\\,e^{xy}"
+    },
+    {
+     "label": "\\partial^2f/\\partial x\\partial y",
+     "value": "2x+(1+xy)\\,e^{xy}"
+    }
+   ],
+   "widget": "partials",
+   "source": "original",
+   "topics": [
+    "calculus"
+   ],
+   "titleText": "Partial derivatives and mixed partials"
+  },
+  {
+   "id": "calculus-05",
+   "difficulty": 2,
+   "title": "Field from a potential",
+   "prompt": "The potential of a point charge is proportional to $V=\\dfrac{1}{\\sqrt{x^2+y^2+z^2}}$. Find $\\partial V/\\partial x$, then $\\mathbf{E}=-\\nabla V$ at $(1,2,2)$.",
+   "hints": [
+    "Write $V=(x^2+y^2+z^2)^{-1/2}$ and use the chain rule.",
+    "By symmetry the $y$ and $z$ partials have the same form."
+   ],
+   "steps": [
+    "$$\\frac{\\partial V}{\\partial x}=-\\frac12(x^2+y^2+z^2)^{-3/2}(2x)=-\\frac{x}{(x^2+y^2+z^2)^{3/2}}$$",
+    "$$\\mathbf{E}=-\\nabla V=\\frac{x\\hat{\\mathbf{x}}+y\\hat{\\mathbf{y}}+z\\hat{\\mathbf{z}}}{(x^2+y^2+z^2)^{3/2}}=\\frac{\\mathbf{R}}{R^3}$$",
+    "$$R=3:\\qquad\\mathbf{E}=\\frac{(1,2,2)}{27}=(0.0370,\\ 0.0741,\\ 0.0741)$$",
+    "It points away from the origin and falls as $1/R^2$, as Coulomb's law says."
+   ],
+   "answers": [
+    {
+     "label": "\\partial V/\\partial x",
+     "value": "-\\frac{x}{(x^2+y^2+z^2)^{3/2}}"
+    },
+    {
+     "label": "\\mathbf{E}(1,2,2)",
+     "value": "(0.0370,\\ 0.0741,\\ 0.0741)"
+    }
+   ],
+   "widget": "partials",
+   "source": "original",
+   "topics": [
+    "calculus",
+    "electrostatics"
+   ],
+   "titleText": "Field from a potential"
+  },
+  {
+   "id": "calculus-06",
+   "difficulty": 1,
+   "title": "Integration by parts",
+   "prompt": "Evaluate $\\displaystyle\\int x\\,e^{-2x}\\,dx$.",
+   "hints": [
+    "Take $u=x$ (algebraic) and $dv=e^{-2x}dx$ (exponential)."
+   ],
+   "steps": [
+    "$$u=x,\\quad du=dx,\\quad dv=e^{-2x}dx,\\quad v=-\\tfrac12e^{-2x}$$",
+    "$$\\int xe^{-2x}dx=-\\tfrac12xe^{-2x}-\\int\\left(-\\tfrac12e^{-2x}\\right)dx=-\\tfrac12xe^{-2x}-\\tfrac14e^{-2x}+C$$",
+    "$$=-\\left(\\frac{x}{2}+\\frac14\\right)e^{-2x}+C$$"
+   ],
+   "answers": [
+    {
+     "label": "\\int xe^{-2x}dx",
+     "value": "-\\left(\\frac{x}{2}+\\frac14\\right)e^{-2x}+C"
+    }
+   ],
+   "widget": "calcviz",
+   "source": "original",
+   "topics": [
+    "calculus"
+   ],
+   "titleText": "Integration by parts"
+  },
+  {
+   "id": "calculus-07",
+   "difficulty": 1,
+   "title": "A definite integral by parts",
+   "prompt": "Evaluate $\\displaystyle\\int_0^\\pi x\\sin x\\,dx$.",
+   "hints": [
+    "$u=x$, $dv=\\sin x\\,dx$."
+   ],
+   "steps": [
+    "$$\\int x\\sin x\\,dx=-x\\cos x+\\int\\cos x\\,dx=-x\\cos x+\\sin x$$",
+    "$$\\Big[-x\\cos x+\\sin x\\Big]_0^\\pi=(-\\pi\\cos\\pi+0)-(0)=\\pi$$"
+   ],
+   "answers": [
+    {
+     "label": "I",
+     "value": "\\pi\\approx3.14"
+    }
+   ],
+   "widget": "calcviz",
+   "source": "original",
+   "topics": [
+    "calculus"
+   ],
+   "titleText": "A definite integral by parts"
+  },
+  {
+   "id": "calculus-08",
+   "difficulty": 2,
+   "title": "By parts twice",
+   "prompt": "Evaluate $\\displaystyle\\int x^2\\cos x\\,dx$.",
+   "hints": [
+    "Start with $u=x^2$. The integral that is left needs parts again, with $u=x$."
+   ],
+   "steps": [
+    "$$\\int x^2\\cos x\\,dx=x^2\\sin x-\\int2x\\sin x\\,dx$$",
+    "$$\\int2x\\sin x\\,dx=-2x\\cos x+\\int2\\cos x\\,dx=-2x\\cos x+2\\sin x$$",
+    "$$\\int x^2\\cos x\\,dx=x^2\\sin x+2x\\cos x-2\\sin x+C$$"
+   ],
+   "answers": [
+    {
+     "label": "I",
+     "value": "x^2\\sin x+2x\\cos x-2\\sin x+C"
+    }
+   ],
+   "widget": "calcviz",
+   "source": "original",
+   "topics": [
+    "calculus"
+   ],
+   "titleText": "By parts twice"
+  },
+  {
+   "id": "calculus-09",
+   "difficulty": 2,
+   "title": "Integrating ln x",
+   "prompt": "Evaluate $\\displaystyle\\int\\ln x\\,dx$.",
+   "hints": [
+    "There is only one factor. Take $u=\\ln x$ and $dv=dx$."
+   ],
+   "steps": [
+    "$$u=\\ln x,\\quad du=\\frac{dx}{x},\\quad v=x$$",
+    "$$\\int\\ln x\\,dx=x\\ln x-\\int x\\cdot\\frac1x\\,dx=x\\ln x-x+C$$"
+   ],
+   "answers": [
+    {
+     "label": "I",
+     "value": "x\\ln x-x+C"
+    }
+   ],
+   "widget": "calcviz",
+   "source": "original",
+   "topics": [
+    "calculus"
+   ],
+   "titleText": "Integrating ln x"
+  },
+  {
+   "id": "calculus-10",
+   "difficulty": 1,
+   "title": "Substitution",
+   "prompt": "Evaluate $\\displaystyle\\int_0^1\\frac{x}{x^2+1}\\,dx$.",
+   "hints": [
+    "Let $u=x^2+1$, so $du=2x\\,dx$. Change the limits."
+   ],
+   "steps": [
+    "$$u=x^2+1,\\quad du=2x\\,dx,\\quad x=0\\to u=1,\\ x=1\\to u=2$$",
+    "$$\\int_1^2\\frac{1}{2u}\\,du=\\frac12\\ln2=0.347$$"
+   ],
+   "answers": [
+    {
+     "label": "I",
+     "value": "\\tfrac12\\ln2=0.347"
+    }
+   ],
+   "widget": "calcviz",
+   "source": "original",
+   "topics": [
+    "calculus"
+   ],
+   "titleText": "Substitution"
+  },
+  {
+   "id": "calculus-11",
+   "difficulty": 2,
+   "title": "The line-charge integral",
+   "prompt": "The field at distance $a$ from the middle of a line charge of length $2L$ involves $\\displaystyle\\int_{-L}^{L}\\frac{dz}{(z^2+a^2)^{3/2}}$. Evaluate it in general, then for $L=1\\ \\mathrm{m}$ and $a=0.5\\ \\mathrm{m}$. What happens as $L\\to\\infty$?",
+   "hints": [
+    "Substitute $z=a\\tan\\theta$, so $dz=a\\sec^2\\theta\\,d\\theta$ and $z^2+a^2=a^2\\sec^2\\theta$."
+   ],
+   "steps": [
+    "$$\\int\\frac{a\\sec^2\\theta\\,d\\theta}{a^3\\sec^3\\theta}=\\frac{1}{a^2}\\int\\cos\\theta\\,d\\theta=\\frac{\\sin\\theta}{a^2}=\\frac{z}{a^2\\sqrt{z^2+a^2}}$$",
+    "$$\\int_{-L}^{L}\\frac{dz}{(z^2+a^2)^{3/2}}=\\frac{2L}{a^2\\sqrt{L^2+a^2}}$$",
+    "$$L=1,\\ a=0.5:\\qquad\\frac{2}{0.25\\sqrt{1.25}}=7.16\\ \\mathrm{m^{-2}}$$",
+    "As $L\\to\\infty$ it tends to $2/a^2$, which gives the infinite line's $E=\\rho_\\ell/(2\\pi\\varepsilon_0a)$."
+   ],
+   "answers": [
+    {
+     "label": "I",
+     "value": "\\frac{2L}{a^2\\sqrt{L^2+a^2}}"
+    },
+    {
+     "label": "L=1,\\ a=0.5",
+     "value": "7.16\\ \\mathrm{m^{-2}}"
+    },
+    {
+     "label": "L\\to\\infty",
+     "value": "2/a^2"
+    }
+   ],
+   "widget": "charges",
+   "source": "original",
+   "topics": [
+    "calculus",
+    "electrostatics"
+   ],
+   "titleText": "The line-charge integral"
+  },
+  {
+   "id": "calculus-12",
+   "difficulty": 1,
+   "title": "Average of cos squared",
+   "prompt": "Show that the average of $\\cos^2(\\omega t+\\phi)$ over one period $T=2\\pi/\\omega$ is $\\tfrac12$. Use it to find the average power in a $50\\ \\Omega$ resistor with $v(t)=10\\cos\\omega t\\ \\mathrm{V}$.",
+   "hints": [
+    "Use $\\cos^2\\theta=\\tfrac12(1+\\cos2\\theta)$. The $\\cos2\\theta$ part averages to zero over a period."
+   ],
+   "steps": [
+    "$$\\frac1T\\int_0^T\\frac{1+\\cos(2\\omega t+2\\phi)}{2}\\,dt=\\frac12+0=\\frac12$$",
+    "$$P_{\\mathrm{av}}=\\frac{1}{T}\\int_0^T\\frac{v^2}{R}dt=\\frac{10^2}{50}\\cdot\\frac12=1\\ \\mathrm{W}$$"
+   ],
+   "answers": [
+    {
+     "label": "\\langle\\cos^2\\rangle",
+     "value": "\\tfrac12"
+    },
+    {
+     "label": "P_{\\mathrm{av}}",
+     "value": "1\\ \\mathrm{W}"
+    }
+   ],
+   "widget": "calcviz",
+   "source": "original",
+   "topics": [
+    "calculus"
+   ],
+   "titleText": "Average of cos squared"
+  },
+  {
+   "id": "calculus-13",
+   "difficulty": 2,
+   "title": "Charge on a disk, in polar coordinates",
+   "prompt": "A disk of radius $a=10\\ \\mathrm{cm}$ carries surface charge $\\rho_s=r\\ \\mathrm{C/m^2}$ ($r$ in metres). Find the total charge.",
+   "hints": [
+    "$dA=r\\,dr\\,d\\phi$: do not forget the $r$.",
+    "$Q=\\int_0^{2\\pi}\\int_0^a\\rho_s\\,r\\,dr\\,d\\phi$."
+   ],
+   "steps": [
+    "$$Q=\\int_0^{2\\pi}\\!\\!\\int_0^a r\\cdot r\\,dr\\,d\\phi=2\\pi\\frac{a^3}{3}$$",
+    "$$Q=\\frac{2\\pi(0.1)^3}{3}=2.09\\ \\mathrm{mC}$$"
+   ],
+   "answers": [
+    {
+     "label": "Q",
+     "value": "2.09\\ \\mathrm{mC}"
+    }
+   ],
+   "widget": null,
+   "source": "original",
+   "topics": [
+    "calculus",
+    "electrostatics"
+   ],
+   "titleText": "Charge on a disk, in polar coordinates"
+  },
+  {
+   "id": "calculus-14",
+   "difficulty": 1,
+   "title": "Small changes with the differential",
+   "prompt": "A parallel-plate capacitor has $C=\\varepsilon A/d$. If the gap $d$ grows by 1%, by about what percentage does $C$ change? If both $A$ and $d$ grow by 1%?",
+   "hints": [
+    "$\\dfrac{\\Delta C}{C}\\approx\\dfrac{\\partial C}{\\partial A}\\dfrac{\\Delta A}{C}+\\dfrac{\\partial C}{\\partial d}\\dfrac{\\Delta d}{C}$."
+   ],
+   "steps": [
+    "$$\\frac{\\partial C}{\\partial d}=-\\frac{\\varepsilon A}{d^2}\\ \\Rightarrow\\ \\frac{\\Delta C}{C}\\approx-\\frac{\\Delta d}{d}=-1\\%$$",
+    "$$\\frac{\\Delta C}{C}\\approx\\frac{\\Delta A}{A}-\\frac{\\Delta d}{d}=1\\%-1\\%=0$$"
+   ],
+   "answers": [
+    {
+     "label": "\\Delta d=1\\%",
+     "value": "\\Delta C\\approx-1\\%"
+    },
+    {
+     "label": "\\Delta A=\\Delta d=1\\%",
+     "value": "\\Delta C\\approx0"
+    }
+   ],
+   "widget": null,
+   "source": "original",
+   "topics": [
+    "calculus"
+   ],
+   "titleText": "Small changes with the differential"
+  },
   {
    "id": "conductors-01",
    "difficulty": 1,
@@ -7063,6 +7713,136 @@
  ],
  "terms": [
   {
+   "term": "Derivative",
+   "symbol": "f'(x)",
+   "units": "",
+   "definition": "The instantaneous rate of change of a function: the slope of its tangent line.",
+   "widget": "calcviz",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "term": "Partial derivative",
+   "symbol": "\\partial f/\\partial x",
+   "units": "",
+   "definition": "Rate of change with respect to one variable while the others are held fixed.",
+   "widget": "partials",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "term": "Chain rule",
+   "symbol": "",
+   "units": "",
+   "definition": "$\\frac{d}{dx}f(g(x))=f'(g(x))\\,g'(x)$.",
+   "widget": null,
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "term": "Product rule",
+   "symbol": "",
+   "units": "",
+   "definition": "$(fg)'=f'g+fg'$.",
+   "widget": null,
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "term": "Antiderivative",
+   "symbol": "F(x)",
+   "units": "",
+   "definition": "A function whose derivative is $f$. Unique up to an added constant.",
+   "widget": "calcviz",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "term": "Definite integral",
+   "symbol": "\\int_a^bf\\,dx",
+   "units": "",
+   "definition": "The signed area under $f$ from $a$ to $b$; the limit of Riemann sums.",
+   "widget": "calcviz",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "term": "Riemann sum",
+   "symbol": "",
+   "units": "",
+   "definition": "An approximation of an integral by a sum of thin rectangles, $\\sum f(x_i)\\,\\Delta x$.",
+   "widget": "calcviz",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "term": "Integration by parts",
+   "symbol": "",
+   "units": "",
+   "definition": "$\\int u\\,dv=uv-\\int v\\,du$: trades one integral for an easier one.",
+   "widget": null,
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "term": "Substitution",
+   "symbol": "",
+   "units": "",
+   "definition": "Changing variables, $u=g(x)$, to turn an integral into a simpler one.",
+   "widget": null,
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "term": "Gradient",
+   "symbol": "\\nabla f",
+   "units": "",
+   "definition": "The vector of partial derivatives. It points uphill, with magnitude equal to the steepest slope.",
+   "widget": "partials",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "term": "Total differential",
+   "symbol": "df",
+   "units": "",
+   "definition": "The change in $f$ from small changes in all its variables: $\\sum(\\partial f/\\partial x_i)\\,dx_i$.",
+   "widget": "partials",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "term": "Jacobian",
+   "symbol": "",
+   "units": "",
+   "definition": "The scale factor between coordinate systems in an integral, such as the $r$ in $r\\,dr\\,d\\phi$.",
+   "widget": null,
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "term": "Taylor series",
+   "symbol": "",
+   "units": "",
+   "definition": "A power-series expansion of a function about a point, used to approximate it near that point.",
+   "widget": null,
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
    "term": "Current density",
    "symbol": "\\mathbf{J}",
    "units": "\\mathrm{A/m^2}",
@@ -8735,6 +9515,156 @@
   }
  ],
  "quiz": [
+  {
+   "id": "quiz-calculus-01",
+   "question": "What is $\\dfrac{d}{dx}\\left(x^2e^{3x}\\right)$?",
+   "choices": [
+    "$(2x+3x^2)e^{3x}$",
+    "$6xe^{3x}$",
+    "$2xe^{3x}$",
+    "$x^2e^{3x}$"
+   ],
+   "answer": 0,
+   "explain": "Product rule: $2x\\cdot e^{3x}+x^2\\cdot3e^{3x}$.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-02",
+   "question": "What is $\\dfrac{d}{dt}\\sin(\\omega t+\\phi)$?",
+   "choices": [
+    "$\\omega\\cos(\\omega t+\\phi)$",
+    "$\\cos(\\omega t+\\phi)$",
+    "$-\\omega\\cos(\\omega t+\\phi)$",
+    "$\\omega\\sin(\\omega t+\\phi)$"
+   ],
+   "answer": 0,
+   "explain": "Chain rule: the inside $\\omega t+\\phi$ has derivative $\\omega$.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-03",
+   "question": "For $f=x^2y^3$, what is $\\partial f/\\partial y$?",
+   "choices": [
+    "$3x^2y^2$",
+    "$2xy^3$",
+    "$6xy^2$",
+    "$5x^2y^3$"
+   ],
+   "answer": 0,
+   "explain": "Hold $x$ constant: $x^2$ is just a coefficient.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-04",
+   "question": "For $f=e^{xy}$, what is $\\partial^2f/\\partial x\\,\\partial y$?",
+   "choices": [
+    "$(1+xy)e^{xy}$",
+    "$xye^{xy}$",
+    "$e^{xy}$",
+    "$x^2e^{xy}$"
+   ],
+   "answer": 0,
+   "explain": "$\\partial f/\\partial x=ye^{xy}$; then $\\partial/\\partial y$ by the product rule gives $e^{xy}+xye^{xy}$.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-05",
+   "question": "In $\\int x\\cos x\\,dx$ by parts, the best choice of $u$ is",
+   "choices": [
+    "$u=x$",
+    "$u=\\cos x$",
+    "$u=x\\cos x$",
+    "$u=1$"
+   ],
+   "answer": 0,
+   "explain": "Choosing the algebraic factor makes $du=dx$ simpler, and $v=\\sin x$ is easy (LIATE).",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-06",
+   "question": "What is $\\int xe^{x}\\,dx$?",
+   "choices": [
+    "$(x-1)e^x+C$",
+    "$xe^x+C$",
+    "$\\tfrac12x^2e^x+C$",
+    "$(x+1)e^x+C$"
+   ],
+   "answer": 0,
+   "explain": "By parts: $xe^x-\\int e^xdx$.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-07",
+   "question": "What is $\\displaystyle\\int_0^{2\\pi}\\cos^2\\theta\\,d\\theta$?",
+   "choices": [
+    "$\\pi$",
+    "$2\\pi$",
+    "$0$",
+    "$\\pi/2$"
+   ],
+   "answer": 0,
+   "explain": "The average of $\\cos^2$ is $\\tfrac12$, times the interval $2\\pi$.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-08",
+   "question": "To integrate over a disk in polar coordinates, $dA=$",
+   "choices": [
+    "$r\\,dr\\,d\\phi$",
+    "$dr\\,d\\phi$",
+    "$r^2\\,dr\\,d\\phi$",
+    "$dr\\,d\\phi/r$"
+   ],
+   "answer": 0,
+   "explain": "A patch has sides $dr$ and $r\\,d\\phi$.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-09",
+   "question": "Which substitution suits $\\int\\dfrac{x\\,dx}{(x^2+a^2)^{3/2}}$?",
+   "choices": [
+    "$u=x^2+a^2$",
+    "$u=x$",
+    "$x=a\\sin\\theta$",
+    "$u=(x^2+a^2)^{3/2}$"
+   ],
+   "answer": 0,
+   "explain": "Then $du=2x\\,dx$ and the integral becomes $\\tfrac12\\int u^{-3/2}du$.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-10",
+   "question": "For small $x$, $\\sqrt{1+x}\\approx$",
+   "choices": [
+    "$1+x/2$",
+    "$1+x$",
+    "$1+2x$",
+    "$1-x/2$"
+   ],
+   "answer": 0,
+   "explain": "$(1+x)^n\\approx1+nx$ with $n=\\tfrac12$.",
+   "topics": [
+    "calculus"
+   ]
+  },
   {
    "id": "quiz-conductors-01",
    "question": "Resistance of $100\\ \\mathrm{m}$ of copper wire with a $1\\ \\mathrm{mm^2}$ cross-section ($\\sigma=5.8\\times10^7$)?",

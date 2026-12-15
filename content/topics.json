@@ -2,6 +2,16 @@
  "format": "Topics organize every card, problem, term and widget. Content items list one or more topic ids in their topics field; the first is the primary topic.",
  "topics": [
   {
+   "id": "calculus",
+   "title": "Calculus review",
+   "blurb": "Derivatives, partial derivatives and integration techniques used throughout the course.",
+   "widgets": [
+    "calcviz",
+    "partials"
+   ],
+   "available": true
+  },
+  {
    "id": "phasors",
    "title": "Fields and phasors",
    "blurb": "Scalar and vector fields, phasors and Euler's identity.",
@@ -242,6 +252,14 @@
   "oblique": {
    "title": "Oblique incidence",
    "topic": "boundaries"
+  },
+  "calcviz": {
+   "title": "Derivatives and integrals",
+   "topic": "calculus"
+  },
+  "partials": {
+   "title": "Partial derivatives",
+   "topic": "calculus"
   }
  }
 }

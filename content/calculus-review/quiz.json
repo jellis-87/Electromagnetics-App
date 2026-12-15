@@ -1,0 +1,156 @@
+{
+ "unit": "calculus-review",
+ "format": "Text with inline TeX in $...$. The correct choice is at index answer; the app shuffles the choices.",
+ "questions": [
+  {
+   "id": "quiz-calculus-01",
+   "question": "What is $\\dfrac{d}{dx}\\left(x^2e^{3x}\\right)$?",
+   "choices": [
+    "$(2x+3x^2)e^{3x}$",
+    "$6xe^{3x}$",
+    "$2xe^{3x}$",
+    "$x^2e^{3x}$"
+   ],
+   "answer": 0,
+   "explain": "Product rule: $2x\\cdot e^{3x}+x^2\\cdot3e^{3x}$.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-02",
+   "question": "What is $\\dfrac{d}{dt}\\sin(\\omega t+\\phi)$?",
+   "choices": [
+    "$\\omega\\cos(\\omega t+\\phi)$",
+    "$\\cos(\\omega t+\\phi)$",
+    "$-\\omega\\cos(\\omega t+\\phi)$",
+    "$\\omega\\sin(\\omega t+\\phi)$"
+   ],
+   "answer": 0,
+   "explain": "Chain rule: the inside $\\omega t+\\phi$ has derivative $\\omega$.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-03",
+   "question": "For $f=x^2y^3$, what is $\\partial f/\\partial y$?",
+   "choices": [
+    "$3x^2y^2$",
+    "$2xy^3$",
+    "$6xy^2$",
+    "$5x^2y^3$"
+   ],
+   "answer": 0,
+   "explain": "Hold $x$ constant: $x^2$ is just a coefficient.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-04",
+   "question": "For $f=e^{xy}$, what is $\\partial^2f/\\partial x\\,\\partial y$?",
+   "choices": [
+    "$(1+xy)e^{xy}$",
+    "$xye^{xy}$",
+    "$e^{xy}$",
+    "$x^2e^{xy}$"
+   ],
+   "answer": 0,
+   "explain": "$\\partial f/\\partial x=ye^{xy}$; then $\\partial/\\partial y$ by the product rule gives $e^{xy}+xye^{xy}$.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-05",
+   "question": "In $\\int x\\cos x\\,dx$ by parts, the best choice of $u$ is",
+   "choices": [
+    "$u=x$",
+    "$u=\\cos x$",
+    "$u=x\\cos x$",
+    "$u=1$"
+   ],
+   "answer": 0,
+   "explain": "Choosing the algebraic factor makes $du=dx$ simpler, and $v=\\sin x$ is easy (LIATE).",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-06",
+   "question": "What is $\\int xe^{x}\\,dx$?",
+   "choices": [
+    "$(x-1)e^x+C$",
+    "$xe^x+C$",
+    "$\\tfrac12x^2e^x+C$",
+    "$(x+1)e^x+C$"
+   ],
+   "answer": 0,
+   "explain": "By parts: $xe^x-\\int e^xdx$.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-07",
+   "question": "What is $\\displaystyle\\int_0^{2\\pi}\\cos^2\\theta\\,d\\theta$?",
+   "choices": [
+    "$\\pi$",
+    "$2\\pi$",
+    "$0$",
+    "$\\pi/2$"
+   ],
+   "answer": 0,
+   "explain": "The average of $\\cos^2$ is $\\tfrac12$, times the interval $2\\pi$.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-08",
+   "question": "To integrate over a disk in polar coordinates, $dA=$",
+   "choices": [
+    "$r\\,dr\\,d\\phi$",
+    "$dr\\,d\\phi$",
+    "$r^2\\,dr\\,d\\phi$",
+    "$dr\\,d\\phi/r$"
+   ],
+   "answer": 0,
+   "explain": "A patch has sides $dr$ and $r\\,d\\phi$.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-09",
+   "question": "Which substitution suits $\\int\\dfrac{x\\,dx}{(x^2+a^2)^{3/2}}$?",
+   "choices": [
+    "$u=x^2+a^2$",
+    "$u=x$",
+    "$x=a\\sin\\theta$",
+    "$u=(x^2+a^2)^{3/2}$"
+   ],
+   "answer": 0,
+   "explain": "Then $du=2x\\,dx$ and the integral becomes $\\tfrac12\\int u^{-3/2}du$.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-10",
+   "question": "For small $x$, $\\sqrt{1+x}\\approx$",
+   "choices": [
+    "$1+x/2$",
+    "$1+x$",
+    "$1+2x$",
+    "$1-x/2$"
+   ],
+   "answer": 0,
+   "explain": "$(1+x)^n\\approx1+nx$ with $n=\\tfrac12$.",
+   "topics": [
+    "calculus"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,393 @@
+{
+ "unit": "Calculus review",
+ "format": "Text with inline TeX in $...$ and display TeX in $$...$$. Answer label and value fields are TeX without delimiters.",
+ "problems": [
+  {
+   "id": "calculus-01",
+   "difficulty": 1,
+   "title": "Product rule",
+   "prompt": "Differentiate $f(x)=x^3\\sin x$.",
+   "hints": [
+    "Use $(uv)'=u'v+uv'$ with $u=x^3$, $v=\\sin x$."
+   ],
+   "steps": [
+    "$$f'(x)=(x^3)'\\sin x+x^3(\\sin x)'$$",
+    "$$f'(x)=3x^2\\sin x+x^3\\cos x$$"
+   ],
+   "answers": [
+    {
+     "label": "f'(x)",
+     "value": "3x^2\\sin x+x^3\\cos x"
+    }
+   ],
+   "widget": "calcviz",
+   "source": "original",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "calculus-02",
+   "difficulty": 1,
+   "title": "Quotient rule",
+   "prompt": "Differentiate $f(x)=\\dfrac{x}{x^2+1}$ and find where $f'(x)=0$.",
+   "hints": [
+    "$(f/g)'=(f'g-fg')/g^2$."
+   ],
+   "steps": [
+    "$$f'(x)=\\frac{(1)(x^2+1)-x(2x)}{(x^2+1)^2}=\\frac{1-x^2}{(x^2+1)^2}$$",
+    "The numerator is zero at $x=\\pm1$: a maximum of $\\tfrac12$ at $x=1$ and a minimum of $-\\tfrac12$ at $x=-1$."
+   ],
+   "answers": [
+    {
+     "label": "f'(x)",
+     "value": "\\frac{1-x^2}{(x^2+1)^2}"
+    },
+    {
+     "label": "f'(x)=0",
+     "value": "x=\\pm1"
+    }
+   ],
+   "widget": "calcviz",
+   "source": "original",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "calculus-03",
+   "difficulty": 1,
+   "title": "Chain rule",
+   "prompt": "Differentiate $g(x)=e^{-x^2/2}$ and $h(t)=\\sin^2(\\omega t)$.",
+   "hints": [
+    "Outside function first, then multiply by the derivative of the inside.",
+    "$\\sin^2(\\omega t)=\\big(\\sin(\\omega t)\\big)^2$ has two layers of chain rule."
+   ],
+   "steps": [
+    "$$g'(x)=e^{-x^2/2}\\cdot\\frac{d}{dx}\\left(-\\frac{x^2}{2}\\right)=-x\\,e^{-x^2/2}$$",
+    "$$h'(t)=2\\sin(\\omega t)\\cdot\\cos(\\omega t)\\cdot\\omega=\\omega\\sin(2\\omega t)$$"
+   ],
+   "answers": [
+    {
+     "label": "g'(x)",
+     "value": "-x\\,e^{-x^2/2}"
+    },
+    {
+     "label": "h'(t)",
+     "value": "2\\omega\\sin\\omega t\\cos\\omega t=\\omega\\sin2\\omega t"
+    }
+   ],
+   "widget": "calcviz",
+   "source": "original",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "calculus-04",
+   "difficulty": 2,
+   "title": "Partial derivatives and mixed partials",
+   "prompt": "For $f(x,y)=x^2y+e^{xy}$, find $\\partial f/\\partial x$, $\\partial f/\\partial y$, and check that the two mixed partials agree.",
+   "hints": [
+    "For $\\partial/\\partial x$, treat $y$ as a constant, and the other way round.",
+    "$\\frac{\\partial}{\\partial x}e^{xy}=y\\,e^{xy}$ by the chain rule."
+   ],
+   "steps": [
+    "$$\\frac{\\partial f}{\\partial x}=2xy+y\\,e^{xy},\\qquad\\frac{\\partial f}{\\partial y}=x^2+x\\,e^{xy}$$",
+    "$$\\frac{\\partial^2f}{\\partial y\\,\\partial x}=\\frac{\\partial}{\\partial y}\\left(2xy+ye^{xy}\\right)=2x+e^{xy}+xy\\,e^{xy}$$",
+    "$$\\frac{\\partial^2f}{\\partial x\\,\\partial y}=\\frac{\\partial}{\\partial x}\\left(x^2+xe^{xy}\\right)=2x+e^{xy}+xy\\,e^{xy}$$",
+    "They agree, as they must for a smooth function."
+   ],
+   "answers": [
+    {
+     "label": "\\partial f/\\partial x",
+     "value": "2xy+y\\,e^{xy}"
+    },
+    {
+     "label": "\\partial f/\\partial y",
+     "value": "x^2+x\\,e^{xy}"
+    },
+    {
+     "label": "\\partial^2f/\\partial x\\partial y",
+     "value": "2x+(1+xy)\\,e^{xy}"
+    }
+   ],
+   "widget": "partials",
+   "source": "original",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "calculus-05",
+   "difficulty": 2,
+   "title": "Field from a potential",
+   "prompt": "The potential of a point charge is proportional to $V=\\dfrac{1}{\\sqrt{x^2+y^2+z^2}}$. Find $\\partial V/\\partial x$, then $\\mathbf{E}=-\\nabla V$ at $(1,2,2)$.",
+   "hints": [
+    "Write $V=(x^2+y^2+z^2)^{-1/2}$ and use the chain rule.",
+    "By symmetry the $y$ and $z$ partials have the same form."
+   ],
+   "steps": [
+    "$$\\frac{\\partial V}{\\partial x}=-\\frac12(x^2+y^2+z^2)^{-3/2}(2x)=-\\frac{x}{(x^2+y^2+z^2)^{3/2}}$$",
+    "$$\\mathbf{E}=-\\nabla V=\\frac{x\\hat{\\mathbf{x}}+y\\hat{\\mathbf{y}}+z\\hat{\\mathbf{z}}}{(x^2+y^2+z^2)^{3/2}}=\\frac{\\mathbf{R}}{R^3}$$",
+    "$$R=3:\\qquad\\mathbf{E}=\\frac{(1,2,2)}{27}=(0.0370,\\ 0.0741,\\ 0.0741)$$",
+    "It points away from the origin and falls as $1/R^2$, as Coulomb's law says."
+   ],
+   "answers": [
+    {
+     "label": "\\partial V/\\partial x",
+     "value": "-\\frac{x}{(x^2+y^2+z^2)^{3/2}}"
+    },
+    {
+     "label": "\\mathbf{E}(1,2,2)",
+     "value": "(0.0370,\\ 0.0741,\\ 0.0741)"
+    }
+   ],
+   "widget": "partials",
+   "source": "original",
+   "topics": [
+    "calculus",
+    "electrostatics"
+   ]
+  },
+  {
+   "id": "calculus-06",
+   "difficulty": 1,
+   "title": "Integration by parts",
+   "prompt": "Evaluate $\\displaystyle\\int x\\,e^{-2x}\\,dx$.",
+   "hints": [
+    "Take $u=x$ (algebraic) and $dv=e^{-2x}dx$ (exponential)."
+   ],
+   "steps": [
+    "$$u=x,\\quad du=dx,\\quad dv=e^{-2x}dx,\\quad v=-\\tfrac12e^{-2x}$$",
+    "$$\\int xe^{-2x}dx=-\\tfrac12xe^{-2x}-\\int\\left(-\\tfrac12e^{-2x}\\right)dx=-\\tfrac12xe^{-2x}-\\tfrac14e^{-2x}+C$$",
+    "$$=-\\left(\\frac{x}{2}+\\frac14\\right)e^{-2x}+C$$"
+   ],
+   "answers": [
+    {
+     "label": "\\int xe^{-2x}dx",
+     "value": "-\\left(\\frac{x}{2}+\\frac14\\right)e^{-2x}+C"
+    }
+   ],
+   "widget": "calcviz",
+   "source": "original",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "calculus-07",
+   "difficulty": 1,
+   "title": "A definite integral by parts",
+   "prompt": "Evaluate $\\displaystyle\\int_0^\\pi x\\sin x\\,dx$.",
+   "hints": [
+    "$u=x$, $dv=\\sin x\\,dx$."
+   ],
+   "steps": [
+    "$$\\int x\\sin x\\,dx=-x\\cos x+\\int\\cos x\\,dx=-x\\cos x+\\sin x$$",
+    "$$\\Big[-x\\cos x+\\sin x\\Big]_0^\\pi=(-\\pi\\cos\\pi+0)-(0)=\\pi$$"
+   ],
+   "answers": [
+    {
+     "label": "I",
+     "value": "\\pi\\approx3.14"
+    }
+   ],
+   "widget": "calcviz",
+   "source": "original",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "calculus-08",
+   "difficulty": 2,
+   "title": "By parts twice",
+   "prompt": "Evaluate $\\displaystyle\\int x^2\\cos x\\,dx$.",
+   "hints": [
+    "Start with $u=x^2$. The integral that is left needs parts again, with $u=x$."
+   ],
+   "steps": [
+    "$$\\int x^2\\cos x\\,dx=x^2\\sin x-\\int2x\\sin x\\,dx$$",
+    "$$\\int2x\\sin x\\,dx=-2x\\cos x+\\int2\\cos x\\,dx=-2x\\cos x+2\\sin x$$",
+    "$$\\int x^2\\cos x\\,dx=x^2\\sin x+2x\\cos x-2\\sin x+C$$"
+   ],
+   "answers": [
+    {
+     "label": "I",
+     "value": "x^2\\sin x+2x\\cos x-2\\sin x+C"
+    }
+   ],
+   "widget": "calcviz",
+   "source": "original",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "calculus-09",
+   "difficulty": 2,
+   "title": "Integrating ln x",
+   "prompt": "Evaluate $\\displaystyle\\int\\ln x\\,dx$.",
+   "hints": [
+    "There is only one factor. Take $u=\\ln x$ and $dv=dx$."
+   ],
+   "steps": [
+    "$$u=\\ln x,\\quad du=\\frac{dx}{x},\\quad v=x$$",
+    "$$\\int\\ln x\\,dx=x\\ln x-\\int x\\cdot\\frac1x\\,dx=x\\ln x-x+C$$"
+   ],
+   "answers": [
+    {
+     "label": "I",
+     "value": "x\\ln x-x+C"
+    }
+   ],
+   "widget": "calcviz",
+   "source": "original",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "calculus-10",
+   "difficulty": 1,
+   "title": "Substitution",
+   "prompt": "Evaluate $\\displaystyle\\int_0^1\\frac{x}{x^2+1}\\,dx$.",
+   "hints": [
+    "Let $u=x^2+1$, so $du=2x\\,dx$. Change the limits."
+   ],
+   "steps": [
+    "$$u=x^2+1,\\quad du=2x\\,dx,\\quad x=0\\to u=1,\\ x=1\\to u=2$$",
+    "$$\\int_1^2\\frac{1}{2u}\\,du=\\frac12\\ln2=0.347$$"
+   ],
+   "answers": [
+    {
+     "label": "I",
+     "value": "\\tfrac12\\ln2=0.347"
+    }
+   ],
+   "widget": "calcviz",
+   "source": "original",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "calculus-11",
+   "difficulty": 2,
+   "title": "The line-charge integral",
+   "prompt": "The field at distance $a$ from the middle of a line charge of length $2L$ involves $\\displaystyle\\int_{-L}^{L}\\frac{dz}{(z^2+a^2)^{3/2}}$. Evaluate it in general, then for $L=1\\ \\mathrm{m}$ and $a=0.5\\ \\mathrm{m}$. What happens as $L\\to\\infty$?",
+   "hints": [
+    "Substitute $z=a\\tan\\theta$, so $dz=a\\sec^2\\theta\\,d\\theta$ and $z^2+a^2=a^2\\sec^2\\theta$."
+   ],
+   "steps": [
+    "$$\\int\\frac{a\\sec^2\\theta\\,d\\theta}{a^3\\sec^3\\theta}=\\frac{1}{a^2}\\int\\cos\\theta\\,d\\theta=\\frac{\\sin\\theta}{a^2}=\\frac{z}{a^2\\sqrt{z^2+a^2}}$$",
+    "$$\\int_{-L}^{L}\\frac{dz}{(z^2+a^2)^{3/2}}=\\frac{2L}{a^2\\sqrt{L^2+a^2}}$$",
+    "$$L=1,\\ a=0.5:\\qquad\\frac{2}{0.25\\sqrt{1.25}}=7.16\\ \\mathrm{m^{-2}}$$",
+    "As $L\\to\\infty$ it tends to $2/a^2$, which gives the infinite line's $E=\\rho_\\ell/(2\\pi\\varepsilon_0a)$."
+   ],
+   "answers": [
+    {
+     "label": "I",
+     "value": "\\frac{2L}{a^2\\sqrt{L^2+a^2}}"
+    },
+    {
+     "label": "L=1,\\ a=0.5",
+     "value": "7.16\\ \\mathrm{m^{-2}}"
+    },
+    {
+     "label": "L\\to\\infty",
+     "value": "2/a^2"
+    }
+   ],
+   "widget": "charges",
+   "source": "original",
+   "topics": [
+    "calculus",
+    "electrostatics"
+   ]
+  },
+  {
+   "id": "calculus-12",
+   "difficulty": 1,
+   "title": "Average of cos squared",
+   "prompt": "Show that the average of $\\cos^2(\\omega t+\\phi)$ over one period $T=2\\pi/\\omega$ is $\\tfrac12$. Use it to find the average power in a $50\\ \\Omega$ resistor with $v(t)=10\\cos\\omega t\\ \\mathrm{V}$.",
+   "hints": [
+    "Use $\\cos^2\\theta=\\tfrac12(1+\\cos2\\theta)$. The $\\cos2\\theta$ part averages to zero over a period."
+   ],
+   "steps": [
+    "$$\\frac1T\\int_0^T\\frac{1+\\cos(2\\omega t+2\\phi)}{2}\\,dt=\\frac12+0=\\frac12$$",
+    "$$P_{\\mathrm{av}}=\\frac{1}{T}\\int_0^T\\frac{v^2}{R}dt=\\frac{10^2}{50}\\cdot\\frac12=1\\ \\mathrm{W}$$"
+   ],
+   "answers": [
+    {
+     "label": "\\langle\\cos^2\\rangle",
+     "value": "\\tfrac12"
+    },
+    {
+     "label": "P_{\\mathrm{av}}",
+     "value": "1\\ \\mathrm{W}"
+    }
+   ],
+   "widget": "calcviz",
+   "source": "original",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "calculus-13",
+   "difficulty": 2,
+   "title": "Charge on a disk, in polar coordinates",
+   "prompt": "A disk of radius $a=10\\ \\mathrm{cm}$ carries surface charge $\\rho_s=r\\ \\mathrm{C/m^2}$ ($r$ in metres). Find the total charge.",
+   "hints": [
+    "$dA=r\\,dr\\,d\\phi$: do not forget the $r$.",
+    "$Q=\\int_0^{2\\pi}\\int_0^a\\rho_s\\,r\\,dr\\,d\\phi$."
+   ],
+   "steps": [
+    "$$Q=\\int_0^{2\\pi}\\!\\!\\int_0^a r\\cdot r\\,dr\\,d\\phi=2\\pi\\frac{a^3}{3}$$",
+    "$$Q=\\frac{2\\pi(0.1)^3}{3}=2.09\\ \\mathrm{mC}$$"
+   ],
+   "answers": [
+    {
+     "label": "Q",
+     "value": "2.09\\ \\mathrm{mC}"
+    }
+   ],
+   "widget": null,
+   "source": "original",
+   "topics": [
+    "calculus",
+    "electrostatics"
+   ]
+  },
+  {
+   "id": "calculus-14",
+   "difficulty": 1,
+   "title": "Small changes with the differential",
+   "prompt": "A parallel-plate capacitor has $C=\\varepsilon A/d$. If the gap $d$ grows by 1%, by about what percentage does $C$ change? If both $A$ and $d$ grow by 1%?",
+   "hints": [
+    "$\\dfrac{\\Delta C}{C}\\approx\\dfrac{\\partial C}{\\partial A}\\dfrac{\\Delta A}{C}+\\dfrac{\\partial C}{\\partial d}\\dfrac{\\Delta d}{C}$."
+   ],
+   "steps": [
+    "$$\\frac{\\partial C}{\\partial d}=-\\frac{\\varepsilon A}{d^2}\\ \\Rightarrow\\ \\frac{\\Delta C}{C}\\approx-\\frac{\\Delta d}{d}=-1\\%$$",
+    "$$\\frac{\\Delta C}{C}\\approx\\frac{\\Delta A}{A}-\\frac{\\Delta d}{d}=1\\%-1\\%=0$$"
+   ],
+   "answers": [
+    {
+     "label": "\\Delta d=1\\%",
+     "value": "\\Delta C\\approx-1\\%"
+    },
+    {
+     "label": "\\Delta A=\\Delta d=1\\%",
+     "value": "\\Delta C\\approx0"
+    }
+   ],
+   "widget": null,
+   "source": "original",
+   "topics": [
+    "calculus"
+   ]
+  }
+ ]
+}
