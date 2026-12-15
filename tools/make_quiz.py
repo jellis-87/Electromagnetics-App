@@ -45,7 +45,7 @@ q(F,T,"For $f=e^{xy}$, what is $\\partial^2f/\\partial x\\,\\partial y$?","$(1+x
 q(F,T,"In $\\int x\\cos x\\,dx$ by parts, the best choice of $u$ is","$u=x$",["$u=\\cos x$","$u=x\\cos x$","$u=1$"],"Choosing the algebraic factor makes $du=dx$ simpler, and $v=\\sin x$ is easy (LIATE).")
 q(F,T,"What is $\\int xe^{x}\\,dx$?","$(x-1)e^x+C$",["$xe^x+C$","$\\tfrac12x^2e^x+C$","$(x+1)e^x+C$"],"By parts: $xe^x-\\int e^xdx$.")
 q(F,T,"What is $\\displaystyle\\int_0^{2\\pi}\\cos^2\\theta\\,d\\theta$?","$\\pi$",["$2\\pi$","$0$","$\\pi/2$"],"The average of $\\cos^2$ is $\\tfrac12$, times the interval $2\\pi$.")
-q(F,T,"To integrate over a disk in polar coordinates, $dA=$","$r\\,dr\\,d\\phi$",["$dr\\,d\\phi$","$r^2\\,dr\\,d\\phi$","$dr\\,d\\phi/r$"],"A patch has sides $dr$ and $r\\,d\\phi$.")
+q(F,T,"To integrate over a disk in polar coordinates, $dA=$","$\\rho\\,d\\rho\\,d\\phi$",["$d\\rho\\,d\\phi$","$\\rho^2\\,d\\rho\\,d\\phi$","$d\\rho\\,d\\phi/\\rho$"],"A patch has sides $d\\rho$ and $\\rho\\,d\\phi$.")
 q(F,T,"Which substitution suits $\\int\\dfrac{x\\,dx}{(x^2+a^2)^{3/2}}$?","$u=x^2+a^2$",["$u=x$","$x=a\\sin\\theta$","$u=(x^2+a^2)^{3/2}$"],"Then $du=2x\\,dx$ and the integral becomes $\\tfrac12\\int u^{-3/2}du$.")
 q(F,T,"For small $x$, $\\sqrt{1+x}\\approx$","$1+x/2$",["$1+x$","$1+2x$","$1-x/2$"],"$(1+x)^n\\approx1+nx$ with $n=\\tfrac12$.")
 q(F,T,"What is $\\int\\cos 2x\\,dx$?","$\\tfrac12\\sin 2x+C$",["$2\\sin 2x+C$","$-\\tfrac12\\sin 2x+C$","$\\sin 2x+C$"],"Undo the chain rule: $\\frac{d}{dx}\\sin 2x=2\\cos 2x$, so divide by 2.")
@@ -117,17 +117,17 @@ q(F,T,"The divergence of any curl is","Zero",["The gradient","The curl","One"],"
 q(F,T,"The divergence theorem relates","A volume integral of $\\nabla\\cdot\\mathbf{F}$ to the flux through the closed surface",["A line integral to a surface integral of the curl","A gradient to a line integral","Two volume integrals"],"$\\int_V\\nabla\\cdot\\mathbf{F}\\,dv=\\oint_S\\mathbf{F}\\cdot d\\mathbf{s}$.")
 q(F,T,"Stokes's theorem relates","The circulation around a loop to the flux of the curl through it",["Flux to divergence","Gradient to potential","Two surface integrals"],"$\\oint_C\\mathbf{F}\\cdot d\\mathbf{l}=\\int_S(\\nabla\\times\\mathbf{F})\\cdot d\\mathbf{s}$.")
 x,y=3,4
-q(F,T,"The point $(x,y)=(3,4)$ has cylindrical coordinates",f"$r=5,\\ \\phi={tr(deg(math.atan2(y,x)))}^\\circ$",["$r=7,\\ \\phi=53.1^\\circ$",f"$r=5,\\ \\phi={tr(deg(math.atan2(x,y)))}^\\circ$","$r=25,\\ \\phi=53.1^\\circ$"],"$r=\\sqrt{x^2+y^2}$, $\\phi=\\tan^{-1}(y/x)$.")
+q(F,T,"The point $(x,y)=(3,4)$ has cylindrical coordinates",f"$\\rho=5,\\ \\phi={tr(deg(math.atan2(y,x)))}^\\circ$",["$\\rho=7,\\ \\phi=53.1^\\circ$",f"$\\rho=5,\\ \\phi={tr(deg(math.atan2(x,y)))}^\\circ$","$\\rho=25,\\ \\phi=53.1^\\circ$"],"$\\rho=\\sqrt{x^2+y^2}$, $\\phi=\\tan^{-1}(y/x)$.")
 q(F,T,"Differential volume in spherical coordinates?","$R^2\\sin\\theta\\,dR\\,d\\theta\\,d\\phi$",["$R\\,dR\\,d\\theta\\,d\\phi$","$dR\\,d\\theta\\,d\\phi$","$R^2\\,dR\\,d\\theta\\,d\\phi$"],"The sides are $dR$, $R\\,d\\theta$ and $R\\sin\\theta\\,d\\phi$.")
-q(F,T,"Which unit vector changes direction from point to point?","$\\hat{\\mathbf{r}}$ (cylindrical)",["$\\hat{\\mathbf{x}}$","$\\hat{\\mathbf{z}}$","$\\hat{\\mathbf{y}}$"],"$\\hat{\\mathbf{r}}$ points away from the $z$ axis, so it depends on $\\phi$.")
+q(F,T,"Which unit vector changes direction from point to point?","$\\hat{\\boldsymbol{\\rho}}$ (cylindrical)",["$\\hat{\\mathbf{x}}$","$\\hat{\\mathbf{z}}$","$\\hat{\\mathbf{y}}$"],"$\\hat{\\boldsymbol{\\rho}}$ points away from the $z$ axis, so it depends on $\\phi$.")
 
 # ---------------- Electrostatics ----------------
 F,T="electrostatics",["electrostatics"]
 Qc,R=1e-9,0.1; E=K*Qc/R**2
 q(F,T,"Field $10\\ \\mathrm{cm}$ from a $1\\ \\mathrm{nC}$ point charge in air?",num(E,'V/m'),[num(E/10,"V/m"),num(E*10,"V/m"),num(E/2,"V/m")],"$E=Q/(4\\pi\\varepsilon_0R^2)=(8.99\\times10^9)(10^{-9})/0.01$.")
 q(F,T,"Gauss's law says the electric flux out of a closed surface equals","The free charge enclosed",["Zero, always","The charge on the surface only","The potential on the surface"],"$\\oint\\mathbf{D}\\cdot d\\mathbf{s}=Q_{\\mathrm{enc}}$.")
-q(F,T,"How does the field of an infinite line charge fall off with distance $r$?","$1/r$",["$1/r^2$","$1/r^3$","It is constant"],"A cylinder of radius $r$ gives $E\\cdot2\\pi r\\ell=\\rho_\\ell\\ell/\\varepsilon_0$.")
-q(F,T,"The field of an infinite sheet of charge","Does not depend on distance",["Falls as $1/r$","Falls as $1/r^2$","Is zero"],"$E=\\rho_s/(2\\varepsilon_0)$ on each side.")
+q(F,T,"How does the field of an infinite line charge fall off with distance $\\rho$?","$1/\\rho$",["$1/\\rho^2$","$1/\\rho^3$","It is constant"],"A cylinder of radius $\\rho$ gives $E\\cdot2\\pi \\rho\\ell=\\rho_\\ell\\ell/\\varepsilon_0$.")
+q(F,T,"The field of an infinite sheet of charge","Does not depend on distance",["Falls as $1/\\rho$","Falls as $1/\\rho^2$","Is zero"],"$E=\\rho_s/(2\\varepsilon_0)$ on each side.")
 q(F,T,"Inside a conductor in electrostatic equilibrium, $\\mathbf{E}$ is","Zero",["Equal to the surface field","Normal to the surface","Infinite"],"Any field would move the free charges until it vanished.")
 q(F,T,"At a charge-free dielectric boundary, which field components are continuous?","Tangential $\\mathbf{E}$ and normal $\\mathbf{D}$",["Normal $\\mathbf{E}$ and tangential $\\mathbf{D}$","All of $\\mathbf{E}$","Nothing"],"$E_{1t}=E_{2t}$ and $D_{1n}-D_{2n}=\\rho_s=0$.")
 A_,d,er=1e-2,1e-3,4; Cc=er*EPS0*A_/d
@@ -149,7 +149,7 @@ q(F,T,"Where does excess charge on a conductor sit?","On its outer surface",["Sp
 # ---------------- Magnetostatics ----------------
 F,T="magnetostatics",["magnetostatics"]
 I,r=10,0.05; B=MU0*I/(2*math.pi*r)
-q(F,T,"$B$ at $5\\ \\mathrm{cm}$ from a long wire carrying $10\\ \\mathrm{A}$?",num(B,'T'),[num(B*2,'T'),num(B/2,'T'),num(MU0*I/(2*r),'T')],"$B=\\mu_0I/(2\\pi r)$.")
+q(F,T,"$B$ at $5\\ \\mathrm{cm}$ from a long wire carrying $10\\ \\mathrm{A}$?",num(B,'T'),[num(B*2,'T'),num(B/2,'T'),num(MU0*I/(2*r),'T')],"$B=\\mu_0I/(2\\pi \\rho)$.")
 q(F,T,"Which way does $\\mathbf{B}$ circle a current flowing along $+z$?","$+\\hat{\\boldsymbol{\\phi}}$ (counterclockwise seen from above)",["$-\\hat{\\boldsymbol{\\phi}}$","Along $+\\hat{\\mathbf{z}}$","Radially outward"],"Right-hand rule: thumb along the current, fingers along $\\mathbf{B}$.")
 q(F,T,"The magnetic force on a moving charge is","$q\\mathbf{u}\\times\\mathbf{B}$",["$q\\mathbf{B}$","$q\\mathbf{u}\\cdot\\mathbf{B}$","$q\\mathbf{E}\\times\\mathbf{B}$"],"It is perpendicular to the velocity, so it does no work.")
 q(F,T,"Why is $\\nabla\\cdot\\mathbf{B}=0$?","There are no magnetic charges",["$\\mathbf{B}$ is always zero","Currents are always steady","$\\mu$ is constant"],"Field lines of $\\mathbf{B}$ always close on themselves.")

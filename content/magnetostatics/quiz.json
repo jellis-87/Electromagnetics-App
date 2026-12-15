@@ -12,7 +12,7 @@
     "$126\\ \\mathrm{\\mu T}$"
    ],
    "answer": 0,
-   "explain": "$B=\\mu_0I/(2\\pi r)$.",
+   "explain": "$B=\\mu_0I/(2\\pi \\rho)$.",
    "topics": [
     "magnetostatics"
    ]

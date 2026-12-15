@@ -41,7 +41,7 @@ C=[
 ("What is $\\int\\dfrac{dx}{(x^2+a^2)^{3/2}}$? (It appears in the field of a line of charge.)",D(r"\int\frac{dx}{(x^2+a^2)^{3/2}}=\frac{x}{a^2\sqrt{x^2+a^2}}+C"),"equation",T),
 ("What is $\\int\\dfrac{x\\,dx}{(x^2+a^2)^{3/2}}$? (It appears in the field on the axis of a disk.)",D(r"\int\frac{x\,dx}{(x^2+a^2)^{3/2}}=-\frac{1}{\sqrt{x^2+a^2}}+C")+"Substitute $u=x^2+a^2$.","equation",T),
 ("What is $\\int\\dfrac{dx}{\\sqrt{x^2+a^2}}$? (It appears in the potential of a line of charge.)",D(r"\int\frac{dx}{\sqrt{x^2+a^2}}=\ln\left(x+\sqrt{x^2+a^2}\right)+C"),"equation",T),
-("What is the area element in polar coordinates, and the volume element in cylindrical and spherical coordinates?",D(r"dA=r\,dr\,d\phi,\quad dv=r\,dr\,d\phi\,dz,\quad dv=R^2\sin\theta\,dR\,d\theta\,d\phi")+"The extra factors are Jacobians.","equation",T),
+("What is the area element in polar coordinates, and the volume element in cylindrical and spherical coordinates?",D(r"dA=\rho\,d\rho\,d\phi,\quad dv=\rho\,d\rho\,d\phi\,dz,\quad dv=R^2\sin\theta\,dR\,d\theta\,d\phi")+"The extra factors are Jacobians.","equation",T),
 ("Which small-$x$ approximations (Taylor series about $x=0$) are worth knowing?",D(r"e^x\approx1+x,\quad\sin x\approx x,\quad\cos x\approx1-\frac{x^2}{2},\quad(1+x)^n\approx1+nx")+"For $|x|\\ll1$. Used for far-field and low-loss approximations.","equation",T),
 ("How does L'Hôpital's rule evaluate a $0/0$ or $\\infty/\\infty$ limit?",D(r"\lim\frac{f}{g}=\lim\frac{f'}{g'}")+"When the limit is $0/0$ or $\\infty/\\infty$.","equation",T),
 ("What does an indefinite integral $\\int f(x)\\,dx$ mean?","The whole family of antiderivatives $F(x)+C$: every function whose derivative is $f$. They differ only by the constant $C$, which shifts the curve up or down.","concept",T),
@@ -71,7 +71,7 @@ G=[
 ("Substitution","","","Changing variables, $u=g(x)$, to turn an integral into a simpler one.",None,T),
 ("Gradient","\\nabla f","","The vector of partial derivatives. It points uphill, with magnitude equal to the steepest slope.","partials",T),
 ("Total differential","df","","The change in $f$ from small changes in all its variables: $\\sum(\\partial f/\\partial x_i)\\,dx_i$.","partials",T),
-("Jacobian","","","The scale factor between coordinate systems in an integral, such as the $r$ in $r\\,dr\\,d\\phi$.",None,T),
+("Jacobian","","","The scale factor between coordinate systems in an integral, such as the $\\rho$ in $\\rho\\,d\\rho\\,d\\phi$.",None,T),
 ("Taylor series","","","A power-series expansion of a function about a point, used to approximate it near that point.",None,T),
 ]
 
@@ -175,9 +175,9 @@ add(difficulty=1,title="Average of cos squared",
 a=0.1; Q=2*math.pi*a**3/3
 same(quad(lambda r:r*r*2*math.pi,0,a),Q)
 add(difficulty=2,title="Charge on a disk, in polar coordinates",
- prompt="A disk of radius $a=10\\ \\mathrm{cm}$ carries surface charge $\\rho_s=r\\ \\mathrm{C/m^2}$ ($r$ in metres). Find the total charge.",
- hints=["$dA=r\\,dr\\,d\\phi$: do not forget the $r$.","$Q=\\int_0^{2\\pi}\\int_0^a\\rho_s\\,r\\,dr\\,d\\phi$."],
- steps=[D(r"Q=\int_0^{2\pi}\!\!\int_0^a r\cdot r\,dr\,d\phi=2\pi\frac{a^3}{3}"),D(f"Q=\\frac{{2\\pi(0.1)^3}}{{3}}={teng(Q,'C')}")],
+ prompt="A disk of radius $a=10\\ \\mathrm{cm}$ carries surface charge $\\rho_s=\\rho\\ \\mathrm{C/m^2}$ ($\\rho$ in metres). Find the total charge.",
+ hints=["$dA=\\rho\\,d\\rho\\,d\\phi$: do not forget the $\\rho$.","$Q=\\int_0^{2\\pi}\\int_0^a\\rho_s\\,\\rho\\,d\\rho\\,d\\phi$."],
+ steps=[D(r"Q=\int_0^{2\pi}\!\!\int_0^a \rho\cdot \rho\,d\rho\,d\phi=2\pi\frac{a^3}{3}"),D(f"Q=\\frac{{2\\pi(0.1)^3}}{{3}}={teng(Q,'C')}")],
  answers=[{"label":"Q","value":teng(Q,'C')}],widget=None,topics=["calculus","electrostatics"])
 
 add(difficulty=1,title="Small changes with the differential",

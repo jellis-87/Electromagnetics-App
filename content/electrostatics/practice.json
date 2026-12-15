@@ -97,11 +97,11 @@
    "title": "Charged disk, on the axis",
    "prompt": "A disk of radius $20\\ \\mathrm{cm}$ carries $\\rho_s=1\\ \\mu\\mathrm{C/m^2}$. Find $E$ on its axis $10\\ \\mathrm{cm}$ above the center, and compare with an infinite sheet.",
    "hints": [
-    "Build the disk from rings of radius $r$ and width $dr$, each with $\\rho_l=\\rho_s\\,dr$.",
+    "Build the disk from rings of radius $\\rho$ and width $d\\rho$, each with $\\rho_l=\\rho_s\\,d\\rho$.",
     "Use the ring result and integrate from $0$ to $a$."
    ],
    "steps": [
-    "$$E_z=\\int_0^a\\frac{\\rho_s\\,r\\,z\\,dr}{2\\varepsilon_0(r^2+z^2)^{3/2}}=\\frac{\\rho_s}{2\\varepsilon_0}\\left(1-\\frac{z}{\\sqrt{z^2+a^2}}\\right)$$",
+    "$$E_z=\\int_0^a\\frac{\\rho_s\\,\\rho\\,z\\,d\\rho}{2\\varepsilon_0(\\rho^2+z^2)^{3/2}}=\\frac{\\rho_s}{2\\varepsilon_0}\\left(1-\\frac{z}{\\sqrt{z^2+a^2}}\\right)$$",
     "$$E_z=\\frac{10^{-6}}{2\\varepsilon_0}\\left(1-\\frac{0.1}{0.224}\\right)=31.2\\ \\mathrm{kV/m}$$",
     "$$\\text{Infinite sheet: }\\frac{\\rho_s}{2\\varepsilon_0}=56.5\\ \\mathrm{kV/m}$$",
     "The disk gives 55.3% of the sheet value at this height. Close in, $z\\ll a$, they agree."
@@ -126,19 +126,19 @@
    "id": "electrostatics-05",
    "difficulty": 1,
    "title": "Gauss's law for a line charge",
-   "prompt": "Use Gauss's law to find $\\mathbf{E}$ a distance $r$ from an infinite line charge $\\rho_l$, then evaluate it for $\\rho_l=10\\ \\mathrm{nC/m}$ and $r=50\\ \\mathrm{cm}$ in air.",
+   "prompt": "Use Gauss's law to find $\\mathbf{E}$ a distance $\\rho$ from an infinite line charge $\\rho_l$, then evaluate it for $\\rho_l=10\\ \\mathrm{nC/m}$ and $\\rho=50\\ \\mathrm{cm}$ in air.",
    "hints": [
-    "Use a cylinder of radius $r$ and length $\\ell$ around the line. No flux leaves the flat ends."
+    "Use a cylinder of radius $\\rho$ and length $\\ell$ around the line. No flux leaves the flat ends."
    ],
    "steps": [
-    "$$\\oint\\mathbf{D}\\cdot d\\mathbf{s}=D_r(2\\pi r\\ell)=\\rho_l\\ell$$",
-    "$$\\mathbf{E}=\\hat{\\mathbf{r}}\\,\\frac{\\rho_l}{2\\pi\\varepsilon_0r}$$",
+    "$$\\oint\\mathbf{D}\\cdot d\\mathbf{s}=D_\\rho(2\\pi \\rho\\ell)=\\rho_l\\ell$$",
+    "$$\\mathbf{E}=\\hat{\\boldsymbol{\\rho}}\\,\\frac{\\rho_l}{2\\pi\\varepsilon_0\\rho}$$",
     "$$E=\\frac{10\\times10^{-9}}{2\\pi\\varepsilon_0(0.5)}=360\\ \\mathrm{V/m}$$"
    ],
    "answers": [
     {
      "label": "\\mathbf{E}",
-     "value": "\\hat{\\mathbf{r}}\\,\\frac{\\rho_l}{2\\pi\\varepsilon_0r}"
+     "value": "\\hat{\\boldsymbol{\\rho}}\\,\\frac{\\rho_l}{2\\pi\\varepsilon_0\\rho}"
     },
     {
      "label": "E",
@@ -364,11 +364,11 @@
    "title": "Capacitance of a coax",
    "prompt": "Find the capacitance per meter of a coax with inner radius $0.5\\ \\mathrm{mm}$, outer radius $2\\ \\mathrm{mm}$ and polyethylene ($\\varepsilon_r=2.25$) between.",
    "hints": [
-    "Put $\\rho_l$ on the inner conductor and use Gauss's law: $E_r=\\dfrac{\\rho_l}{2\\pi\\varepsilon r}$.",
-    "Integrate $E_r$ from $a$ to $b$ for $V$, then $C'=\\rho_l/V$."
+    "Put $\\rho_l$ on the inner conductor and use Gauss's law: $E_\\rho=\\dfrac{\\rho_l}{2\\pi\\varepsilon \\rho}$.",
+    "Integrate $E_\\rho$ from $a$ to $b$ for $V$, then $C'=\\rho_l/V$."
    ],
    "steps": [
-    "$$V=\\int_a^b\\frac{\\rho_l}{2\\pi\\varepsilon r}\\,dr=\\frac{\\rho_l}{2\\pi\\varepsilon}\\ln\\frac{b}{a}$$",
+    "$$V=\\int_a^b\\frac{\\rho_l}{2\\pi\\varepsilon \\rho}\\,d\\rho=\\frac{\\rho_l}{2\\pi\\varepsilon}\\ln\\frac{b}{a}$$",
     "$$C'=\\frac{\\rho_l}{V}=\\frac{2\\pi\\varepsilon}{\\ln(b/a)}$$",
     "$$C'=\\frac{2\\pi(2.25)\\varepsilon_0}{\\ln4}=90.3\\ \\mathrm{pF/m}$$"
    ],

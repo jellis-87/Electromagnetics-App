@@ -31,8 +31,8 @@
   },
   {
    "id": "card-vectors-04",
-   "front": "What are $\\hat{\\mathbf{x}}\\times\\hat{\\mathbf{y}}$, $\\hat{\\mathbf{r}}\\times\\hat{\\boldsymbol{\\phi}}$ and $\\hat{\\mathbf{R}}\\times\\hat{\\boldsymbol{\\theta}}$?",
-   "back": "$\\hat{\\mathbf{z}}$, $\\hat{\\mathbf{z}}$, and $\\hat{\\boldsymbol{\\phi}}$. Each set is right-handed in the order $(x,y,z)$, $(r,\\phi,z)$, $(R,\\theta,\\phi)$.",
+   "front": "What are $\\hat{\\mathbf{x}}\\times\\hat{\\mathbf{y}}$, $\\hat{\\boldsymbol{\\rho}}\\times\\hat{\\boldsymbol{\\phi}}$ and $\\hat{\\mathbf{R}}\\times\\hat{\\boldsymbol{\\theta}}$?",
+   "back": "$\\hat{\\mathbf{z}}$, $\\hat{\\mathbf{z}}$, and $\\hat{\\boldsymbol{\\phi}}$. Each set is right-handed in the order $(x,y,z)$, $(\\rho,\\phi,z)$, $(R,\\theta,\\phi)$.",
    "kind": "concept",
    "topics": [
     "vectors"
@@ -41,7 +41,7 @@
   {
    "id": "card-vectors-05",
    "front": "How do you convert Cartesian coordinates to cylindrical?",
-   "back": "$$r=\\sqrt{x^2+y^2},\\qquad \\phi=\\tan^{-1}\\frac{y}{x},\\qquad z=z$$Pick the quadrant of $\\phi$ from the signs of $x$ and $y$.",
+   "back": "$$\\rho=\\sqrt{x^2+y^2},\\qquad \\phi=\\tan^{-1}\\frac{y}{x},\\qquad z=z$$Pick the quadrant of $\\phi$ from the signs of $x$ and $y$.",
    "kind": "equation",
    "topics": [
     "vectors"
@@ -67,8 +67,8 @@
   },
   {
    "id": "card-vectors-08",
-   "front": "Why can't you add $\\hat{\\mathbf{r}}$ components at two different points?",
-   "back": "$\\hat{\\mathbf{r}}$, $\\hat{\\boldsymbol{\\phi}}$, $\\hat{\\mathbf{R}}$ and $\\hat{\\boldsymbol{\\theta}}$ point in different directions at different points. Convert to Cartesian first.",
+   "front": "Why can't you add $\\hat{\\boldsymbol{\\rho}}$ components at two different points?",
+   "back": "$\\hat{\\boldsymbol{\\rho}}$, $\\hat{\\boldsymbol{\\phi}}$, $\\hat{\\mathbf{R}}$ and $\\hat{\\boldsymbol{\\theta}}$ point in different directions at different points. Convert to Cartesian first.",
    "kind": "concept",
    "topics": [
     "vectors"
@@ -77,7 +77,7 @@
   {
    "id": "card-vectors-09",
    "front": "What is the differential length $d\\mathbf{l}$ in cylindrical coordinates?",
-   "back": "$$d\\mathbf{l}=\\hat{\\mathbf{r}}\\,dr+\\hat{\\boldsymbol{\\phi}}\\,r\\,d\\phi+\\hat{\\mathbf{z}}\\,dz$$",
+   "back": "$$d\\mathbf{l}=\\hat{\\boldsymbol{\\rho}}\\,d\\rho+\\hat{\\boldsymbol{\\phi}}\\,\\rho\\,d\\phi+\\hat{\\mathbf{z}}\\,dz$$",
    "kind": "equation",
    "topics": [
     "vectors"
@@ -86,7 +86,7 @@
   {
    "id": "card-vectors-10",
    "front": "What is the differential volume in cylindrical and spherical coordinates?",
-   "back": "$$dV=r\\,dr\\,d\\phi\\,dz,\\qquad dV=R^2\\sin\\theta\\,dR\\,d\\theta\\,d\\phi$$",
+   "back": "$$dV=\\rho\\,d\\rho\\,d\\phi\\,dz,\\qquad dV=R^2\\sin\\theta\\,dR\\,d\\theta\\,d\\phi$$",
    "kind": "equation",
    "topics": [
     "vectors"
@@ -149,7 +149,7 @@
   {
    "id": "card-vectors-17",
    "front": "What is the divergence in cylindrical coordinates?",
-   "back": "$$\\nabla\\cdot\\mathbf{A}=\\frac{1}{r}\\frac{\\partial(rA_r)}{\\partial r}+\\frac{1}{r}\\frac{\\partial A_\\phi}{\\partial\\phi}+\\frac{\\partial A_z}{\\partial z}$$",
+   "back": "$$\\nabla\\cdot\\mathbf{A}=\\frac{1}{\\rho}\\frac{\\partial(\\rho A_\\rho)}{\\partial \\rho}+\\frac{1}{\\rho}\\frac{\\partial A_\\phi}{\\partial\\phi}+\\frac{\\partial A_z}{\\partial z}$$",
    "kind": "equation",
    "topics": [
     "vectors"

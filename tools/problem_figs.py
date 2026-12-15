@@ -55,7 +55,7 @@ def _(f):
 def _(f):
     cx,cy=110,75; f.circle(cx,cy,60,"b",1.6,"b",0.12); f.circle(cx,cy,34,"m",1.2); f.circle(cx,cy,40,"m",1.2)
     f.line(cx,cy,cx+46,cy+38.5,"k",1.2); f.text(cx+52,cy+52,"a = 10 cm","k",11,"start",it=False); f.text(cx-22,cy-44,"dr","m",12)
-    f.text(240,50,"ρ_{s} = r C/m²","b",12,"end",it=False); f.text(240,72,"dA = 2πr dr","m",12,"end",it=False); f.text(240,94,"Q = ?","k",12,"end",it=False)
+    f.text(240,50,"ρ_{s} = ρ C/m²","b",12,"end",it=False); f.text(240,72,"dA = 2πρ dρ","m",12,"end",it=False); f.text(240,94,"Q = ?","k",12,"end",it=False)
 @pf("calculus-14","electrostatics-12")
 def _(f,labels=None):
     f.line(50,35,210,35,"m",4); f.line(50,115,210,115,"b",4); f.poly([(50,38),(210,38),(210,112),(50,112)],"g",0.5,"g",0.12)
@@ -96,7 +96,7 @@ def _(f):
     cx,cy=70,75; f.circle(cx,cy,48,"k",1.6)
     for r in range(4,48,6): f.circle(cx,cy,r,"y",1,"y",0.06)
     f.line(cx,cy,cx+48,cy,"k",1.2); f.text(cx,cy+62,"a = 1 mm","k",11,it=False)
-    f.line(140,120,240,120,"u",1); f.line(140,120,140,20,"u",1); f.line(140,30,230,120,"y",2.2); f.text(146,26,"J_{0}","y",12,"start"); f.text(232,132,"r = a","u",11,"end",it=False); f.text(190,60,"J(r)","y",12,it=False)
+    f.line(140,120,240,120,"u",1); f.line(140,120,140,20,"u",1); f.line(140,30,230,120,"y",2.2); f.text(146,26,"J_{0}","y",12,"start"); f.text(232,132,"ρ = a","u",11,"end",it=False); f.text(190,60,"J(ρ)","y",12,it=False)
 def coax(f,a,b,inner="",outer="",pts=(),fill="g",note="",y0=None,dy=20):
     """Coax cross-section. a (blue) and b (magenta) are both drawn from the centre."""
     cx,cy,ra,rb=80,75,22,58
@@ -139,8 +139,8 @@ def _(f):
 def _(f):
     f.line(110,10,110,140,"m",3); f.text(116,14,"ρ_{ℓ}","m",13,"start")
     f.ellipse(110,40,45,10,"g",1.4,"4 3"); f.ellipse(110,110,45,10,"g",1.4,"4 3"); f.line(65,40,65,110,"g",1.4,"4 3"); f.line(155,40,155,110,"g",1.4,"4 3")
-    f.line(110,75,155,75,"k",1); f.text(132,66,"r","k",12); f.text(160,110,"Gaussian cylinder","g",11,"start",it=False); f.text(170,75,"E = ?","k",12,"start",it=False)
-    f.text(170,30,"ρ_{ℓ} = 10 nC/m","m",11,"start",it=False); f.text(170,50,"r = 50 cm","k",11,"start",it=False)
+    f.line(110,75,155,75,"k",1); f.text(132,66,"ρ","k",12); f.text(160,110,"Gaussian cylinder","g",11,"start",it=False); f.text(170,75,"E = ?","k",12,"start",it=False)
+    f.text(170,30,"ρ_{ℓ} = 10 nC/m","m",11,"start",it=False); f.text(170,50,"ρ = 50 cm","k",11,"start",it=False)
 @pf("electrostatics-06")
 def _(f):
     cx,cy=100,75; f.circle(cx,cy,45,"m",1.6,"m",0.15); f.text(cx,cy-30,"ρ_{v} = 2 μC/m³","m",10,it=False)
@@ -397,12 +397,12 @@ def point3(f,lab,R,th,ph,ask="(x, y, z) = ?"):
     a2=[pr(14*math.cos(p*i/20),14*math.sin(p*i/20),0) for i in range(21)]; f.poly(a2,"m",1.4,close=False)
     f.text(255,20,lab,"k",11,"end",it=False); f.text(255,140,ask,"k",11,"end",it=False)
 PF["trig-14"]=lambda f:point3(f,"R = 2, θ = 60°, φ = 30°",90,60,30)
-PF["vectors-04"]=lambda f:point3(f,"R = 4, θ = 60°, φ = 150°",80,60,150,"(x, y, z), r = ?")
+PF["vectors-04"]=lambda f:point3(f,"R = 4, θ = 60°, φ = 150°",80,60,150,"(x, y, z), ρ = ?")
 @pf("vectors-03")
 def _(f):
     pr=proj((95,110),11); axes3(f,pr,6.5)
     q=pr(3,4,5); b=pr(3,4,0); o=pr(0,0,0); f.line(*o,*q,"b",2); f.line(*o,*b,"u",1,"3 3"); f.line(*b,*q,"u",1,"3 3"); f.dot(*q,"y")
-    f.text(q[0]+8,q[1],"P (3, 4, 5)","k",11,"start",it=False); f.text(250,140,"(r, φ, z), (R, θ, φ) = ?","k",11,"end",it=False)
+    f.text(q[0]+8,q[1],"P (3, 4, 5)","k",11,"start",it=False); f.text(250,140,"(ρ, φ, z), (R, θ, φ) = ?","k",11,"end",it=False)
 def two_points(f,p1,p2,l1,l2):
     pr=proj((70,110),13); axes3(f,pr,6.5)
     a=pr(*p1); b=pr(*p2); f.arrow(*a,*b,"b",2.2); f.dot(*a); f.dot(*b); f.text(a[0]-6,a[1]-10,l1,"k",11,"end",it=False); f.text(b[0],b[1]+16,l2,"k",11,it=False)
@@ -412,14 +412,14 @@ PF["vectors-02"]=lambda f:two_points(f,(1,2,3),(4,-2,3),"P₁ (1, 2, 3)","P₂ (
 @pf("vectors-11")
 def _(f):
     cx=110; f.ellipse(cx,30,60,14,"b",1.6); f.ellipse(cx,120,60,14,"b",1.6,"4 3"); f.line(cx-60,30,cx-60,120,"b",1.6); f.line(cx+60,30,cx+60,120,"b",1.6)
-    f.line(cx,30,cx+60,30,"k",1); f.text(cx+30,22,"r = 2","k",11,it=False); vdim(f,cx+74,30,120,"z = 0 … 3","u")
+    f.line(cx,30,cx+60,30,"k",1); f.text(cx+30,22,"ρ = 2","k",11,it=False); vdim(f,cx+74,30,120,"z = 0 … 3","u")
     for a in (0,60,120,180,240,300): f.arrow(cx,75,cx+40*math.cos(math.radians(a)),75-12*math.sin(math.radians(a)),"y",1.4,5)
-    f.text(20,140,"A = r̂ r","y",11,"start",it=False)
+    f.text(20,140,"A = ρ̂ ρ","y",11,"start",it=False)
 @pf("vectors-12")
 def _(f):
     cx,cy=110,80; f.ellipse(cx,cy,80,24,"b",1.6); f.path(f"M{cx-80},{cy} A80,24 0 1 0 {cx+80},{cy} A80,24 0 1 0 {cx-80},{cy}","b",0.1,"b",None,0.12)
     f.arrow(cx+10,cy+24,cx-10,cy+24,"b",2,7); f.arrow(cx,cy,cx,cy-60,"g",2); f.text(cx+6,cy-58,"ds along +ẑ","g",11,"start",it=False)
-    f.line(cx,cy,cx+80,cy,"k",1); f.text(cx+40,cy+10,"r = 3","k",11,it=False); f.text(20,140,"A = φ̂ r","y",11,"start",it=False)
+    f.line(cx,cy,cx+80,cy,"k",1); f.text(cx+40,cy+10,"ρ = 3","k",11,it=False); f.text(20,140,"A = φ̂ ρ","y",11,"start",it=False)
 @pf("vectors-13")
 def _(f):
     f.line(40,130,230,130,"u",1); f.line(40,130,40,10,"u",1); f.text(226,140,"x","u",11); f.text(30,14,"y","u",11)
@@ -444,7 +444,7 @@ def _(f):
         for p in (0,math.pi/2): f.line(*P3(1,p,z),*P3(2,p,z),"k",1.4)
     for r in (1,2):
         for p in (0,math.pi/2): f.line(*P3(r,p,0),*P3(r,p,3),"k",1.4)
-    f.text(214,25,"1 ≤ r ≤ 2 m","k",11,"start",it=False); f.text(214,45,"0 ≤ φ ≤ 90°","k",11,"start",it=False); f.text(214,65,"0 ≤ z ≤ 3 m","k",11,"start",it=False); f.text(214,95,"V = ?","k",12,"start",it=False)
+    f.text(214,25,"1 ≤ ρ ≤ 2 m","k",11,"start",it=False); f.text(214,45,"0 ≤ φ ≤ 90°","k",11,"start",it=False); f.text(214,65,"0 ≤ z ≤ 3 m","k",11,"start",it=False); f.text(214,95,"V = ?","k",12,"start",it=False)
 @pf("vectors-16")
 def _(f):
     cx,cy,r=100,85,62; f.circle(cx,cy,r,"u",1.2); f.line(cx,cy,cx,cy-r-10,"u",1)

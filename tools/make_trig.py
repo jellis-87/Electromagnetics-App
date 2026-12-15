@@ -61,7 +61,7 @@ C=[
 ("What are the side area and volume of a cylinder?",D(r"A_{\text{side}}=2\pi rh,\qquad V=\pi r^2h")+"The side area is the Gaussian surface around a line charge.","equation",T),
 ("What is the cross-section area of a coaxial cable's dielectric?",D(r"A=\pi\left(b^2-a^2\right)")+"Inner conductor radius $a$, outer radius $b$.","equation",T),
 ("What is a solid angle?",D(r"\Omega=\frac{A}{R^2}\ \text{steradians}")+"The 3D version of a radian: the area a cone cuts from a sphere, divided by $R^2$. A whole sphere is $4\\pi\\ \\text{sr}$.","equation",T),
-("How do you convert cylindrical and spherical coordinates to Cartesian?",D(r"x=r\cos\phi,\quad y=r\sin\phi")+D(r"x=R\sin\theta\cos\phi,\quad y=R\sin\theta\sin\phi,\quad z=R\cos\theta")+"$\\theta$ is measured from the $+z$ axis, $\\phi$ from $+x$ in the $xy$ plane.","equation",T),
+("How do you convert cylindrical and spherical coordinates to Cartesian?",D(r"x=\rho\cos\phi,\quad y=\rho\sin\phi")+D(r"x=R\sin\theta\cos\phi,\quad y=R\sin\theta\sin\phi,\quad z=R\cos\theta")+"$\\theta$ is measured from the $+z$ axis, $\\phi$ from $+x$ in the $xy$ plane.","equation",T),
 ("What do a triangle's angles add to, and when are two triangles similar?","The angles add to $180^\\circ$. Triangles with the same angles are similar: their sides are in the same ratios, which is why $\\sin\\theta$ depends only on $\\theta$.","concept",T),
 ("What are the equation and area of an ellipse with semi-axes $a$ and $b$?",D(r"\frac{x^2}{a^2}+\frac{y^2}{b^2}=1,\qquad A=\pi ab")+"The shape traced by an elliptically polarized field.","equation",T),
 ]

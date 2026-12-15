@@ -203,7 +203,7 @@
   {
    "id": "card-calculus-23",
    "front": "What is the area element in polar coordinates, and the volume element in cylindrical and spherical coordinates?",
-   "back": "$$dA=r\\,dr\\,d\\phi,\\quad dv=r\\,dr\\,d\\phi\\,dz,\\quad dv=R^2\\sin\\theta\\,dR\\,d\\theta\\,d\\phi$$The extra factors are Jacobians.",
+   "back": "$$dA=\\rho\\,d\\rho\\,d\\phi,\\quad dv=\\rho\\,d\\rho\\,d\\phi\\,dz,\\quad dv=R^2\\sin\\theta\\,dR\\,d\\theta\\,d\\phi$$The extra factors are Jacobians.",
    "kind": "equation",
    "topics": [
     "calculus"

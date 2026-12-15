@@ -59,7 +59,7 @@
    "topics": [
     "magnetostatics"
    ],
-   "equation": "H_\\phi\\cdot2\\pi r=I\\ \\Rightarrow\\ \\mathbf{H}=\\hat{\\boldsymbol{\\phi}}\\frac{I}{2\\pi r}",
+   "equation": "H_\\phi\\cdot2\\pi \\rho=I\\ \\Rightarrow\\ \\mathbf{H}=\\hat{\\boldsymbol{\\phi}}\\frac{I}{2\\pi \\rho}",
    "figure": "amperian"
   },
   {
@@ -114,12 +114,12 @@
    "term": "Toroid",
    "symbol": "",
    "units": "",
-   "definition": "A solenoid bent into a ring. $H=\\dfrac{NI}{2\\pi r}$ inside the windings and zero outside.",
+   "definition": "A solenoid bent into a ring. $H=\\dfrac{NI}{2\\pi \\rho}$ inside the windings and zero outside.",
    "widget": "ampere",
    "topics": [
     "magnetostatics"
    ],
-   "equation": "\\mathbf{H}=\\hat{\\boldsymbol{\\phi}}\\frac{NI}{2\\pi r}\\ \\ (a<r<b),\\qquad\\mathbf{H}=0\\ \\text{outside}",
+   "equation": "\\mathbf{H}=\\hat{\\boldsymbol{\\phi}}\\frac{NI}{2\\pi \\rho}\\ \\ (a<\\rho<b),\\qquad\\mathbf{H}=0\\ \\text{outside}",
    "figure": "toroid"
   },
   {

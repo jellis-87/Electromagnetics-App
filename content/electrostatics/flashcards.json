@@ -41,7 +41,7 @@
   {
    "id": "card-electrostatics-05",
    "front": "What is the field of an infinite line charge $\\rho_l$?",
-   "back": "$$\\mathbf{E}=\\hat{\\mathbf{r}}\\,\\frac{\\rho_l}{2\\pi\\varepsilon r}$$It falls off as $1/r$, not $1/r^2$.",
+   "back": "$$\\mathbf{E}=\\hat{\\boldsymbol{\\rho}}\\,\\frac{\\rho_l}{2\\pi\\varepsilon \\rho}$$It falls off as $1/\\rho$, not $1/\\rho^2$.",
    "kind": "equation",
    "topics": [
     "electrostatics"

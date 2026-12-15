@@ -76,14 +76,14 @@
   },
   {
    "term": "Cylindrical coordinates",
-   "symbol": "(r,\\phi,z)",
+   "symbol": "(\\rho,\\phi,z)",
    "units": "",
-   "definition": "Radial distance $r$ from the $z$-axis, azimuth $\\phi$ from the $+x$ axis, and height $z$. Natural for wires, coax and solenoids.",
+   "definition": "Radial distance $\\rho$ from the $z$-axis, azimuth $\\phi$ from the $+x$ axis, and height $z$. Natural for wires, coax and solenoids.",
    "widget": "coords",
    "topics": [
     "vectors"
    ],
-   "equation": "x=r\\cos\\phi,\\quad y=r\\sin\\phi,\\quad z=z;\\qquad r=\\sqrt{x^2+y^2},\\quad\\phi=\\operatorname{atan2}(y,x)",
+   "equation": "x=\\rho\\cos\\phi,\\quad y=\\rho\\sin\\phi,\\quad z=z;\\qquad \\rho=\\sqrt{x^2+y^2},\\quad\\phi=\\operatorname{atan2}(y,x)",
    "figure": "cyl"
   },
   {
@@ -102,12 +102,12 @@
    "term": "Differential length",
    "symbol": "d\\mathbf{l}",
    "units": "\\mathrm{m}",
-   "definition": "A tiny step along a path. Its components carry the scale factors: $r\\,d\\phi$ in cylindrical, $R\\,d\\theta$ and $R\\sin\\theta\\,d\\phi$ in spherical.",
+   "definition": "A tiny step along a path. Its components carry the scale factors: $\\rho\\,d\\phi$ in cylindrical, $R\\,d\\theta$ and $R\\sin\\theta\\,d\\phi$ in spherical.",
    "widget": "diffel",
    "topics": [
     "vectors"
    ],
-   "equation": "d\\mathbf{l}=\\hat{\\mathbf{x}}\\,dx+\\hat{\\mathbf{y}}\\,dy+\\hat{\\mathbf{z}}\\,dz\\qquad d\\mathbf{l}=\\hat{\\mathbf{r}}\\,dr+\\hat{\\boldsymbol{\\phi}}\\,r\\,d\\phi+\\hat{\\mathbf{z}}\\,dz\\qquad d\\mathbf{l}=\\hat{\\mathbf{R}}\\,dR+\\hat{\\boldsymbol{\\theta}}\\,R\\,d\\theta+\\hat{\\boldsymbol{\\phi}}\\,R\\sin\\theta\\,d\\phi",
+   "equation": "d\\mathbf{l}=\\hat{\\mathbf{x}}\\,dx+\\hat{\\mathbf{y}}\\,dy+\\hat{\\mathbf{z}}\\,dz\\qquad d\\mathbf{l}=\\hat{\\boldsymbol{\\rho}}\\,d\\rho+\\hat{\\boldsymbol{\\phi}}\\,\\rho\\,d\\phi+\\hat{\\mathbf{z}}\\,dz\\qquad d\\mathbf{l}=\\hat{\\mathbf{R}}\\,dR+\\hat{\\boldsymbol{\\theta}}\\,R\\,d\\theta+\\hat{\\boldsymbol{\\phi}}\\,R\\sin\\theta\\,d\\phi",
    "figure": "dvol"
   },
   {
@@ -119,19 +119,19 @@
    "topics": [
     "vectors"
    ],
-   "equation": "d\\mathbf{s}_z=\\hat{\\mathbf{z}}\\,dx\\,dy,\\qquad d\\mathbf{s}_r=\\hat{\\mathbf{r}}\\,r\\,d\\phi\\,dz,\\qquad d\\mathbf{s}_R=\\hat{\\mathbf{R}}\\,R^2\\sin\\theta\\,d\\theta\\,d\\phi",
+   "equation": "d\\mathbf{s}_z=\\hat{\\mathbf{z}}\\,dx\\,dy,\\qquad d\\mathbf{s}_\\rho=\\hat{\\boldsymbol{\\rho}}\\,\\rho\\,d\\phi\\,dz,\\qquad d\\mathbf{s}_R=\\hat{\\mathbf{R}}\\,R^2\\sin\\theta\\,d\\theta\\,d\\phi",
    "figure": "dvol"
   },
   {
    "term": "Differential volume",
    "symbol": "dv",
    "units": "\\mathrm{m^3}",
-   "definition": "A tiny box built from the three side lengths: $dx\\,dy\\,dz$, $r\\,dr\\,d\\phi\\,dz$ or $R^2\\sin\\theta\\,dR\\,d\\theta\\,d\\phi$.",
+   "definition": "A tiny box built from the three side lengths: $dx\\,dy\\,dz$, $\\rho\\,d\\rho\\,d\\phi\\,dz$ or $R^2\\sin\\theta\\,dR\\,d\\theta\\,d\\phi$.",
    "widget": "diffel",
    "topics": [
     "vectors"
    ],
-   "equation": "dv=dx\\,dy\\,dz\\qquad dv=r\\,dr\\,d\\phi\\,dz\\qquad dv=R^2\\sin\\theta\\,dR\\,d\\theta\\,d\\phi",
+   "equation": "dv=dx\\,dy\\,dz\\qquad dv=\\rho\\,d\\rho\\,d\\phi\\,dz\\qquad dv=R^2\\sin\\theta\\,dR\\,d\\theta\\,d\\phi",
    "figure": "dvol"
   },
   {

@@ -311,7 +311,7 @@
   {
    "id": "card-trig-35",
    "front": "How do you convert cylindrical and spherical coordinates to Cartesian?",
-   "back": "$$x=r\\cos\\phi,\\quad y=r\\sin\\phi$$$$x=R\\sin\\theta\\cos\\phi,\\quad y=R\\sin\\theta\\sin\\phi,\\quad z=R\\cos\\theta$$$\\theta$ is measured from the $+z$ axis, $\\phi$ from $+x$ in the $xy$ plane.",
+   "back": "$$x=\\rho\\cos\\phi,\\quad y=\\rho\\sin\\phi$$$$x=R\\sin\\theta\\cos\\phi,\\quad y=R\\sin\\theta\\sin\\phi,\\quad z=R\\cos\\theta$$$\\theta$ is measured from the $+z$ axis, $\\phi$ from $+x$ in the $xy$ plane.",
    "kind": "equation",
    "topics": [
     "trig"

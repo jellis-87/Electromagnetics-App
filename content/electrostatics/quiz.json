@@ -34,15 +34,15 @@
   },
   {
    "id": "quiz-electrostatics-03",
-   "question": "How does the field of an infinite line charge fall off with distance $r$?",
+   "question": "How does the field of an infinite line charge fall off with distance $\\rho$?",
    "choices": [
-    "$1/r$",
-    "$1/r^2$",
-    "$1/r^3$",
+    "$1/\\rho$",
+    "$1/\\rho^2$",
+    "$1/\\rho^3$",
     "It is constant"
    ],
    "answer": 0,
-   "explain": "A cylinder of radius $r$ gives $E\\cdot2\\pi r\\ell=\\rho_\\ell\\ell/\\varepsilon_0$.",
+   "explain": "A cylinder of radius $\\rho$ gives $E\\cdot2\\pi \\rho\\ell=\\rho_\\ell\\ell/\\varepsilon_0$.",
    "topics": [
     "electrostatics"
    ]
@@ -52,8 +52,8 @@
    "question": "The field of an infinite sheet of charge",
    "choices": [
     "Does not depend on distance",
-    "Falls as $1/r$",
-    "Falls as $1/r^2$",
+    "Falls as $1/\\rho$",
+    "Falls as $1/\\rho^2$",
     "Is zero"
    ],
    "answer": 0,

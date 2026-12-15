@@ -35,7 +35,7 @@
    "topics": [
     "electrostatics"
    ],
-   "equation": "\\rho_\\ell=\\frac{dQ}{d\\ell}\\ [\\mathrm{C/m}],\\qquad\\mathbf{E}_{\\text{infinite line}}=\\hat{\\mathbf{r}}\\frac{\\rho_\\ell}{2\\pi\\varepsilon r}"
+   "equation": "\\rho_\\ell=\\frac{dQ}{d\\ell}\\ [\\mathrm{C/m}],\\qquad\\mathbf{E}_{\\text{infinite line}}=\\hat{\\boldsymbol{\\rho}}\\frac{\\rho_\\ell}{2\\pi\\varepsilon \\rho}"
   },
   {
    "term": "Surface charge density",

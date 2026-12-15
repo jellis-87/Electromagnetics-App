@@ -206,13 +206,13 @@ def _(f):
     for v,c,t in (((25,0,0),"b","x̂"),((0,38,0),"m","ŷ"),((0,0,30),"g","ẑ")):
         q=pr(30+v[0],70+v[1],40+v[2]); f.arrow(*p,*q,c,2.2); f.text(q[0]+(8 if t!="x̂" else -8),q[1]+(4 if t!="ẑ" else -8),t,c,14,it=False)
 
-@fig("cyl","Cylindrical coordinates r, φ, z")
+@fig("cyl","Cylindrical coordinates ρ, φ, z")
 def _(f):
     pr=proj((90,115)); axes3(f,pr,62)
     r,ph,z=55,math.radians(55),45; x,y=r*math.cos(ph),r*math.sin(ph)
     pts=[pr(r*math.cos(t),r*math.sin(t),z) for t in [i*2*math.pi/60 for i in range(61)]]; f.poly(pts,"u",1,dash="3 3")
     o=pr(0,0,0);b=pr(x,y,0);p=pr(x,y,z); f.line(*o,*b,"b",2.2); f.line(*b,*p,"g",2.2); f.line(*pr(0,0,z),*p,"u",1,"3 3"); f.dot(*p,"y")
-    f.text((o[0]+b[0])/2+4,(o[1]+b[1])/2+12,"r","b",14); f.text(p[0]+10,(b[1]+p[1])/2,"z","g",14)
+    f.text((o[0]+b[0])/2+4,(o[1]+b[1])/2+12,"ρ","b",14); f.text(p[0]+10,(b[1]+p[1])/2,"z","g",14)
     arc=[pr(16*math.cos(t),16*math.sin(t),0) for t in [ph*i/20 for i in range(21)]]; f.poly(arc,"m",1.6,close=False); f.text(arc[10][0]-4,arc[10][1]+12,"φ","m",14)
 
 @fig("sph","Spherical coordinates R, θ, φ")
@@ -225,7 +225,7 @@ def _(f):
     a1=[pr(*(20*math.sin(t)*math.cos(ph),20*math.sin(t)*math.sin(ph),20*math.cos(t))) for t in [th*i/20 for i in range(21)]]; f.poly(a1,"g",1.6,close=False); f.text(a1[10][0]+8,a1[10][1]-6,"θ","g",14)
     a2=[pr(16*math.cos(t),16*math.sin(t),0) for t in [ph*i/20 for i in range(21)]]; f.poly(a2,"m",1.6,close=False); f.text(a2[10][0]-4,a2[10][1]+12,"φ","m",14)
 
-@fig("dvol","Cylindrical volume element with sides dr, r dφ and dz")
+@fig("dvol","Cylindrical volume element with sides dρ, ρ dφ and dz")
 def _(f):
     pr=proj((60,98),1.0)
     r0,dr,p0,dp,z0,dz=80,55,math.radians(30),math.radians(45),0,55
@@ -236,8 +236,8 @@ def _(f):
     for r in (r0,r0+dr):
         for p in (p0,p0+dp): f.line(*P3(r,p,z0),*P3(r,p,z0+dz),"k",1.4)
     f.line(*P3(r0,p0,z0),*P3(r0+dr,p0,z0),"b",3); f.poly([P3(r0,p0+dp*i/20,z0) for i in range(21)],"m",3,close=False); f.line(*P3(r0,p0,z0),*P3(r0,p0,z0+dz),"g",3)
-    a=P3(r0+dr/2,p0,z0); f.text(a[0]-2,a[1]+12,"dr","b",13); a=P3(r0-6,p0+dp/2,z0); f.text(a[0]-16,a[1]+4,"r dφ","m",13); a=P3(r0,p0,z0+dz/2); f.text(a[0]-14,a[1],"dz","g",13)
-    f.text(200,20,"dv = r dr dφ dz","k",12,it=False)
+    a=P3(r0+dr/2,p0,z0); f.text(a[0]-2,a[1]+12,"dρ","b",13); a=P3(r0-6,p0+dp/2,z0); f.text(a[0]-16,a[1]+4,"ρ dφ","m",13); a=P3(r0,p0,z0+dz/2); f.text(a[0]-14,a[1],"dz","g",13)
+    f.text(200,20,"dv = ρ dρ dφ dz","k",12,it=False)
 
 @fig("flux","Field lines crossing a closed surface")
 def _(f):
@@ -393,7 +393,7 @@ def _(f):
 def _(f):
     cx,cy=130,80; f.arrow(cx,140,cx,15,"b",2.4); f.text(cx+8,20,"I","b",14,"start")
     f.ellipse(cx,cy,70,20,"g",1.8); f.arrow(cx-10,cy+20,cx+12,cy+20,"g",2,7); f.arrow(cx+10,cy-20,cx-12,cy-20,"g",2,7)
-    f.text(cx+80,cy,"H","g",14,"start",bold=True); f.text(cx-10,cy-6,"r","u",12,"end")
+    f.text(cx+80,cy,"H","g",14,"start",bold=True); f.text(cx-10,cy-6,"ρ","u",12,"end")
 
 @fig("bflux","Magnetic flux through an open surface")
 def _(f):
@@ -416,7 +416,7 @@ def _(f):
     cx,cy=130,75; f.circle(cx,cy,62,"u",1.4); f.circle(cx,cy,34,"u",1.4)
     for a in range(0,360,20):
         t=math.radians(a); x1,y1=cx+30*math.cos(t),cy-30*math.sin(t); x2,y2=cx+66*math.cos(t),cy-66*math.sin(t); f.line(x1,y1,x2,y2,"b",1.4)
-    f.arc(cx,cy,48,20,330,"y",2,True); f.text(cx,cy,"H = 0","u",11,it=False); f.text(cx+58,cy+62,"H = NI/(2πr)","y",11,it=False)
+    f.arc(cx,cy,48,20,330,"y",2,True); f.text(cx,cy,"H = 0","u",11,it=False); f.text(cx+58,cy+62,"H = NI/(2πρ)","y",11,it=False)
 
 @fig("faraday","A loop with changing flux and the induced current that opposes it")
 def _(f):

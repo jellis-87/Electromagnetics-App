@@ -1,14 +1,14 @@
 # Reference tables shown as "... tables" widgets, one widget per entry in TABLES.
 # Each widget has sets (picked from a menu), each set has groups, and each group has
 # rows of (name, TeX). TeX is shown in display style. Shorthand in TeX strings:
-#   @x @y @z  unit vectors x, y, z      @r @p  cylindrical r, phi      @R @t  spherical R, theta
+#   @x @y @z  unit vectors x, y, z      @r @p  cylindrical rho, phi      @R @t  spherical R, theta
 #   @n  unit normal
 # tools/check_tables.py checks the formulas that can be checked numerically.
 from tables_calc import CALC
 
 def H(s):
     for k, v in (("@x", r"\hat{\mathbf{x}}"), ("@y", r"\hat{\mathbf{y}}"), ("@z", r"\hat{\mathbf{z}}"),
-                 ("@r", r"\hat{\mathbf{r}}"), ("@p", r"\hat{\boldsymbol{\phi}}"), ("@R", r"\hat{\mathbf{R}}"),
+                 ("@r", r"\hat{\boldsymbol{\rho}}"), ("@p", r"\hat{\boldsymbol{\phi}}"), ("@R", r"\hat{\mathbf{R}}"),
                  ("@t", r"\hat{\boldsymbol{\theta}}"), ("@n", r"\hat{\mathbf{n}}")):
         s = s.replace(k, v)
     return s
@@ -82,42 +82,42 @@ TRIG = {
 VEC = {
  "c": ["Coordinates and elements", [
   ["Converting points", [
-   ("Cartesian from cylindrical", r"x = r\cos\phi,\quad y = r\sin\phi,\quad z = z"),
-   ("Cylindrical from Cartesian", r"r = \sqrt{x^2+y^2},\quad \phi = \tan^{-1}\frac{y}{x},\quad z = z"),
+   ("Cartesian from cylindrical", r"x = \rho\cos\phi,\quad y = \rho\sin\phi,\quad z = z"),
+   ("Cylindrical from Cartesian", r"\rho = \sqrt{x^2+y^2},\quad \phi = \tan^{-1}\frac{y}{x},\quad z = z"),
    ("Cartesian from spherical", r"x = R\sin\theta\cos\phi,\quad y = R\sin\theta\sin\phi,\quad z = R\cos\theta"),
    ("Spherical from Cartesian", r"R = \sqrt{x^2+y^2+z^2},\quad \theta = \cos^{-1}\frac{z}{R},\quad \phi = \tan^{-1}\frac{y}{x}"),
-   ("Cylindrical from spherical", r"r = R\sin\theta,\quad \phi = \phi,\quad z = R\cos\theta"),
+   ("Cylindrical from spherical", r"\rho = R\sin\theta,\quad \phi = \phi,\quad z = R\cos\theta"),
    ("Spherical from cylindrical", r"R = \sqrt{r^2+z^2},\quad \theta = \cos^{-1}\frac{z}{R},\quad \phi = \phi"),
-   ("Ranges", r"r \ge 0,\quad R \ge 0,\quad 0 \le \theta \le \pi,\quad 0 \le \phi < 2\pi"),
+   ("Ranges", r"\rho \ge 0,\quad R \ge 0,\quad 0 \le \theta \le \pi,\quad 0 \le \phi < 2\pi"),
    ("Finding φ", r"\text{add }\pi\text{ to }\tan^{-1}\tfrac{y}{x}\text{ when }x<0,\quad\text{add }2\pi\text{ when }x>0,\ y<0"),
   ]],
   ["Converting unit vectors", [
-   ("r̂", H(r"@r = @x\cos\phi + @y\sin\phi")),
+   ("ρ̂", H(r"@r = @x\cos\phi + @y\sin\phi")),
    ("φ̂", H(r"@p = -@x\sin\phi + @y\cos\phi")),
    ("R̂", H(r"@R = @x\sin\theta\cos\phi + @y\sin\theta\sin\phi + @z\cos\theta")),
    ("θ̂", H(r"@t = @x\cos\theta\cos\phi + @y\cos\theta\sin\phi - @z\sin\theta")),
-   ("x̂ and ŷ from r̂ and φ̂", H(r"@x = @r\cos\phi - @p\sin\phi,\quad @y = @r\sin\phi + @p\cos\phi")),
+   ("x̂ and ŷ from ρ̂ and φ̂", H(r"@x = @r\cos\phi - @p\sin\phi,\quad @y = @r\sin\phi + @p\cos\phi")),
    ("x̂ from spherical", H(r"@x = @R\sin\theta\cos\phi + @t\cos\theta\cos\phi - @p\sin\phi")),
    ("ŷ from spherical", H(r"@y = @R\sin\theta\sin\phi + @t\cos\theta\sin\phi + @p\cos\phi")),
    ("ẑ from spherical", H(r"@z = @R\cos\theta - @t\sin\theta")),
-   ("R̂ and θ̂ from r̂ and ẑ", H(r"@R = @r\sin\theta + @z\cos\theta,\quad @t = @r\cos\theta - @z\sin\theta")),
-   ("r̂ from R̂ and θ̂", H(r"@r = @R\sin\theta + @t\cos\theta")),
+   ("R̂ and θ̂ from ρ̂ and ẑ", H(r"@R = @r\sin\theta + @z\cos\theta,\quad @t = @r\cos\theta - @z\sin\theta")),
+   ("ρ̂ from R̂ and θ̂", H(r"@r = @R\sin\theta + @t\cos\theta")),
    ("Right-handed order", H(r"@x\times@y = @z,\quad @r\times@p = @z,\quad @R\times@t = @p")),
   ]],
   ["Differential length", [
    ("Cartesian", H(r"d\mathbf{l} = @x\,dx + @y\,dy + @z\,dz")),
-   ("Cylindrical", H(r"d\mathbf{l} = @r\,dr + @p\,r\,d\phi + @z\,dz")),
+   ("Cylindrical", H(r"d\mathbf{l} = @r\,d\rho + @p\,\rho\,d\phi + @z\,dz")),
    ("Spherical", H(r"d\mathbf{l} = @R\,dR + @t\,R\,d\theta + @p\,R\sin\theta\,d\phi")),
   ]],
   ["Differential surface", [
    ("Cartesian", r"ds_x = dy\,dz,\quad ds_y = dx\,dz,\quad ds_z = dx\,dy"),
-   ("Cylindrical", r"ds_r = r\,d\phi\,dz,\quad ds_\phi = dr\,dz,\quad ds_z = r\,dr\,d\phi"),
+   ("Cylindrical", r"ds_\rho = \rho\,d\phi\,dz,\quad ds_\phi = d\rho\,dz,\quad ds_z = \rho\,d\rho\,d\phi"),
    ("Spherical, on a sphere", r"ds_R = R^2\sin\theta\,d\theta\,d\phi"),
    ("Spherical, other faces", r"ds_\theta = R\sin\theta\,dR\,d\phi,\quad ds_\phi = R\,dR\,d\theta"),
   ]],
   ["Differential volume", [
    ("Cartesian", r"dv = dx\,dy\,dz"),
-   ("Cylindrical", r"dv = r\,dr\,d\phi\,dz"),
+   ("Cylindrical", r"dv = \rho\,d\rho\,d\phi\,dz"),
    ("Spherical", r"dv = R^2\sin\theta\,dR\,d\theta\,d\phi"),
   ]],
  ]],
@@ -142,21 +142,21 @@ VEC = {
  ]],
  "oy": ["Cylindrical operators", [
   ["Gradient of a scalar", [
-   ("Gradient", H(r"\nabla V = @r\frac{\partial V}{\partial r} + @p\frac{1}{r}\frac{\partial V}{\partial \phi} + @z\frac{\partial V}{\partial z}")),
+   ("Gradient", H(r"\nabla V = @r\frac{\partial V}{\partial \rho} + @p\frac{1}{\rho}\frac{\partial V}{\partial \phi} + @z\frac{\partial V}{\partial z}")),
    ("Directional derivative", H(r"\frac{dV}{dl} = \nabla V\cdot\hat{\mathbf{a}}_l")),
   ]],
   ["Divergence of a vector", [
-   ("Divergence", r"\nabla\cdot\mathbf{A} = \frac{1}{r}\frac{\partial (rA_r)}{\partial r} + \frac{1}{r}\frac{\partial A_\phi}{\partial \phi} + \frac{\partial A_z}{\partial z}"),
+   ("Divergence", r"\nabla\cdot\mathbf{A} = \frac{1}{\rho}\frac{\partial (\rho A_\rho)}{\partial \rho} + \frac{1}{\rho}\frac{\partial A_\phi}{\partial \phi} + \frac{\partial A_z}{\partial z}"),
   ]],
   ["Curl of a vector", [
-   ("Curl", H(r"\begin{aligned}\nabla\times\mathbf{A} &= @r\left(\frac{1}{r}\frac{\partial A_z}{\partial \phi} - \frac{\partial A_\phi}{\partial z}\right)\\ &\quad + @p\left(\frac{\partial A_r}{\partial z} - \frac{\partial A_z}{\partial r}\right)\\ &\quad + @z\,\frac{1}{r}\left(\frac{\partial (rA_\phi)}{\partial r} - \frac{\partial A_r}{\partial \phi}\right)\end{aligned}")),
+   ("Curl", H(r"\begin{aligned}\nabla\times\mathbf{A} &= @r\left(\frac{1}{\rho}\frac{\partial A_z}{\partial \phi} - \frac{\partial A_\phi}{\partial z}\right)\\ &\quad + @p\left(\frac{\partial A_\rho}{\partial z} - \frac{\partial A_z}{\partial \rho}\right)\\ &\quad + @z\,\frac{1}{\rho}\left(\frac{\partial (\rho A_\phi)}{\partial \rho} - \frac{\partial A_\rho}{\partial \phi}\right)\end{aligned}")),
   ]],
   ["Laplacian of a scalar", [
-   ("Laplacian", r"\nabla^2 V = \frac{1}{r}\frac{\partial}{\partial r}\left(r\frac{\partial V}{\partial r}\right) + \frac{1}{r^2}\frac{\partial^2 V}{\partial \phi^2} + \frac{\partial^2 V}{\partial z^2}"),
+   ("Laplacian", r"\nabla^2 V = \frac{1}{\rho}\frac{\partial}{\partial \rho}\left(\rho\frac{\partial V}{\partial \rho}\right) + \frac{1}{\rho^2}\frac{\partial^2 V}{\partial \phi^2} + \frac{\partial^2 V}{\partial z^2}"),
   ]],
   ["Laplacian of a vector", [
-   ("r̂ part", r"(\nabla^2\mathbf{A})_r = \nabla^2 A_r - \frac{A_r}{r^2} - \frac{2}{r^2}\frac{\partial A_\phi}{\partial \phi}"),
-   ("φ̂ part", r"(\nabla^2\mathbf{A})_\phi = \nabla^2 A_\phi - \frac{A_\phi}{r^2} + \frac{2}{r^2}\frac{\partial A_r}{\partial \phi}"),
+   ("ρ̂ part", r"(\nabla^2\mathbf{A})_\rho = \nabla^2 A_\rho - \frac{A_\rho}{\rho^2} - \frac{2}{\rho^2}\frac{\partial A_\phi}{\partial \phi}"),
+   ("φ̂ part", r"(\nabla^2\mathbf{A})_\phi = \nabla^2 A_\phi - \frac{A_\phi}{\rho^2} + \frac{2}{\rho^2}\frac{\partial A_\rho}{\partial \phi}"),
    ("ẑ part", r"(\nabla^2\mathbf{A})_z = \nabla^2 A_z"),
    ("Components", r"\text{each }\nabla^2 A_i\text{ on the right is a scalar Laplacian}"),
    ("Any system", H(r"\nabla^2\mathbf{A} = \nabla(\nabla\cdot\mathbf{A}) - \nabla\times(\nabla\times\mathbf{A})")),
@@ -246,7 +246,7 @@ ES = {
   ]],
   ["Standard fields", [
    ("Point charge", H(r"\mathbf{E} = \frac{Q}{4\pi\varepsilon R^2}\,@R,\quad V = \frac{Q}{4\pi\varepsilon R}")),
-   ("Infinite line charge", H(r"\mathbf{E} = \frac{\rho_\ell}{2\pi\varepsilon r}\,@r")),
+   ("Infinite line charge", H(r"\mathbf{E} = \frac{\rho_\ell}{2\pi\varepsilon \rho}\,@r")),
    ("Infinite sheet of charge", H(r"\mathbf{E} = \frac{\rho_s}{2\varepsilon}\,@n")),
    ("Ring on its axis, radius a", H(r"\mathbf{E} = @z\,\frac{Qz}{4\pi\varepsilon\left(a^2+z^2\right)^{3/2}}")),
    ("Disk on its axis, radius a (z > 0)", H(r"\mathbf{E} = @z\,\frac{\rho_s}{2\varepsilon}\left[1 - \frac{z}{\sqrt{a^2+z^2}}\right]")),
@@ -341,15 +341,15 @@ MS = {
    ("Vector potential", r"\mathbf{B} = \nabla\times\mathbf{A}"),
   ]],
   ["Standard fields", [
-   ("Infinite straight wire", H(r"\mathbf{H} = @p\,\frac{I}{2\pi r}")),
-   ("Finite wire segment", H(r"\mathbf{H} = @p\,\frac{I}{4\pi r}\left(\cos\theta_1 - \cos\theta_2\right)")),
-   ("Segment of length ℓ, at its midpoint plane", H(r"\mathbf{H} = @p\,\frac{I\ell}{2\pi r\sqrt{4r^2 + \ell^2}}")),
+   ("Infinite straight wire", H(r"\mathbf{H} = @p\,\frac{I}{2\pi \rho}")),
+   ("Finite wire segment", H(r"\mathbf{H} = @p\,\frac{I}{4\pi \rho}\left(\cos\theta_1 - \cos\theta_2\right)")),
+   ("Segment of length ℓ, at its midpoint plane", H(r"\mathbf{H} = @p\,\frac{I\ell}{2\pi \rho\sqrt{4\rho^2 + \ell^2}}")),
    ("Loop on its axis, radius a", H(r"\mathbf{H} = @z\,\frac{Ia^2}{2\left(a^2+z^2\right)^{3/2}}")),
    ("Loop at its centre", H(r"\mathbf{H} = @z\,\frac{I}{2a}")),
    ("Long solenoid, inside", H(r"\mathbf{H} \approx @z\,nI = @z\,\frac{NI}{\ell}")),
-   ("Toroid, inside", H(r"\mathbf{H} = @p\,\frac{NI}{2\pi r}")),
-   ("Coax, inside the inner conductor", H(r"\mathbf{H} = @p\,\frac{Ir}{2\pi a^2}\quad (r \le a)")),
-   ("Coax, between conductors", H(r"\mathbf{H} = @p\,\frac{I}{2\pi r}\quad (a \le r \le b)")),
+   ("Toroid, inside", H(r"\mathbf{H} = @p\,\frac{NI}{2\pi \rho}")),
+   ("Coax, inside the inner conductor", H(r"\mathbf{H} = @p\,\frac{I\rho}{2\pi a^2}\quad (\rho \le a)")),
+   ("Coax, between conductors", H(r"\mathbf{H} = @p\,\frac{I}{2\pi \rho}\quad (a \le \rho \le b)")),
    ("Infinite current sheet", H(r"\mathbf{H} = \tfrac12\,\mathbf{J}_s\times@n")),
   ]],
  ]],
@@ -364,7 +364,7 @@ MS = {
    ("Solenoid", r"L = \frac{\mu N^2 A}{\ell}"),
    ("Coax, per metre", r"L' = \frac{\mu}{2\pi}\ln\frac{b}{a}"),
    ("Two-wire line, per metre", r"L' = \frac{\mu}{\pi}\ln\!\left[(D/d) + \sqrt{(D/d)^2 - 1}\right]"),
-   ("Toroid, thin", r"L = \frac{\mu N^2 A}{2\pi r}"),
+   ("Toroid, thin", r"L = \frac{\mu N^2 A}{2\pi \rho}"),
    ("Energy in an inductor", r"W_m = \tfrac12 LI^2"),
    ("Energy density", r"w_m = \tfrac12\mu H^2"),
   ]],

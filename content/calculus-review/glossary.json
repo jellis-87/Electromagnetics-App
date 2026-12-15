@@ -155,12 +155,12 @@
    "term": "Jacobian",
    "symbol": "",
    "units": "",
-   "definition": "The scale factor between coordinate systems in an integral, such as the $r$ in $r\\,dr\\,d\\phi$.",
+   "definition": "The scale factor between coordinate systems in an integral, such as the $\\rho$ in $\\rho\\,d\\rho\\,d\\phi$.",
    "widget": null,
    "topics": [
     "calculus"
    ],
-   "equation": "dx\\,dy=r\\,dr\\,d\\phi,\\qquad dx\\,dy\\,dz=R^2\\sin\\theta\\,dR\\,d\\theta\\,d\\phi"
+   "equation": "dx\\,dy=\\rho\\,d\\rho\\,d\\phi,\\qquad dx\\,dy\\,dz=R^2\\sin\\theta\\,dR\\,d\\theta\\,d\\phi"
   },
   {
    "term": "Taylor series",

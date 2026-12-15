@@ -41,7 +41,7 @@
   {
    "id": "card-magnetostatics-05",
    "front": "What is $\\mathbf{H}$ around an infinitely long straight wire?",
-   "back": "$$\\mathbf{H}=\\hat{\\boldsymbol{\\phi}}\\,\\frac{I}{2\\pi r}$$Circles the wire by the right-hand rule.",
+   "back": "$$\\mathbf{H}=\\hat{\\boldsymbol{\\phi}}\\,\\frac{I}{2\\pi \\rho}$$Circles the wire by the right-hand rule.",
    "kind": "equation",
    "topics": [
     "magnetostatics"
@@ -67,8 +67,8 @@
   },
   {
    "id": "card-magnetostatics-08",
-   "front": "What is $\\mathbf{H}$ at distance $r$ from a finite straight wire segment?",
-   "back": "$$H=\\frac{I}{4\\pi r}\\left(\\cos\\alpha_1-\\cos\\alpha_2\\right)$$$\\alpha_1$ and $\\alpha_2$ are the angles from the wire's direction to the lines joining its two ends to the point.",
+   "front": "What is $\\mathbf{H}$ at distance $\\rho$ from a finite straight wire segment?",
+   "back": "$$H=\\frac{I}{4\\pi \\rho}\\left(\\cos\\alpha_1-\\cos\\alpha_2\\right)$$$\\alpha_1$ and $\\alpha_2$ are the angles from the wire's direction to the lines joining its two ends to the point.",
    "kind": "equation",
    "topics": [
     "magnetostatics"
@@ -113,7 +113,7 @@
   {
    "id": "card-magnetostatics-13",
    "front": "What is $\\mathbf{H}$ inside a toroid with $N$ turns?",
-   "back": "$$H=\\frac{NI}{2\\pi r}$$Zero outside the windings.",
+   "back": "$$H=\\frac{NI}{2\\pi \\rho}$$Zero outside the windings.",
    "kind": "equation",
    "topics": [
     "magnetostatics"
@@ -122,7 +122,7 @@
   {
    "id": "card-magnetostatics-14",
    "front": "What is $\\mathbf{H}$ inside a solid round wire carrying a uniform current?",
-   "back": "$$H=\\frac{Ir}{2\\pi a^2}\\qquad(r\\le a)$$",
+   "back": "$$H=\\frac{I\\rho}{2\\pi a^2}\\qquad(\\rho\\le a)$$",
    "kind": "equation",
    "topics": [
     "magnetostatics"

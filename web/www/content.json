@@ -752,7 +752,7 @@
   {
    "id": "card-calculus-23",
    "front": "What is the area element in polar coordinates, and the volume element in cylindrical and spherical coordinates?",
-   "back": "$$dA=r\\,dr\\,d\\phi,\\quad dv=r\\,dr\\,d\\phi\\,dz,\\quad dv=R^2\\sin\\theta\\,dR\\,d\\theta\\,d\\phi$$The extra factors are Jacobians.",
+   "back": "$$dA=\\rho\\,d\\rho\\,d\\phi,\\quad dv=\\rho\\,d\\rho\\,d\\phi\\,dz,\\quad dv=R^2\\sin\\theta\\,dR\\,d\\theta\\,d\\phi$$The extra factors are Jacobians.",
    "kind": "equation",
    "topics": [
     "calculus"
@@ -1040,7 +1040,7 @@
   {
    "id": "card-electrostatics-05",
    "front": "What is the field of an infinite line charge $\\rho_l$?",
-   "back": "$$\\mathbf{E}=\\hat{\\mathbf{r}}\\,\\frac{\\rho_l}{2\\pi\\varepsilon r}$$It falls off as $1/r$, not $1/r^2$.",
+   "back": "$$\\mathbf{E}=\\hat{\\boldsymbol{\\rho}}\\,\\frac{\\rho_l}{2\\pi\\varepsilon \\rho}$$It falls off as $1/\\rho$, not $1/\\rho^2$.",
    "kind": "equation",
    "topics": [
     "electrostatics"
@@ -1508,7 +1508,7 @@
   {
    "id": "card-magnetostatics-05",
    "front": "What is $\\mathbf{H}$ around an infinitely long straight wire?",
-   "back": "$$\\mathbf{H}=\\hat{\\boldsymbol{\\phi}}\\,\\frac{I}{2\\pi r}$$Circles the wire by the right-hand rule.",
+   "back": "$$\\mathbf{H}=\\hat{\\boldsymbol{\\phi}}\\,\\frac{I}{2\\pi \\rho}$$Circles the wire by the right-hand rule.",
    "kind": "equation",
    "topics": [
     "magnetostatics"
@@ -1534,8 +1534,8 @@
   },
   {
    "id": "card-magnetostatics-08",
-   "front": "What is $\\mathbf{H}$ at distance $r$ from a finite straight wire segment?",
-   "back": "$$H=\\frac{I}{4\\pi r}\\left(\\cos\\alpha_1-\\cos\\alpha_2\\right)$$$\\alpha_1$ and $\\alpha_2$ are the angles from the wire's direction to the lines joining its two ends to the point.",
+   "front": "What is $\\mathbf{H}$ at distance $\\rho$ from a finite straight wire segment?",
+   "back": "$$H=\\frac{I}{4\\pi \\rho}\\left(\\cos\\alpha_1-\\cos\\alpha_2\\right)$$$\\alpha_1$ and $\\alpha_2$ are the angles from the wire's direction to the lines joining its two ends to the point.",
    "kind": "equation",
    "topics": [
     "magnetostatics"
@@ -1580,7 +1580,7 @@
   {
    "id": "card-magnetostatics-13",
    "front": "What is $\\mathbf{H}$ inside a toroid with $N$ turns?",
-   "back": "$$H=\\frac{NI}{2\\pi r}$$Zero outside the windings.",
+   "back": "$$H=\\frac{NI}{2\\pi \\rho}$$Zero outside the windings.",
    "kind": "equation",
    "topics": [
     "magnetostatics"
@@ -1589,7 +1589,7 @@
   {
    "id": "card-magnetostatics-14",
    "front": "What is $\\mathbf{H}$ inside a solid round wire carrying a uniform current?",
-   "back": "$$H=\\frac{Ir}{2\\pi a^2}\\qquad(r\\le a)$$",
+   "back": "$$H=\\frac{I\\rho}{2\\pi a^2}\\qquad(\\rho\\le a)$$",
    "kind": "equation",
    "topics": [
     "magnetostatics"
@@ -3074,7 +3074,7 @@
   {
    "id": "card-trig-35",
    "front": "How do you convert cylindrical and spherical coordinates to Cartesian?",
-   "back": "$$x=r\\cos\\phi,\\quad y=r\\sin\\phi$$$$x=R\\sin\\theta\\cos\\phi,\\quad y=R\\sin\\theta\\sin\\phi,\\quad z=R\\cos\\theta$$$\\theta$ is measured from the $+z$ axis, $\\phi$ from $+x$ in the $xy$ plane.",
+   "back": "$$x=\\rho\\cos\\phi,\\quad y=\\rho\\sin\\phi$$$$x=R\\sin\\theta\\cos\\phi,\\quad y=R\\sin\\theta\\sin\\phi,\\quad z=R\\cos\\theta$$$\\theta$ is measured from the $+z$ axis, $\\phi$ from $+x$ in the $xy$ plane.",
    "kind": "equation",
    "topics": [
     "trig"
@@ -3127,8 +3127,8 @@
   },
   {
    "id": "card-vectors-04",
-   "front": "What are $\\hat{\\mathbf{x}}\\times\\hat{\\mathbf{y}}$, $\\hat{\\mathbf{r}}\\times\\hat{\\boldsymbol{\\phi}}$ and $\\hat{\\mathbf{R}}\\times\\hat{\\boldsymbol{\\theta}}$?",
-   "back": "$\\hat{\\mathbf{z}}$, $\\hat{\\mathbf{z}}$, and $\\hat{\\boldsymbol{\\phi}}$. Each set is right-handed in the order $(x,y,z)$, $(r,\\phi,z)$, $(R,\\theta,\\phi)$.",
+   "front": "What are $\\hat{\\mathbf{x}}\\times\\hat{\\mathbf{y}}$, $\\hat{\\boldsymbol{\\rho}}\\times\\hat{\\boldsymbol{\\phi}}$ and $\\hat{\\mathbf{R}}\\times\\hat{\\boldsymbol{\\theta}}$?",
+   "back": "$\\hat{\\mathbf{z}}$, $\\hat{\\mathbf{z}}$, and $\\hat{\\boldsymbol{\\phi}}$. Each set is right-handed in the order $(x,y,z)$, $(\\rho,\\phi,z)$, $(R,\\theta,\\phi)$.",
    "kind": "concept",
    "topics": [
     "vectors"
@@ -3137,7 +3137,7 @@
   {
    "id": "card-vectors-05",
    "front": "How do you convert Cartesian coordinates to cylindrical?",
-   "back": "$$r=\\sqrt{x^2+y^2},\\qquad \\phi=\\tan^{-1}\\frac{y}{x},\\qquad z=z$$Pick the quadrant of $\\phi$ from the signs of $x$ and $y$.",
+   "back": "$$\\rho=\\sqrt{x^2+y^2},\\qquad \\phi=\\tan^{-1}\\frac{y}{x},\\qquad z=z$$Pick the quadrant of $\\phi$ from the signs of $x$ and $y$.",
    "kind": "equation",
    "topics": [
     "vectors"
@@ -3163,8 +3163,8 @@
   },
   {
    "id": "card-vectors-08",
-   "front": "Why can't you add $\\hat{\\mathbf{r}}$ components at two different points?",
-   "back": "$\\hat{\\mathbf{r}}$, $\\hat{\\boldsymbol{\\phi}}$, $\\hat{\\mathbf{R}}$ and $\\hat{\\boldsymbol{\\theta}}$ point in different directions at different points. Convert to Cartesian first.",
+   "front": "Why can't you add $\\hat{\\boldsymbol{\\rho}}$ components at two different points?",
+   "back": "$\\hat{\\boldsymbol{\\rho}}$, $\\hat{\\boldsymbol{\\phi}}$, $\\hat{\\mathbf{R}}$ and $\\hat{\\boldsymbol{\\theta}}$ point in different directions at different points. Convert to Cartesian first.",
    "kind": "concept",
    "topics": [
     "vectors"
@@ -3173,7 +3173,7 @@
   {
    "id": "card-vectors-09",
    "front": "What is the differential length $d\\mathbf{l}$ in cylindrical coordinates?",
-   "back": "$$d\\mathbf{l}=\\hat{\\mathbf{r}}\\,dr+\\hat{\\boldsymbol{\\phi}}\\,r\\,d\\phi+\\hat{\\mathbf{z}}\\,dz$$",
+   "back": "$$d\\mathbf{l}=\\hat{\\boldsymbol{\\rho}}\\,d\\rho+\\hat{\\boldsymbol{\\phi}}\\,\\rho\\,d\\phi+\\hat{\\mathbf{z}}\\,dz$$",
    "kind": "equation",
    "topics": [
     "vectors"
@@ -3182,7 +3182,7 @@
   {
    "id": "card-vectors-10",
    "front": "What is the differential volume in cylindrical and spherical coordinates?",
-   "back": "$$dV=r\\,dr\\,d\\phi\\,dz,\\qquad dV=R^2\\sin\\theta\\,dR\\,d\\theta\\,d\\phi$$",
+   "back": "$$dV=\\rho\\,d\\rho\\,d\\phi\\,dz,\\qquad dV=R^2\\sin\\theta\\,dR\\,d\\theta\\,d\\phi$$",
    "kind": "equation",
    "topics": [
     "vectors"
@@ -3245,7 +3245,7 @@
   {
    "id": "card-vectors-17",
    "front": "What is the divergence in cylindrical coordinates?",
-   "back": "$$\\nabla\\cdot\\mathbf{A}=\\frac{1}{r}\\frac{\\partial(rA_r)}{\\partial r}+\\frac{1}{r}\\frac{\\partial A_\\phi}{\\partial\\phi}+\\frac{\\partial A_z}{\\partial z}$$",
+   "back": "$$\\nabla\\cdot\\mathbf{A}=\\frac{1}{\\rho}\\frac{\\partial(\\rho A_\\rho)}{\\partial \\rho}+\\frac{1}{\\rho}\\frac{\\partial A_\\phi}{\\partial\\phi}+\\frac{\\partial A_z}{\\partial z}$$",
    "kind": "equation",
    "topics": [
     "vectors"
@@ -3675,13 +3675,13 @@
    "id": "calculus-13",
    "difficulty": 2,
    "title": "Charge on a disk, in polar coordinates",
-   "prompt": "A disk of radius $a=10\\ \\mathrm{cm}$ carries surface charge $\\rho_s=r\\ \\mathrm{C/m^2}$ ($r$ in metres). Find the total charge.",
+   "prompt": "A disk of radius $a=10\\ \\mathrm{cm}$ carries surface charge $\\rho_s=\\rho\\ \\mathrm{C/m^2}$ ($\\rho$ in metres). Find the total charge.",
    "hints": [
-    "$dA=r\\,dr\\,d\\phi$: do not forget the $r$.",
-    "$Q=\\int_0^{2\\pi}\\int_0^a\\rho_s\\,r\\,dr\\,d\\phi$."
+    "$dA=\\rho\\,d\\rho\\,d\\phi$: do not forget the $\\rho$.",
+    "$Q=\\int_0^{2\\pi}\\int_0^a\\rho_s\\,\\rho\\,d\\rho\\,d\\phi$."
    ],
    "steps": [
-    "$$Q=\\int_0^{2\\pi}\\!\\!\\int_0^a r\\cdot r\\,dr\\,d\\phi=2\\pi\\frac{a^3}{3}$$",
+    "$$Q=\\int_0^{2\\pi}\\!\\!\\int_0^a \\rho\\cdot \\rho\\,d\\rho\\,d\\phi=2\\pi\\frac{a^3}{3}$$",
     "$$Q=\\frac{2\\pi(0.1)^3}{3}=2.09\\ \\mathrm{mC}$$"
    ],
    "answers": [
@@ -4025,12 +4025,12 @@
    "id": "conductors-04",
    "difficulty": 2,
    "title": "Current from a nonuniform current density",
-   "prompt": "In a wire of radius $a=1\\ \\mathrm{mm}$, $\\mathbf{J}=\\hat{\\mathbf{z}}\\,J_0\\left(1-\\dfrac{r}{a}\\right)$ with $J_0=2\\times10^6\\ \\mathrm{A/m^2}$. Find the total current.",
+   "prompt": "In a wire of radius $a=1\\ \\mathrm{mm}$, $\\mathbf{J}=\\hat{\\mathbf{z}}\\,J_0\\left(1-\\dfrac{\\rho}{a}\\right)$ with $J_0=2\\times10^6\\ \\mathrm{A/m^2}$. Find the total current.",
    "hints": [
-    "$d\\mathbf{s}=\\hat{\\mathbf{z}}\\,r\\,dr\\,d\\phi$ on the cross-section."
+    "$d\\mathbf{s}=\\hat{\\mathbf{z}}\\,\\rho\\,d\\rho\\,d\\phi$ on the cross-section."
    ],
    "steps": [
-    "$$I=\\int_0^{2\\pi}\\!\\!\\int_0^aJ_0\\left(1-\\frac{r}{a}\\right)r\\,dr\\,d\\phi=2\\pi J_0\\left(\\frac{a^2}{2}-\\frac{a^2}{3}\\right)=\\frac{\\pi J_0a^2}{3}$$",
+    "$$I=\\int_0^{2\\pi}\\!\\!\\int_0^aJ_0\\left(1-\\frac{\\rho}{a}\\right)\\rho\\,d\\rho\\,d\\phi=2\\pi J_0\\left(\\frac{a^2}{2}-\\frac{a^2}{3}\\right)=\\frac{\\pi J_0a^2}{3}$$",
     "$$I=\\frac{\\pi(2\\times10^6)(10^{-3})^2}{3}=2.09\\ \\mathrm{A}$$"
    ],
    "answers": [
@@ -4083,11 +4083,11 @@
    "title": "Leakage through a coax dielectric",
    "prompt": "A coax has $a=1\\ \\mathrm{mm}$, $b=4\\ \\mathrm{mm}$, and a slightly lossy filling with $\\sigma=10^{-4}\\ \\mathrm{S/m}$. Find the leakage conductance per meter and the leakage resistance of a $1\\ \\mathrm{m}$ length.",
    "hints": [
-    "A leakage current $I$ per meter spreads out radially: $J_r=\\dfrac{I}{2\\pi r}$.",
-    "Find $E_r=J_r/\\sigma$, integrate from $a$ to $b$ for $V$, then $G'=I/V$."
+    "A leakage current $I$ per meter spreads out radially: $J_\\rho=\\dfrac{I}{2\\pi \\rho}$.",
+    "Find $E_\\rho=J_\\rho/\\sigma$, integrate from $a$ to $b$ for $V$, then $G'=I/V$."
    ],
    "steps": [
-    "$$V=\\int_a^b\\frac{I}{2\\pi\\sigma r}\\,dr=\\frac{I}{2\\pi\\sigma}\\ln\\frac{b}{a}$$",
+    "$$V=\\int_a^b\\frac{I}{2\\pi\\sigma \\rho}\\,d\\rho=\\frac{I}{2\\pi\\sigma}\\ln\\frac{b}{a}$$",
     "$$G'=\\frac{I}{V}=\\frac{2\\pi\\sigma}{\\ln(b/a)}$$",
     "$$G'=\\frac{2\\pi(10^{-4})}{\\ln4}=453\\ \\mathrm{\\mu S/m}$$",
     "$$R=\\frac{1}{G'\\ell}=2.21\\ \\mathrm{k\\Omega}$$"
@@ -4296,11 +4296,11 @@
    "title": "Charged disk, on the axis",
    "prompt": "A disk of radius $20\\ \\mathrm{cm}$ carries $\\rho_s=1\\ \\mu\\mathrm{C/m^2}$. Find $E$ on its axis $10\\ \\mathrm{cm}$ above the center, and compare with an infinite sheet.",
    "hints": [
-    "Build the disk from rings of radius $r$ and width $dr$, each with $\\rho_l=\\rho_s\\,dr$.",
+    "Build the disk from rings of radius $\\rho$ and width $d\\rho$, each with $\\rho_l=\\rho_s\\,d\\rho$.",
     "Use the ring result and integrate from $0$ to $a$."
    ],
    "steps": [
-    "$$E_z=\\int_0^a\\frac{\\rho_s\\,r\\,z\\,dr}{2\\varepsilon_0(r^2+z^2)^{3/2}}=\\frac{\\rho_s}{2\\varepsilon_0}\\left(1-\\frac{z}{\\sqrt{z^2+a^2}}\\right)$$",
+    "$$E_z=\\int_0^a\\frac{\\rho_s\\,\\rho\\,z\\,d\\rho}{2\\varepsilon_0(\\rho^2+z^2)^{3/2}}=\\frac{\\rho_s}{2\\varepsilon_0}\\left(1-\\frac{z}{\\sqrt{z^2+a^2}}\\right)$$",
     "$$E_z=\\frac{10^{-6}}{2\\varepsilon_0}\\left(1-\\frac{0.1}{0.224}\\right)=31.2\\ \\mathrm{kV/m}$$",
     "$$\\text{Infinite sheet: }\\frac{\\rho_s}{2\\varepsilon_0}=56.5\\ \\mathrm{kV/m}$$",
     "The disk gives 55.3% of the sheet value at this height. Close in, $z\\ll a$, they agree."
@@ -4327,19 +4327,19 @@
    "id": "electrostatics-05",
    "difficulty": 1,
    "title": "Gauss's law for a line charge",
-   "prompt": "Use Gauss's law to find $\\mathbf{E}$ a distance $r$ from an infinite line charge $\\rho_l$, then evaluate it for $\\rho_l=10\\ \\mathrm{nC/m}$ and $r=50\\ \\mathrm{cm}$ in air.",
+   "prompt": "Use Gauss's law to find $\\mathbf{E}$ a distance $\\rho$ from an infinite line charge $\\rho_l$, then evaluate it for $\\rho_l=10\\ \\mathrm{nC/m}$ and $\\rho=50\\ \\mathrm{cm}$ in air.",
    "hints": [
-    "Use a cylinder of radius $r$ and length $\\ell$ around the line. No flux leaves the flat ends."
+    "Use a cylinder of radius $\\rho$ and length $\\ell$ around the line. No flux leaves the flat ends."
    ],
    "steps": [
-    "$$\\oint\\mathbf{D}\\cdot d\\mathbf{s}=D_r(2\\pi r\\ell)=\\rho_l\\ell$$",
-    "$$\\mathbf{E}=\\hat{\\mathbf{r}}\\,\\frac{\\rho_l}{2\\pi\\varepsilon_0r}$$",
+    "$$\\oint\\mathbf{D}\\cdot d\\mathbf{s}=D_\\rho(2\\pi \\rho\\ell)=\\rho_l\\ell$$",
+    "$$\\mathbf{E}=\\hat{\\boldsymbol{\\rho}}\\,\\frac{\\rho_l}{2\\pi\\varepsilon_0\\rho}$$",
     "$$E=\\frac{10\\times10^{-9}}{2\\pi\\varepsilon_0(0.5)}=360\\ \\mathrm{V/m}$$"
    ],
    "answers": [
     {
      "label": "\\mathbf{E}",
-     "value": "\\hat{\\mathbf{r}}\\,\\frac{\\rho_l}{2\\pi\\varepsilon_0r}"
+     "value": "\\hat{\\boldsymbol{\\rho}}\\,\\frac{\\rho_l}{2\\pi\\varepsilon_0\\rho}"
     },
     {
      "label": "E",
@@ -4579,11 +4579,11 @@
    "title": "Capacitance of a coax",
    "prompt": "Find the capacitance per meter of a coax with inner radius $0.5\\ \\mathrm{mm}$, outer radius $2\\ \\mathrm{mm}$ and polyethylene ($\\varepsilon_r=2.25$) between.",
    "hints": [
-    "Put $\\rho_l$ on the inner conductor and use Gauss's law: $E_r=\\dfrac{\\rho_l}{2\\pi\\varepsilon r}$.",
-    "Integrate $E_r$ from $a$ to $b$ for $V$, then $C'=\\rho_l/V$."
+    "Put $\\rho_l$ on the inner conductor and use Gauss's law: $E_\\rho=\\dfrac{\\rho_l}{2\\pi\\varepsilon \\rho}$.",
+    "Integrate $E_\\rho$ from $a$ to $b$ for $V$, then $C'=\\rho_l/V$."
    ],
    "steps": [
-    "$$V=\\int_a^b\\frac{\\rho_l}{2\\pi\\varepsilon r}\\,dr=\\frac{\\rho_l}{2\\pi\\varepsilon}\\ln\\frac{b}{a}$$",
+    "$$V=\\int_a^b\\frac{\\rho_l}{2\\pi\\varepsilon \\rho}\\,d\\rho=\\frac{\\rho_l}{2\\pi\\varepsilon}\\ln\\frac{b}{a}$$",
     "$$C'=\\frac{\\rho_l}{V}=\\frac{2\\pi\\varepsilon}{\\ln(b/a)}$$",
     "$$C'=\\frac{2\\pi(2.25)\\varepsilon_0}{\\ln4}=90.3\\ \\mathrm{pF/m}$$"
    ],
@@ -5144,7 +5144,7 @@
    "title": "Field of a long wire",
    "prompt": "A long straight wire carries $10\\ \\mathrm{A}$. Find $H$ and $B$ in air $5\\ \\mathrm{cm}$ from it, and compare $B$ with Earth's field of about $50\\ \\mu\\mathrm{T}$.",
    "hints": [
-    "$H=\\dfrac{I}{2\\pi r}$ and $B=\\mu_0H$."
+    "$H=\\dfrac{I}{2\\pi \\rho}$ and $B=\\mu_0H$."
    ],
    "steps": [
     "$$H=\\frac{10}{2\\pi(0.05)}=31.8\\ \\mathrm{A/m}$$",
@@ -5175,7 +5175,7 @@
    "title": "Finite wire segment",
    "prompt": "A straight wire $1\\ \\mathrm{m}$ long carries $2\\ \\mathrm{A}$. Find $H$ at a point $20\\ \\mathrm{cm}$ from its midpoint, on the perpendicular bisector. How much does treating it as infinitely long overestimate the field?",
    "hints": [
-    "$H=\\dfrac{I}{4\\pi r}(\\cos\\alpha_1-\\cos\\alpha_2)$.",
+    "$H=\\dfrac{I}{4\\pi \\rho}(\\cos\\alpha_1-\\cos\\alpha_2)$.",
     "By symmetry $\\cos\\alpha_1=-\\cos\\alpha_2=\\dfrac{0.5}{\\sqrt{0.5^2+0.2^2}}$."
    ],
    "steps": [
@@ -5305,15 +5305,15 @@
    "id": "magnetostatics-08",
    "difficulty": 2,
    "title": "Ampère's law in a coax",
-   "prompt": "A coax has a solid inner conductor of radius $1\\ \\mathrm{mm}$ carrying $5\\ \\mathrm{A}$ (spread uniformly) and a thin outer conductor at $4\\ \\mathrm{mm}$ carrying the $5\\ \\mathrm{A}$ return. Find $H$ at $r=0.5\\ \\mathrm{mm}$, $3\\ \\mathrm{mm}$ and $6\\ \\mathrm{mm}$.",
+   "prompt": "A coax has a solid inner conductor of radius $1\\ \\mathrm{mm}$ carrying $5\\ \\mathrm{A}$ (spread uniformly) and a thin outer conductor at $4\\ \\mathrm{mm}$ carrying the $5\\ \\mathrm{A}$ return. Find $H$ at $\\rho=0.5\\ \\mathrm{mm}$, $3\\ \\mathrm{mm}$ and $6\\ \\mathrm{mm}$.",
    "hints": [
-    "Use circles of radius $r$: $H(2\\pi r)=I_{\\mathrm{enc}}$.",
-    "Inside the inner conductor $I_{\\mathrm{enc}}=I\\,r^2/a^2$. Outside everything, the currents cancel."
+    "Use circles of radius $\\rho$: $H(2\\pi \\rho)=I_{\\mathrm{enc}}$.",
+    "Inside the inner conductor $I_{\\mathrm{enc}}=I\\,\\rho^2/a^2$. Outside everything, the currents cancel."
    ],
    "steps": [
-    "$$r=0.5\\ \\mathrm{mm}:\\ H=\\frac{Ir}{2\\pi a^2}=398\\ \\mathrm{A/m}$$",
-    "$$r=3\\ \\mathrm{mm}:\\ H=\\frac{I}{2\\pi r}=265\\ \\mathrm{A/m}$$",
-    "$$r=6\\ \\mathrm{mm}:\\ I_{\\mathrm{enc}}=5-5=0\\ \\Rightarrow\\ H=0$$",
+    "$$\\rho=0.5\\ \\mathrm{mm}:\\ H=\\frac{I\\rho}{2\\pi a^2}=398\\ \\mathrm{A/m}$$",
+    "$$\\rho=3\\ \\mathrm{mm}:\\ H=\\frac{I}{2\\pi \\rho}=265\\ \\mathrm{A/m}$$",
+    "$$\\rho=6\\ \\mathrm{mm}:\\ I_{\\mathrm{enc}}=5-5=0\\ \\Rightarrow\\ H=0$$",
     "A coax keeps its magnetic field inside, which is why it doesn't radiate or pick up interference."
    ],
    "answers": [
@@ -5347,7 +5347,7 @@
     "A circle inside the core links the current $NI$; one outside links zero net current."
    ],
    "steps": [
-    "$$H(2\\pi r)=NI\\ \\Rightarrow\\ H=\\frac{(200)(1)}{2\\pi(0.05)}=637\\ \\mathrm{A/m}$$",
+    "$$H(2\\pi \\rho)=NI\\ \\Rightarrow\\ H=\\frac{(200)(1)}{2\\pi(0.05)}=637\\ \\mathrm{A/m}$$",
     "Outside, a loop links each turn twice (going up and coming down), so $I_{\\mathrm{enc}}=0$ and $H=0$."
    ],
    "answers": [
@@ -8895,18 +8895,18 @@
    "title": "One point in three coordinate systems",
    "prompt": "Express the point $P=(3,4,5)$ in cylindrical and spherical coordinates.",
    "hints": [
-    "$r=\\sqrt{x^2+y^2}$, $\\phi=\\tan^{-1}(y/x)$.",
+    "$\\rho=\\sqrt{x^2+y^2}$, $\\phi=\\tan^{-1}(y/x)$.",
     "$R=\\sqrt{x^2+y^2+z^2}$, $\\theta=\\cos^{-1}(z/R)$."
    ],
    "steps": [
-    "$$r=\\sqrt{9+16}=5,\\qquad \\phi=\\tan^{-1}\\frac{4}{3}=53.1^\\circ$$",
+    "$$\\rho=\\sqrt{9+16}=5,\\qquad \\phi=\\tan^{-1}\\frac{4}{3}=53.1^\\circ$$",
     "Cylindrical: $(5,\\ 53.1^\\circ,\\ 5)$.",
     "$$R=\\sqrt{9+16+25}=7.07,\\qquad \\theta=\\cos^{-1}\\frac{5}{7.07}=45.0^\\circ$$",
     "Spherical: $(7.07,\\ 45.0^\\circ,\\ 53.1^\\circ)$."
    ],
    "answers": [
     {
-     "label": "(r,\\phi,z)",
+     "label": "(\\rho,\\phi,z)",
      "value": "(5,\\ 53.1^\\circ,\\ 5)"
     },
     {
@@ -8926,16 +8926,16 @@
    "id": "vectors-04",
    "difficulty": 1,
    "title": "Spherical to Cartesian",
-   "prompt": "A point sits at $R=4$, $\\theta=60^\\circ$, $\\phi=150^\\circ$. Find its Cartesian coordinates and its cylindrical radius $r$.",
+   "prompt": "A point sits at $R=4$, $\\theta=60^\\circ$, $\\phi=150^\\circ$. Find its Cartesian coordinates and its cylindrical radius $\\rho$.",
    "hints": [
     "$x=R\\sin\\theta\\cos\\phi$, $y=R\\sin\\theta\\sin\\phi$, $z=R\\cos\\theta$.",
-    "$r=R\\sin\\theta$."
+    "$\\rho=R\\sin\\theta$."
    ],
    "steps": [
     "$$x=4\\sin60^\\circ\\cos150^\\circ=-3.00$$",
     "$$y=4\\sin60^\\circ\\sin150^\\circ=1.73$$",
     "$$z=4\\cos60^\\circ=2.00$$",
-    "$$r=R\\sin\\theta=3.46$$"
+    "$$\\rho=R\\sin\\theta=3.46$$"
    ],
    "answers": [
     {
@@ -8943,7 +8943,7 @@
      "value": "(-3.00,\\ 1.73,\\ 2.00)"
     },
     {
-     "label": "r",
+     "label": "\\rho",
      "value": "3.46"
     }
    ],
@@ -8962,18 +8962,18 @@
    "prompt": "Express $\\mathbf{A}=\\hat{\\mathbf{x}}\\,3-\\hat{\\mathbf{y}}\\,2+\\hat{\\mathbf{z}}\\,4$ in cylindrical components at the point $(1,1,2)$.",
    "hints": [
     "At this point $\\phi=45^\\circ$.",
-    "$A_r=A_x\\cos\\phi+A_y\\sin\\phi$ and $A_\\phi=-A_x\\sin\\phi+A_y\\cos\\phi$; $A_z$ is unchanged."
+    "$A_\\rho=A_x\\cos\\phi+A_y\\sin\\phi$ and $A_\\phi=-A_x\\sin\\phi+A_y\\cos\\phi$; $A_z$ is unchanged."
    ],
    "steps": [
     "$$\\phi=\\tan^{-1}\\frac{1}{1}=45^\\circ$$",
-    "$$A_r=3\\cos45^\\circ-2\\sin45^\\circ=0.707$$",
+    "$$A_\\rho=3\\cos45^\\circ-2\\sin45^\\circ=0.707$$",
     "$$A_\\phi=-3\\sin45^\\circ-2\\cos45^\\circ=-3.54$$",
-    "$$\\mathbf{A}=\\hat{\\mathbf{r}}\\,0.707-\\hat{\\boldsymbol{\\phi}}\\,3.54+\\hat{\\mathbf{z}}\\,4$$"
+    "$$\\mathbf{A}=\\hat{\\boldsymbol{\\rho}}\\,0.707-\\hat{\\boldsymbol{\\phi}}\\,3.54+\\hat{\\mathbf{z}}\\,4$$"
    ],
    "answers": [
     {
      "label": "\\mathbf{A}",
-     "value": "\\hat{\\mathbf{r}}\\,0.707-\\hat{\\boldsymbol{\\phi}}\\,3.54+\\hat{\\mathbf{z}}\\,4"
+     "value": "\\hat{\\boldsymbol{\\rho}}\\,0.707-\\hat{\\boldsymbol{\\phi}}\\,3.54+\\hat{\\mathbf{z}}\\,4"
     }
    ],
    "widget": "coords",
@@ -9054,22 +9054,22 @@
    "id": "vectors-08",
    "difficulty": 2,
    "title": "Divergence in cylindrical coordinates",
-   "prompt": "Find $\\nabla\\cdot\\mathbf{A}$ for $\\mathbf{A}=\\hat{\\mathbf{r}}\\,r^2+\\hat{\\mathbf{z}}\\,2z$ and evaluate it at $r=2$.",
+   "prompt": "Find $\\nabla\\cdot\\mathbf{A}$ for $\\mathbf{A}=\\hat{\\boldsymbol{\\rho}}\\,\\rho^2+\\hat{\\mathbf{z}}\\,2z$ and evaluate it at $\\rho=2$.",
    "hints": [
-    "$\\nabla\\cdot\\mathbf{A}=\\dfrac{1}{r}\\dfrac{\\partial(rA_r)}{\\partial r}+\\dfrac{1}{r}\\dfrac{\\partial A_\\phi}{\\partial\\phi}+\\dfrac{\\partial A_z}{\\partial z}$."
+    "$\\nabla\\cdot\\mathbf{A}=\\dfrac{1}{\\rho}\\dfrac{\\partial(\\rho A_\\rho)}{\\partial \\rho}+\\dfrac{1}{\\rho}\\dfrac{\\partial A_\\phi}{\\partial\\phi}+\\dfrac{\\partial A_z}{\\partial z}$."
    ],
    "steps": [
-    "$$\\frac{1}{r}\\frac{\\partial(r\\cdot r^2)}{\\partial r}=\\frac{3r^2}{r}=3r$$",
+    "$$\\frac{1}{\\rho}\\frac{\\partial(\\rho\\cdot \\rho^2)}{\\partial \\rho}=\\frac{3\\rho^2}{\\rho}=3\\rho$$",
     "$$\\frac{\\partial(2z)}{\\partial z}=2$$",
-    "$$\\nabla\\cdot\\mathbf{A}=3r+2\\ \\Rightarrow\\ 8\\text{ at }r=2$$"
+    "$$\\nabla\\cdot\\mathbf{A}=3\\rho+2\\ \\Rightarrow\\ 8\\text{ at }\\rho=2$$"
    ],
    "answers": [
     {
      "label": "\\nabla\\cdot\\mathbf{A}",
-     "value": "3r+2"
+     "value": "3\\rho+2"
     },
     {
-     "label": "\\nabla\\cdot\\mathbf{A}\\,(r=2)",
+     "label": "\\nabla\\cdot\\mathbf{A}\\,(\\rho=2)",
      "value": "8"
     }
    ],
@@ -9144,10 +9144,10 @@
    "id": "vectors-11",
    "difficulty": 2,
    "title": "Check the divergence theorem on a cylinder",
-   "prompt": "For $\\mathbf{A}=\\hat{\\mathbf{r}}\\,r$, verify the divergence theorem over the cylinder $r\\le2$, $0\\le z\\le3$.",
+   "prompt": "For $\\mathbf{A}=\\hat{\\boldsymbol{\\rho}}\\,\\rho$, verify the divergence theorem over the cylinder $\\rho\\le2$, $0\\le z\\le3$.",
    "hints": [
-    "$\\nabla\\cdot\\mathbf{A}=\\dfrac{1}{r}\\dfrac{\\partial(r^2)}{\\partial r}=2$.",
-    "On the curved side $d\\mathbf{s}=\\hat{\\mathbf{r}}\\,r\\,d\\phi\\,dz$. On the flat ends $\\mathbf{A}\\cdot\\hat{\\mathbf{z}}=0$."
+    "$\\nabla\\cdot\\mathbf{A}=\\dfrac{1}{\\rho}\\dfrac{\\partial(\\rho^2)}{\\partial \\rho}=2$.",
+    "On the curved side $d\\mathbf{s}=\\hat{\\boldsymbol{\\rho}}\\,\\rho\\,d\\phi\\,dz$. On the flat ends $\\mathbf{A}\\cdot\\hat{\\mathbf{z}}=0$."
    ],
    "steps": [
     "$$\\int_V\\nabla\\cdot\\mathbf{A}\\,dV=2\\cdot\\pi(2)^2(3)=24\\pi$$",
@@ -9172,14 +9172,14 @@
    "id": "vectors-12",
    "difficulty": 2,
    "title": "Check Stokes's theorem on a disk",
-   "prompt": "For $\\mathbf{A}=\\hat{\\boldsymbol{\\phi}}\\,r$, verify Stokes's theorem on the disk $r\\le3$ in the $xy$-plane, with $d\\mathbf{s}$ along $+\\hat{\\mathbf{z}}$.",
+   "prompt": "For $\\mathbf{A}=\\hat{\\boldsymbol{\\phi}}\\,\\rho$, verify Stokes's theorem on the disk $\\rho\\le3$ in the $xy$-plane, with $d\\mathbf{s}$ along $+\\hat{\\mathbf{z}}$.",
    "hints": [
-    "On the circle $r=3$, $d\\mathbf{l}=\\hat{\\boldsymbol{\\phi}}\\,r\\,d\\phi$.",
-    "$(\\nabla\\times\\mathbf{A})_z=\\dfrac{1}{r}\\dfrac{\\partial(rA_\\phi)}{\\partial r}$."
+    "On the circle $\\rho=3$, $d\\mathbf{l}=\\hat{\\boldsymbol{\\phi}}\\,\\rho\\,d\\phi$.",
+    "$(\\nabla\\times\\mathbf{A})_z=\\dfrac{1}{\\rho}\\dfrac{\\partial(\\rho A_\\phi)}{\\partial \\rho}$."
    ],
    "steps": [
     "$$\\oint_C\\mathbf{A}\\cdot d\\mathbf{l}=\\int_0^{2\\pi}(3)(3)\\,d\\phi=18\\pi$$",
-    "$$\\nabla\\times\\mathbf{A}=\\hat{\\mathbf{z}}\\,\\frac{1}{r}\\frac{\\partial(r^2)}{\\partial r}=\\hat{\\mathbf{z}}\\,2$$",
+    "$$\\nabla\\times\\mathbf{A}=\\hat{\\mathbf{z}}\\,\\frac{1}{\\rho}\\frac{\\partial(\\rho^2)}{\\partial \\rho}=\\hat{\\mathbf{z}}\\,2$$",
     "$$\\int_S(\\nabla\\times\\mathbf{A})\\cdot d\\mathbf{s}=2\\cdot\\pi(3)^2=18\\pi$$",
     "Both sides are $18\\pi=56.5$."
    ],
@@ -9261,14 +9261,14 @@
    "id": "vectors-15",
    "difficulty": 1,
    "title": "Volume of a cylindrical wedge",
-   "prompt": "Find the volume of the region $1\\le r\\le2\\ \\mathrm{m}$, $0\\le\\phi\\le90^\\circ$, $0\\le z\\le3\\ \\mathrm{m}$.",
+   "prompt": "Find the volume of the region $1\\le \\rho\\le2\\ \\mathrm{m}$, $0\\le\\phi\\le90^\\circ$, $0\\le z\\le3\\ \\mathrm{m}$.",
    "hints": [
-    "$dv=r\\,dr\\,d\\phi\\,dz$. The limits are constants, so the integral splits into three."
+    "$dv=\\rho\\,d\\rho\\,d\\phi\\,dz$. The limits are constants, so the integral splits into three."
    ],
    "steps": [
-    "$$V=\\int_0^3\\!\\!\\int_0^{\\pi/2}\\!\\!\\int_1^2 r\\,dr\\,d\\phi\\,dz=\\left[\\frac{r^2}{2}\\right]_1^2\\cdot\\frac{\\pi}{2}\\cdot3$$",
+    "$$V=\\int_0^3\\!\\!\\int_0^{\\pi/2}\\!\\!\\int_1^2 \\rho\\,d\\rho\\,d\\phi\\,dz=\\left[\\frac{\\rho^2}{2}\\right]_1^2\\cdot\\frac{\\pi}{2}\\cdot3$$",
     "$$V=\\frac32\\cdot\\frac{\\pi}{2}\\cdot3=\\frac{9\\pi}{4}=7.07\\ \\mathrm{m^3}$$",
-    "Without the factor $r$ you would get $\\tfrac{3\\pi}{2}$, which is wrong: the outer part of the wedge is wider than the inner part."
+    "Without the factor $\\rho$ you would get $\\tfrac{3\\pi}{2}$, which is wrong: the outer part of the wedge is wider than the inner part."
    ],
    "answers": [
     {
@@ -9465,12 +9465,12 @@
    "term": "Jacobian",
    "symbol": "",
    "units": "",
-   "definition": "The scale factor between coordinate systems in an integral, such as the $r$ in $r\\,dr\\,d\\phi$.",
+   "definition": "The scale factor between coordinate systems in an integral, such as the $\\rho$ in $\\rho\\,d\\rho\\,d\\phi$.",
    "widget": null,
    "topics": [
     "calculus"
    ],
-   "equation": "dx\\,dy=r\\,dr\\,d\\phi,\\qquad dx\\,dy\\,dz=R^2\\sin\\theta\\,dR\\,d\\theta\\,d\\phi"
+   "equation": "dx\\,dy=\\rho\\,d\\rho\\,d\\phi,\\qquad dx\\,dy\\,dz=R^2\\sin\\theta\\,dR\\,d\\theta\\,d\\phi"
   },
   {
    "term": "Taylor series",
@@ -9639,7 +9639,7 @@
    "topics": [
     "electrostatics"
    ],
-   "equation": "\\rho_\\ell=\\frac{dQ}{d\\ell}\\ [\\mathrm{C/m}],\\qquad\\mathbf{E}_{\\text{infinite line}}=\\hat{\\mathbf{r}}\\frac{\\rho_\\ell}{2\\pi\\varepsilon r}"
+   "equation": "\\rho_\\ell=\\frac{dQ}{d\\ell}\\ [\\mathrm{C/m}],\\qquad\\mathbf{E}_{\\text{infinite line}}=\\hat{\\boldsymbol{\\rho}}\\frac{\\rho_\\ell}{2\\pi\\varepsilon \\rho}"
   },
   {
    "term": "Surface charge density",
@@ -10096,7 +10096,7 @@
    "topics": [
     "magnetostatics"
    ],
-   "equation": "H_\\phi\\cdot2\\pi r=I\\ \\Rightarrow\\ \\mathbf{H}=\\hat{\\boldsymbol{\\phi}}\\frac{I}{2\\pi r}",
+   "equation": "H_\\phi\\cdot2\\pi \\rho=I\\ \\Rightarrow\\ \\mathbf{H}=\\hat{\\boldsymbol{\\phi}}\\frac{I}{2\\pi \\rho}",
    "figure": "amperian"
   },
   {
@@ -10151,12 +10151,12 @@
    "term": "Toroid",
    "symbol": "",
    "units": "",
-   "definition": "A solenoid bent into a ring. $H=\\dfrac{NI}{2\\pi r}$ inside the windings and zero outside.",
+   "definition": "A solenoid bent into a ring. $H=\\dfrac{NI}{2\\pi \\rho}$ inside the windings and zero outside.",
    "widget": "ampere",
    "topics": [
     "magnetostatics"
    ],
-   "equation": "\\mathbf{H}=\\hat{\\boldsymbol{\\phi}}\\frac{NI}{2\\pi r}\\ \\ (a<r<b),\\qquad\\mathbf{H}=0\\ \\text{outside}",
+   "equation": "\\mathbf{H}=\\hat{\\boldsymbol{\\phi}}\\frac{NI}{2\\pi \\rho}\\ \\ (a<\\rho<b),\\qquad\\mathbf{H}=0\\ \\text{outside}",
    "figure": "toroid"
   },
   {
@@ -11452,14 +11452,14 @@
   },
   {
    "term": "Cylindrical coordinates",
-   "symbol": "(r,\\phi,z)",
+   "symbol": "(\\rho,\\phi,z)",
    "units": "",
-   "definition": "Radial distance $r$ from the $z$-axis, azimuth $\\phi$ from the $+x$ axis, and height $z$. Natural for wires, coax and solenoids.",
+   "definition": "Radial distance $\\rho$ from the $z$-axis, azimuth $\\phi$ from the $+x$ axis, and height $z$. Natural for wires, coax and solenoids.",
    "widget": "coords",
    "topics": [
     "vectors"
    ],
-   "equation": "x=r\\cos\\phi,\\quad y=r\\sin\\phi,\\quad z=z;\\qquad r=\\sqrt{x^2+y^2},\\quad\\phi=\\operatorname{atan2}(y,x)",
+   "equation": "x=\\rho\\cos\\phi,\\quad y=\\rho\\sin\\phi,\\quad z=z;\\qquad \\rho=\\sqrt{x^2+y^2},\\quad\\phi=\\operatorname{atan2}(y,x)",
    "figure": "cyl"
   },
   {
@@ -11478,12 +11478,12 @@
    "term": "Differential length",
    "symbol": "d\\mathbf{l}",
    "units": "\\mathrm{m}",
-   "definition": "A tiny step along a path. Its components carry the scale factors: $r\\,d\\phi$ in cylindrical, $R\\,d\\theta$ and $R\\sin\\theta\\,d\\phi$ in spherical.",
+   "definition": "A tiny step along a path. Its components carry the scale factors: $\\rho\\,d\\phi$ in cylindrical, $R\\,d\\theta$ and $R\\sin\\theta\\,d\\phi$ in spherical.",
    "widget": "diffel",
    "topics": [
     "vectors"
    ],
-   "equation": "d\\mathbf{l}=\\hat{\\mathbf{x}}\\,dx+\\hat{\\mathbf{y}}\\,dy+\\hat{\\mathbf{z}}\\,dz\\qquad d\\mathbf{l}=\\hat{\\mathbf{r}}\\,dr+\\hat{\\boldsymbol{\\phi}}\\,r\\,d\\phi+\\hat{\\mathbf{z}}\\,dz\\qquad d\\mathbf{l}=\\hat{\\mathbf{R}}\\,dR+\\hat{\\boldsymbol{\\theta}}\\,R\\,d\\theta+\\hat{\\boldsymbol{\\phi}}\\,R\\sin\\theta\\,d\\phi",
+   "equation": "d\\mathbf{l}=\\hat{\\mathbf{x}}\\,dx+\\hat{\\mathbf{y}}\\,dy+\\hat{\\mathbf{z}}\\,dz\\qquad d\\mathbf{l}=\\hat{\\boldsymbol{\\rho}}\\,d\\rho+\\hat{\\boldsymbol{\\phi}}\\,\\rho\\,d\\phi+\\hat{\\mathbf{z}}\\,dz\\qquad d\\mathbf{l}=\\hat{\\mathbf{R}}\\,dR+\\hat{\\boldsymbol{\\theta}}\\,R\\,d\\theta+\\hat{\\boldsymbol{\\phi}}\\,R\\sin\\theta\\,d\\phi",
    "figure": "dvol"
   },
   {
@@ -11495,19 +11495,19 @@
    "topics": [
     "vectors"
    ],
-   "equation": "d\\mathbf{s}_z=\\hat{\\mathbf{z}}\\,dx\\,dy,\\qquad d\\mathbf{s}_r=\\hat{\\mathbf{r}}\\,r\\,d\\phi\\,dz,\\qquad d\\mathbf{s}_R=\\hat{\\mathbf{R}}\\,R^2\\sin\\theta\\,d\\theta\\,d\\phi",
+   "equation": "d\\mathbf{s}_z=\\hat{\\mathbf{z}}\\,dx\\,dy,\\qquad d\\mathbf{s}_\\rho=\\hat{\\boldsymbol{\\rho}}\\,\\rho\\,d\\phi\\,dz,\\qquad d\\mathbf{s}_R=\\hat{\\mathbf{R}}\\,R^2\\sin\\theta\\,d\\theta\\,d\\phi",
    "figure": "dvol"
   },
   {
    "term": "Differential volume",
    "symbol": "dv",
    "units": "\\mathrm{m^3}",
-   "definition": "A tiny box built from the three side lengths: $dx\\,dy\\,dz$, $r\\,dr\\,d\\phi\\,dz$ or $R^2\\sin\\theta\\,dR\\,d\\theta\\,d\\phi$.",
+   "definition": "A tiny box built from the three side lengths: $dx\\,dy\\,dz$, $\\rho\\,d\\rho\\,d\\phi\\,dz$ or $R^2\\sin\\theta\\,dR\\,d\\theta\\,d\\phi$.",
    "widget": "diffel",
    "topics": [
     "vectors"
    ],
-   "equation": "dv=dx\\,dy\\,dz\\qquad dv=r\\,dr\\,d\\phi\\,dz\\qquad dv=R^2\\sin\\theta\\,dR\\,d\\theta\\,d\\phi",
+   "equation": "dv=dx\\,dy\\,dz\\qquad dv=\\rho\\,d\\rho\\,d\\phi\\,dz\\qquad dv=R^2\\sin\\theta\\,dR\\,d\\theta\\,d\\phi",
    "figure": "dvol"
   },
   {
@@ -11737,13 +11737,13 @@
    "id": "quiz-calculus-08",
    "question": "To integrate over a disk in polar coordinates, $dA=$",
    "choices": [
-    "$r\\,dr\\,d\\phi$",
-    "$dr\\,d\\phi$",
-    "$r^2\\,dr\\,d\\phi$",
-    "$dr\\,d\\phi/r$"
+    "$\\rho\\,d\\rho\\,d\\phi$",
+    "$d\\rho\\,d\\phi$",
+    "$\\rho^2\\,d\\rho\\,d\\phi$",
+    "$d\\rho\\,d\\phi/\\rho$"
    ],
    "answer": 0,
-   "explain": "A patch has sides $dr$ and $r\\,d\\phi$.",
+   "explain": "A patch has sides $d\\rho$ and $\\rho\\,d\\phi$.",
    "topics": [
     "calculus"
    ]
@@ -11990,15 +11990,15 @@
   },
   {
    "id": "quiz-electrostatics-03",
-   "question": "How does the field of an infinite line charge fall off with distance $r$?",
+   "question": "How does the field of an infinite line charge fall off with distance $\\rho$?",
    "choices": [
-    "$1/r$",
-    "$1/r^2$",
-    "$1/r^3$",
+    "$1/\\rho$",
+    "$1/\\rho^2$",
+    "$1/\\rho^3$",
     "It is constant"
    ],
    "answer": 0,
-   "explain": "A cylinder of radius $r$ gives $E\\cdot2\\pi r\\ell=\\rho_\\ell\\ell/\\varepsilon_0$.",
+   "explain": "A cylinder of radius $\\rho$ gives $E\\cdot2\\pi \\rho\\ell=\\rho_\\ell\\ell/\\varepsilon_0$.",
    "topics": [
     "electrostatics"
    ]
@@ -12008,8 +12008,8 @@
    "question": "The field of an infinite sheet of charge",
    "choices": [
     "Does not depend on distance",
-    "Falls as $1/r$",
-    "Falls as $1/r^2$",
+    "Falls as $1/\\rho$",
+    "Falls as $1/\\rho^2$",
     "Is zero"
    ],
    "answer": 0,
@@ -12238,7 +12238,7 @@
     "$126\\ \\mathrm{\\mu T}$"
    ],
    "answer": 0,
-   "explain": "$B=\\mu_0I/(2\\pi r)$.",
+   "explain": "$B=\\mu_0I/(2\\pi \\rho)$.",
    "topics": [
     "magnetostatics"
    ]
@@ -13567,13 +13567,13 @@
    "id": "quiz-vectors-07",
    "question": "The point $(x,y)=(3,4)$ has cylindrical coordinates",
    "choices": [
-    "$r=5,\\ \\phi=53.1^\\circ$",
-    "$r=7,\\ \\phi=53.1^\\circ$",
-    "$r=5,\\ \\phi=36.9^\\circ$",
-    "$r=25,\\ \\phi=53.1^\\circ$"
+    "$\\rho=5,\\ \\phi=53.1^\\circ$",
+    "$\\rho=7,\\ \\phi=53.1^\\circ$",
+    "$\\rho=5,\\ \\phi=36.9^\\circ$",
+    "$\\rho=25,\\ \\phi=53.1^\\circ$"
    ],
    "answer": 0,
-   "explain": "$r=\\sqrt{x^2+y^2}$, $\\phi=\\tan^{-1}(y/x)$.",
+   "explain": "$\\rho=\\sqrt{x^2+y^2}$, $\\phi=\\tan^{-1}(y/x)$.",
    "topics": [
     "vectors"
    ]
@@ -13597,20 +13597,20 @@
    "id": "quiz-vectors-09",
    "question": "Which unit vector changes direction from point to point?",
    "choices": [
-    "$\\hat{\\mathbf{r}}$ (cylindrical)",
+    "$\\hat{\\boldsymbol{\\rho}}$ (cylindrical)",
     "$\\hat{\\mathbf{x}}$",
     "$\\hat{\\mathbf{z}}$",
     "$\\hat{\\mathbf{y}}$"
    ],
    "answer": 0,
-   "explain": "$\\hat{\\mathbf{r}}$ points away from the $z$ axis, so it depends on $\\phi$.",
+   "explain": "$\\hat{\\boldsymbol{\\rho}}$ points away from the $z$ axis, so it depends on $\\phi$.",
    "topics": [
     "vectors"
    ]
   }
  ],
  "figures": {
-  "amperian": "<svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"Circular Amperian loop around a straight current\"><line x1=\"130.0\" y1=\"140.0\" x2=\"130.0\" y2=\"20.6\" class=\"sb\" stroke-width=\"2.4\"/><path d=\"M130.0,15.0 L132.7,21.4 L127.3,21.4 Z\" class=\"fb\"/><text x=\"138.0\" y=\"20.0\" class=\"tb ti\" font-size=\"14\" text-anchor=\"start\" dominant-baseline=\"middle\">I</text><ellipse cx=\"130.0\" cy=\"80.0\" rx=\"70.0\" ry=\"20.0\" class=\"sg\" stroke-width=\"1.8\" fill=\"none\"/><line x1=\"120.0\" y1=\"100.0\" x2=\"136.4\" y2=\"100.0\" class=\"sg\" stroke-width=\"2\"/><path d=\"M142.0,100.0 L135.6,102.7 L135.6,97.3 Z\" class=\"fg\"/><line x1=\"140.0\" y1=\"60.0\" x2=\"123.6\" y2=\"60.0\" class=\"sg\" stroke-width=\"2\"/><path d=\"M118.0,60.0 L124.4,57.3 L124.4,62.7 Z\" class=\"fg\"/><text x=\"210.0\" y=\"80.0\" class=\"tg ti\" font-size=\"14\" text-anchor=\"start\" dominant-baseline=\"middle\" font-weight=\"600\">H</text><text x=\"120.0\" y=\"74.0\" class=\"tu ti\" font-size=\"12\" text-anchor=\"end\" dominant-baseline=\"middle\">r</text></svg>",
+  "amperian": "<svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"Circular Amperian loop around a straight current\"><line x1=\"130.0\" y1=\"140.0\" x2=\"130.0\" y2=\"20.6\" class=\"sb\" stroke-width=\"2.4\"/><path d=\"M130.0,15.0 L132.7,21.4 L127.3,21.4 Z\" class=\"fb\"/><text x=\"138.0\" y=\"20.0\" class=\"tb ti\" font-size=\"14\" text-anchor=\"start\" dominant-baseline=\"middle\">I</text><ellipse cx=\"130.0\" cy=\"80.0\" rx=\"70.0\" ry=\"20.0\" class=\"sg\" stroke-width=\"1.8\" fill=\"none\"/><line x1=\"120.0\" y1=\"100.0\" x2=\"136.4\" y2=\"100.0\" class=\"sg\" stroke-width=\"2\"/><path d=\"M142.0,100.0 L135.6,102.7 L135.6,97.3 Z\" class=\"fg\"/><line x1=\"140.0\" y1=\"60.0\" x2=\"123.6\" y2=\"60.0\" class=\"sg\" stroke-width=\"2\"/><path d=\"M118.0,60.0 L124.4,57.3 L124.4,62.7 Z\" class=\"fg\"/><text x=\"210.0\" y=\"80.0\" class=\"tg ti\" font-size=\"14\" text-anchor=\"start\" dominant-baseline=\"middle\" font-weight=\"600\">H</text><text x=\"120.0\" y=\"74.0\" class=\"tu ti\" font-size=\"12\" text-anchor=\"end\" dominant-baseline=\"middle\">ρ</text></svg>",
   "arcoat": "<svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"A quarter-wave antireflection coating\"><path d=\"M110.0,10.0 L150.0,10.0 L150.0,140.0 L110.0,140.0 Z\" class=\"sm fm\" stroke-width=\"0.8\" fill-opacity=\"0.2\"/><path d=\"M150.0,10.0 L250.0,10.0 L250.0,140.0 L150.0,140.0 Z\" class=\"sg fg\" stroke-width=\"0.5\" fill-opacity=\"0.15\"/><line x1=\"20.0\" y1=\"75.0\" x2=\"99.4\" y2=\"75.0\" class=\"sb\" stroke-width=\"2.2\"/><path d=\"M105.0,75.0 L98.6,77.7 L98.6,72.3 Z\" class=\"fb\"/><text x=\"60.0\" y=\"62.0\" class=\"tb\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">incident</text><text x=\"130.0\" y=\"128.0\" class=\"tm ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">λ₂/4</text><text x=\"60.0\" y=\"128.0\" class=\"tk ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">n₁</text><text x=\"130.0\" y=\"22.0\" class=\"tm ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">n₂</text><text x=\"200.0\" y=\"128.0\" class=\"tk ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">n₃</text><text x=\"70.0\" y=\"100.0\" class=\"tm\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">n₂ = √(n₁n₃)</text></svg>",
   "area": "<svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"Shaded area under f from a to b\"><line x1=\"20.0\" y1=\"120.0\" x2=\"245.0\" y2=\"120.0\" class=\"su\" stroke-width=\"1\"/><path d=\"M70.0,120.0 L70.0,77.3 L71.1,76.7 L72.2,76.1 L73.2,75.5 L74.3,75.0 L75.4,74.4 L76.5,73.9 L77.6,73.4 L78.7,72.8 L79.8,72.3 L80.8,71.8 L81.9,71.3 L83.0,70.8 L84.1,70.4 L85.2,69.9 L86.2,69.4 L87.3,69.0 L88.4,68.6 L89.5,68.1 L90.6,67.7 L91.7,67.3 L92.8,66.9 L93.8,66.5 L94.9,66.1 L96.0,65.8 L97.1,65.4 L98.2,65.1 L99.2,64.7 L100.3,64.4 L101.4,64.1 L102.5,63.8 L103.6,63.5 L104.7,63.2 L105.8,63.0 L106.8,62.7 L107.9,62.5 L109.0,62.2 L110.1,62.0 L111.2,61.8 L112.2,61.6 L113.3,61.4 L114.4,61.2 L115.5,61.1 L116.6,60.9 L117.7,60.8 L118.8,60.6 L119.8,60.5 L120.9,60.4 L122.0,60.3 L123.1,60.2 L124.2,60.2 L125.2,60.1 L126.3,60.1 L127.4,60.0 L128.5,60.0 L129.6,60.0 L130.7,60.0 L131.8,60.0 L132.8,60.0 L133.9,60.1 L135.0,60.1 L136.1,60.2 L137.2,60.3 L138.2,60.3 L139.3,60.4 L140.4,60.6 L141.5,60.7 L142.6,60.8 L143.7,60.9 L144.8,61.1 L145.8,61.3 L146.9,61.5 L148.0,61.6 L149.1,61.8 L150.2,62.1 L151.2,62.3 L152.3,62.5 L153.4,62.8 L154.5,63.0 L155.6,63.3 L156.7,63.6 L157.8,63.9 L158.8,64.2 L159.9,64.5 L161.0,64.8 L162.1,65.2 L163.2,65.5 L164.2,65.9 L165.3,66.2 L166.4,66.6 L167.5,67.0 L168.6,67.4 L169.7,67.8 L170.8,68.2 L171.8,68.7 L172.9,69.1 L174.0,69.5 L175.1,70.0 L176.2,70.5 L177.2,71.0 L178.3,71.4 L179.4,71.9 L180.5,72.4 L181.6,73.0 L182.7,73.5 L183.8,74.0 L184.8,74.6 L185.9,75.1 L187.0,75.7 L188.1,76.2 L189.2,76.8 L190.2,77.4 L191.3,78.0 L192.4,78.6 L193.5,79.2 L194.6,79.8 L195.7,80.4 L196.8,81.0 L197.8,81.7 L198.9,82.3 L200.0,83.0 L200.0,120.0 Z\" class=\"sg fg\" stroke-width=\"1\" fill-opacity=\"0.3\"/><path d=\"M20.0,110.0 L21.8,108.7 L23.7,107.4 L25.5,106.1 L27.3,104.8 L29.2,103.5 L31.0,102.2 L32.8,100.9 L34.7,99.6 L36.5,98.3 L38.3,97.1 L40.2,95.8 L42.0,94.5 L43.8,93.3 L45.7,92.1 L47.5,90.9 L49.3,89.7 L51.2,88.5 L53.0,87.3 L54.8,86.1 L56.7,85.0 L58.5,83.9 L60.3,82.8 L62.2,81.7 L64.0,80.6 L65.8,79.6 L67.7,78.5 L69.5,77.5 L71.3,76.5 L73.2,75.6 L75.0,74.6 L76.8,73.7 L78.7,72.8 L80.5,72.0 L82.3,71.1 L84.2,70.3 L86.0,69.5 L87.8,68.8 L89.7,68.1 L91.5,67.4 L93.3,66.7 L95.2,66.1 L97.0,65.4 L98.8,64.9 L100.7,64.3 L102.5,63.8 L104.3,63.3 L106.2,62.9 L108.0,62.4 L109.8,62.1 L111.7,61.7 L113.5,61.4 L115.3,61.1 L117.2,60.8 L119.0,60.6 L120.8,60.4 L122.7,60.3 L124.5,60.2 L126.3,60.1 L128.2,60.0 L130.0,60.0 L131.8,60.0 L133.7,60.1 L135.5,60.2 L137.3,60.3 L139.2,60.4 L141.0,60.6 L142.8,60.8 L144.7,61.1 L146.5,61.4 L148.3,61.7 L150.2,62.1 L152.0,62.4 L153.8,62.9 L155.7,63.3 L157.5,63.8 L159.3,64.3 L161.2,64.9 L163.0,65.4 L164.8,66.1 L166.7,66.7 L168.5,67.4 L170.3,68.1 L172.2,68.8 L174.0,69.5 L175.8,70.3 L177.7,71.1 L179.5,72.0 L181.3,72.8 L183.2,73.7 L185.0,74.6 L186.8,75.6 L188.7,76.5 L190.5,77.5 L192.3,78.5 L194.2,79.6 L196.0,80.6 L197.8,81.7 L199.7,82.8 L201.5,83.9 L203.3,85.0 L205.2,86.1 L207.0,87.3 L208.8,88.5 L210.7,89.7 L212.5,90.9 L214.3,92.1 L216.2,93.3 L218.0,94.5 L219.8,95.8 L221.7,97.1 L223.5,98.3 L225.3,99.6 L227.2,100.9 L229.0,102.2 L230.8,103.5 L232.7,104.8 L234.5,106.1 L236.3,107.4 L238.2,108.7 L240.0,110.0\" class=\"sy\" stroke-width=\"2.4\" fill=\"none\"/><text x=\"70.0\" y=\"132.0\" class=\"tk ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">a</text><text x=\"200.0\" y=\"132.0\" class=\"tk ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">b</text><text x=\"135.0\" y=\"95.0\" class=\"tg\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">∫ f dx</text></svg>",
   "atan2": "<svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"Two points in opposite quadrants give the same y/x\"><line x1=\"50.0\" y1=\"72.0\" x2=\"210.0\" y2=\"72.0\" class=\"su\" stroke-width=\"1\"/><line x1=\"130.0\" y1=\"12.0\" x2=\"130.0\" y2=\"132.0\" class=\"su\" stroke-width=\"1\"/><line x1=\"130.0\" y1=\"72.0\" x2=\"179.3\" y2=\"39.1\" class=\"sb\" stroke-width=\"1.8\"/><path d=\"M184.0,36.0 L180.1,41.8 L177.1,37.3 Z\" class=\"fb\"/><line x1=\"130.0\" y1=\"72.0\" x2=\"80.7\" y2=\"104.9\" class=\"sm\" stroke-width=\"1.8\"/><path d=\"M76.0,108.0 L79.9,102.2 L82.9,106.7 Z\" class=\"fm\"/><text x=\"188.0\" y=\"28.0\" class=\"tb\" font-size=\"12\" text-anchor=\"start\" dominant-baseline=\"middle\">(3, 2)</text><text x=\"188.0\" y=\"44.0\" class=\"tb\" font-size=\"12\" text-anchor=\"start\" dominant-baseline=\"middle\">33.7°</text><text x=\"72.0\" y=\"102.0\" class=\"tm\" font-size=\"12\" text-anchor=\"end\" dominant-baseline=\"middle\">(−3, −2)</text><text x=\"72.0\" y=\"118.0\" class=\"tm\" font-size=\"12\" text-anchor=\"end\" dominant-baseline=\"middle\">−146.3°</text><text x=\"130.0\" y=\"146.0\" class=\"tu\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">tan⁻¹(y/x) gives 33.7° for both</text></svg>",
@@ -13624,13 +13624,13 @@
   "coulomb": "<svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"Two like charges repel along the line joining them\"><line x1=\"80.0\" y1=\"75.0\" x2=\"180.0\" y2=\"75.0\" class=\"su\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><circle cx=\"80.0\" cy=\"75.0\" r=\"12.0\" class=\"sm fm\" stroke-width=\"1.6\" fill-opacity=\"0.3\"/><circle cx=\"180.0\" cy=\"75.0\" r=\"12.0\" class=\"sm fm\" stroke-width=\"1.6\" fill-opacity=\"0.3\"/><text x=\"80.0\" y=\"75.0\" class=\"tk ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">q₁</text><text x=\"180.0\" y=\"75.0\" class=\"tk ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">q₂</text><line x1=\"194.0\" y1=\"75.0\" x2=\"234.4\" y2=\"75.0\" class=\"sb\" stroke-width=\"2.2\"/><path d=\"M240.0,75.0 L233.6,77.7 L233.6,72.3 Z\" class=\"fb\"/><line x1=\"66.0\" y1=\"75.0\" x2=\"25.6\" y2=\"75.0\" class=\"sb\" stroke-width=\"2.2\"/><path d=\"M20.0,75.0 L26.4,72.3 L26.4,77.7 Z\" class=\"fb\"/><text x=\"130.0\" y=\"63.0\" class=\"tu ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">R₁₂</text><text x=\"222.0\" y=\"62.0\" class=\"tb ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">F₂₁</text><text x=\"38.0\" y=\"62.0\" class=\"tb ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">F₁₂</text></svg>",
   "cross": "<svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"A × B is perpendicular to both, by the right-hand rule\"><path d=\"M95.0,100.0 L62.0,122.8 L152.0,122.8 L185.0,100.0 Z\" class=\"su fu\" stroke-width=\"1\" fill-opacity=\"0.12\"/><line x1=\"95.0\" y1=\"100.0\" x2=\"66.6\" y2=\"119.6\" class=\"sb\" stroke-width=\"2.2\"/><path d=\"M62.0,122.8 L65.8,116.9 L68.9,121.4 Z\" class=\"fb\"/><line x1=\"95.0\" y1=\"100.0\" x2=\"179.4\" y2=\"100.0\" class=\"sm\" stroke-width=\"2.2\"/><path d=\"M185.0,100.0 L178.6,102.7 L178.6,97.3 Z\" class=\"fm\"/><line x1=\"95.0\" y1=\"100.0\" x2=\"95.0\" y2=\"30.6\" class=\"sg\" stroke-width=\"2.4\"/><path d=\"M95.0,25.0 L97.7,31.4 L92.3,31.4 Z\" class=\"fg\"/><text x=\"52.0\" y=\"128.8\" class=\"tb ti\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-weight=\"600\">A</text><text x=\"195.0\" y=\"100.0\" class=\"tm ti\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-weight=\"600\">B</text><text x=\"125.0\" y=\"29.0\" class=\"tg ti\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\">A × B</text><path d=\"M114.9,109.3 L115.6,107.8 L116.1,106.3 L116.5,104.8 L116.8,103.2 L116.9,101.6 L117.0,100.0\" class=\"sk\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"205.0\" y=\"40.0\" class=\"tu\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">|A × B| = |A||B| sin θ</text></svg>",
   "curl": "<svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"A vortex field circulating around an axis out of the page\"><path d=\"M144.0,75.0 L143.9,73.3 L143.8,71.6 L143.4,69.9 L143.0,68.2 L142.5,66.5 L141.8,65.0 L141.0,63.4 L140.1,61.9\" class=\"sb\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"141.0\" y1=\"63.4\" x2=\"142.6\" y2=\"66.0\" class=\"sb\" stroke-width=\"1.5\"/><path d=\"M140.1,61.9 L145.0,65.5 L141.0,67.9 Z\" class=\"fb\"/><path d=\"M132.0,54.2 L130.5,53.4 L128.9,52.7 L127.3,52.1 L125.6,51.7 L123.9,51.3 L122.2,51.1 L120.5,51.0 L118.7,51.0\" class=\"sb\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"120.5\" y1=\"51.0\" x2=\"123.5\" y2=\"51.0\" class=\"sb\" stroke-width=\"1.5\"/><path d=\"M118.7,51.0 L124.2,48.6 L124.3,53.3 Z\" class=\"fb\"/><path d=\"M108.0,54.2 L106.5,55.1 L105.1,56.2 L103.8,57.3 L102.6,58.5 L101.4,59.8 L100.4,61.1 L99.5,62.6 L98.6,64.1\" class=\"sb\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"99.5\" y1=\"62.6\" x2=\"100.9\" y2=\"59.9\" class=\"sb\" stroke-width=\"1.5\"/><path d=\"M98.6,64.1 L99.3,58.1 L103.3,60.4 Z\" class=\"fb\"/><path d=\"M96.0,75.0 L96.1,76.7 L96.2,78.4 L96.6,80.1 L97.0,81.8 L97.5,83.5 L98.2,85.0 L99.0,86.6 L99.9,88.1\" class=\"sb\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"99.0\" y1=\"86.6\" x2=\"97.4\" y2=\"84.0\" class=\"sb\" stroke-width=\"1.5\"/><path d=\"M99.9,88.1 L95.0,84.5 L99.0,82.1 Z\" class=\"fb\"/><path d=\"M108.0,95.8 L109.5,96.6 L111.1,97.3 L112.7,97.9 L114.4,98.3 L116.1,98.7 L117.8,98.9 L119.5,99.0 L121.3,99.0\" class=\"sb\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"119.5\" y1=\"99.0\" x2=\"116.5\" y2=\"99.0\" class=\"sb\" stroke-width=\"1.5\"/><path d=\"M121.3,99.0 L115.8,101.4 L115.7,96.7 Z\" class=\"fb\"/><path d=\"M132.0,95.8 L133.5,94.9 L134.9,93.8 L136.2,92.7 L137.4,91.5 L138.6,90.2 L139.6,88.9 L140.5,87.4 L141.4,85.9\" class=\"sb\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"140.5\" y1=\"87.4\" x2=\"139.1\" y2=\"90.1\" class=\"sb\" stroke-width=\"1.5\"/><path d=\"M141.4,85.9 L140.7,91.9 L136.7,89.6 Z\" class=\"fb\"/><path d=\"M162.5,63.6 L161.6,60.6 L160.4,57.6 L159.1,54.8 L157.5,52.0 L155.8,49.4 L153.8,46.9\" class=\"sb\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"155.8\" y1=\"49.4\" x2=\"156.8\" y2=\"50.7\" class=\"sb\" stroke-width=\"1.5\"/><path d=\"M153.8,46.9 L159.1,49.8 L155.4,52.7 Z\" class=\"fb\"/><path d=\"M142.0,36.9 L139.2,35.4 L136.3,34.1 L133.3,33.1 L130.3,32.2 L127.2,31.6 L124.0,31.2\" class=\"sb\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"127.2\" y1=\"31.6\" x2=\"128.8\" y2=\"31.8\" class=\"sb\" stroke-width=\"1.5\"/><path d=\"M124.0,31.2 L129.8,29.6 L129.2,34.2 Z\" class=\"fb\"/><path d=\"M108.6,32.5 L105.6,33.4 L102.6,34.6 L99.8,35.9 L97.0,37.5 L94.4,39.2 L91.9,41.2\" class=\"sb\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"94.4\" y1=\"39.2\" x2=\"95.7\" y2=\"38.2\" class=\"sb\" stroke-width=\"1.5\"/><path d=\"M91.9,41.2 L94.8,35.9 L97.7,39.6 Z\" class=\"fb\"/><path d=\"M81.9,53.0 L80.4,55.8 L79.1,58.7 L78.1,61.7 L77.2,64.7 L76.6,67.8 L76.2,71.0\" class=\"sb\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"76.6\" y1=\"67.8\" x2=\"76.8\" y2=\"66.2\" class=\"sb\" stroke-width=\"1.5\"/><path d=\"M76.2,71.0 L74.6,65.2 L79.2,65.8 Z\" class=\"fb\"/><path d=\"M77.5,86.4 L78.4,89.4 L79.6,92.4 L80.9,95.2 L82.5,98.0 L84.2,100.6 L86.2,103.1\" class=\"sb\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"84.2\" y1=\"100.6\" x2=\"83.2\" y2=\"99.3\" class=\"sb\" stroke-width=\"1.5\"/><path d=\"M86.2,103.1 L80.9,100.2 L84.6,97.3 Z\" class=\"fb\"/><path d=\"M98.0,113.1 L100.8,114.6 L103.7,115.9 L106.7,116.9 L109.7,117.8 L112.8,118.4 L116.0,118.8\" class=\"sb\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"112.8\" y1=\"118.4\" x2=\"111.2\" y2=\"118.2\" class=\"sb\" stroke-width=\"1.5\"/><path d=\"M116.0,118.8 L110.2,120.4 L110.8,115.8 Z\" class=\"fb\"/><path d=\"M131.4,117.5 L134.4,116.6 L137.4,115.4 L140.2,114.1 L143.0,112.5 L145.6,110.8 L148.1,108.8\" class=\"sb\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"145.6\" y1=\"110.8\" x2=\"144.3\" y2=\"111.8\" class=\"sb\" stroke-width=\"1.5\"/><path d=\"M148.1,108.8 L145.2,114.1 L142.3,110.4 Z\" class=\"fb\"/><path d=\"M158.1,97.0 L159.6,94.2 L160.9,91.3 L161.9,88.3 L162.8,85.3 L163.4,82.2 L163.8,79.0\" class=\"sb\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"163.4\" y1=\"82.2\" x2=\"163.2\" y2=\"83.8\" class=\"sb\" stroke-width=\"1.5\"/><path d=\"M163.8,79.0 L165.4,84.8 L160.8,84.2 Z\" class=\"fb\"/><path d=\"M184.0,75.0 L183.8,69.5 L183.0,64.0 L181.9,58.6 L180.2,53.3\" class=\"sb\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"181.9\" y1=\"58.6\" x2=\"181.6\" y2=\"57.9\" class=\"sb\" stroke-width=\"1.5\"/><path d=\"M180.2,53.3 L184.1,57.9 L179.6,59.3 Z\" class=\"fb\"/><path d=\"M171.8,37.4 L168.3,33.1 L164.5,29.0 L160.4,25.4 L156.0,22.1\" class=\"sb\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"160.4\" y1=\"25.4\" x2=\"159.8\" y2=\"24.9\" class=\"sb\" stroke-width=\"1.5\"/><path d=\"M156.0,22.1 L161.8,23.5 L159.0,27.2 Z\" class=\"fb\"/><path d=\"M139.8,14.1 L134.5,12.7 L129.0,11.6 L123.5,11.1 L118.0,11.0\" class=\"sb\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"123.5\" y1=\"11.1\" x2=\"122.8\" y2=\"11.1\" class=\"sb\" stroke-width=\"1.5\"/><path d=\"M118.0,11.0 L123.5,8.8 L123.5,13.4 Z\" class=\"fb\"/><path d=\"M100.2,14.1 L95.0,16.1 L90.1,18.4 L85.3,21.2 L80.8,24.4\" class=\"sb\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"85.3\" y1=\"21.2\" x2=\"84.7\" y2=\"21.7\" class=\"sb\" stroke-width=\"1.5\"/><path d=\"M80.8,24.4 L83.9,19.3 L86.6,23.1 Z\" class=\"fb\"/><path d=\"M68.2,37.4 L65.2,42.0 L62.5,46.8 L60.3,51.9 L58.5,57.1\" class=\"sb\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"60.3\" y1=\"51.9\" x2=\"60.1\" y2=\"52.6\" class=\"sb\" stroke-width=\"1.5\"/><path d=\"M58.5,57.1 L58.1,51.2 L62.5,52.7 Z\" class=\"fb\"/><path d=\"M56.0,75.0 L56.2,80.5 L57.0,86.0 L58.1,91.4 L59.8,96.7\" class=\"sb\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"58.1\" y1=\"91.4\" x2=\"58.4\" y2=\"92.1\" class=\"sb\" stroke-width=\"1.5\"/><path d=\"M59.8,96.7 L55.9,92.1 L60.4,90.7 Z\" class=\"fb\"/><path d=\"M68.2,112.6 L71.7,116.9 L75.5,121.0 L79.6,124.6 L84.0,127.9\" class=\"sb\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"79.6\" y1=\"124.6\" x2=\"80.2\" y2=\"125.1\" class=\"sb\" stroke-width=\"1.5\"/><path d=\"M84.0,127.9 L78.2,126.5 L81.0,122.8 Z\" class=\"fb\"/><path d=\"M100.2,135.9 L105.5,137.3 L111.0,138.4 L116.5,138.9 L122.0,139.0\" class=\"sb\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"116.5\" y1=\"138.9\" x2=\"117.2\" y2=\"138.9\" class=\"sb\" stroke-width=\"1.5\"/><path d=\"M122.0,139.0 L116.5,141.2 L116.5,136.6 Z\" class=\"fb\"/><path d=\"M139.8,135.9 L145.0,133.9 L149.9,131.6 L154.7,128.8 L159.2,125.6\" class=\"sb\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"154.7\" y1=\"128.8\" x2=\"155.3\" y2=\"128.3\" class=\"sb\" stroke-width=\"1.5\"/><path d=\"M159.2,125.6 L156.1,130.7 L153.4,126.9 Z\" class=\"fb\"/><path d=\"M171.8,112.6 L174.8,108.0 L177.5,103.2 L179.7,98.1 L181.5,92.9\" class=\"sb\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"179.7\" y1=\"98.1\" x2=\"179.9\" y2=\"97.4\" class=\"sb\" stroke-width=\"1.5\"/><path d=\"M181.5,92.9 L181.9,98.8 L177.5,97.3 Z\" class=\"fb\"/><circle cx=\"120.0\" cy=\"75.0\" r=\"7.0\" class=\"sm\" stroke-width=\"1.8\" fill=\"none\"/><circle cx=\"120.0\" cy=\"75.0\" r=\"2.4\" class=\"fm\"/><text x=\"20.0\" y=\"140.0\" class=\"tm\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">∇×A out of page</text><text x=\"240.0\" y=\"140.0\" class=\"tu\" font-size=\"11\" text-anchor=\"end\" dominant-baseline=\"middle\">counterclockwise</text></svg>",
-  "cyl": "<svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"Cylindrical coordinates r, φ, z\"><line x1=\"90.0\" y1=\"115.0\" x2=\"56.4\" y2=\"138.2\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M52.5,140.9 L55.7,135.9 L58.4,139.7 Z\" class=\"fu\"/><text x=\"44.5\" y=\"146.9\" class=\"tu ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">x</text><line x1=\"90.0\" y1=\"115.0\" x2=\"178.2\" y2=\"115.0\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M183.0,115.0 L177.5,117.3 L177.5,112.7 Z\" class=\"fu\"/><text x=\"191.0\" y=\"115.0\" class=\"tu ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">y</text><line x1=\"90.0\" y1=\"115.0\" x2=\"90.0\" y2=\"57.8\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M90.0,53.0 L92.3,58.5 L87.7,58.5 Z\" class=\"fu\"/><text x=\"90.0\" y=\"45.0\" class=\"tu ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">z</text><path d=\"M59.8,90.9 L65.7,90.8 L71.8,90.4 L78.2,89.9 L84.7,89.1 L91.3,88.1 L97.9,86.9 L104.3,85.5 L110.6,84.0 L116.7,82.3 L122.5,80.5 L127.9,78.5 L133.0,76.5 L137.5,74.3 L141.5,72.2 L145.0,70.0 L147.9,67.8 L150.1,65.7 L151.7,63.5 L152.5,61.5 L152.8,59.6 L152.3,57.7 L151.1,56.0 L149.3,54.5 L146.8,53.1 L143.7,51.9 L140.0,50.9 L135.8,50.1 L131.0,49.6 L125.8,49.2 L120.3,49.1 L114.3,49.2 L108.2,49.6 L101.8,50.1 L95.3,50.9 L88.7,51.9 L82.1,53.1 L75.7,54.5 L69.4,56.0 L63.3,57.7 L57.5,59.5 L52.1,61.5 L47.0,63.5 L42.5,65.7 L38.5,67.8 L35.0,70.0 L32.1,72.2 L29.9,74.3 L28.3,76.5 L27.5,78.5 L27.2,80.5 L27.7,82.3 L28.9,84.0 L30.7,85.5 L33.2,86.9 L36.3,88.1 L40.0,89.1 L44.2,89.9 L49.0,90.4 L54.2,90.8 L59.7,90.9 Z\" class=\"su\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"3 3\"/><line x1=\"90.0\" y1=\"115.0\" x2=\"117.7\" y2=\"127.0\" class=\"sb\" stroke-width=\"2.2\"/><line x1=\"117.7\" y1=\"127.0\" x2=\"117.7\" y2=\"82.0\" class=\"sg\" stroke-width=\"2.2\"/><line x1=\"90.0\" y1=\"70.0\" x2=\"117.7\" y2=\"82.0\" class=\"su\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><circle cx=\"117.7\" cy=\"82.0\" r=\"3.5\" class=\"fy\"/><text x=\"107.9\" y=\"133.0\" class=\"tb ti\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\">r</text><text x=\"127.7\" y=\"104.5\" class=\"tg ti\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\">z</text><path d=\"M81.2,121.1 L82.0,121.1 L82.8,121.1 L83.6,121.0 L84.4,121.0 L85.3,120.9 L86.1,120.8 L87.0,120.7 L87.8,120.6 L88.7,120.5 L89.6,120.4 L90.5,120.3 L91.3,120.1 L92.2,119.9 L93.1,119.8 L93.9,119.6 L94.8,119.4 L95.6,119.2 L96.5,118.9 L97.3,118.7 L98.1,118.5\" class=\"sm\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"85.6\" y=\"132.4\" class=\"tm ti\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\">φ</text></svg>",
+  "cyl": "<svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"Cylindrical coordinates ρ, φ, z\"><line x1=\"90.0\" y1=\"115.0\" x2=\"56.4\" y2=\"138.2\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M52.5,140.9 L55.7,135.9 L58.4,139.7 Z\" class=\"fu\"/><text x=\"44.5\" y=\"146.9\" class=\"tu ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">x</text><line x1=\"90.0\" y1=\"115.0\" x2=\"178.2\" y2=\"115.0\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M183.0,115.0 L177.5,117.3 L177.5,112.7 Z\" class=\"fu\"/><text x=\"191.0\" y=\"115.0\" class=\"tu ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">y</text><line x1=\"90.0\" y1=\"115.0\" x2=\"90.0\" y2=\"57.8\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M90.0,53.0 L92.3,58.5 L87.7,58.5 Z\" class=\"fu\"/><text x=\"90.0\" y=\"45.0\" class=\"tu ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">z</text><path d=\"M59.8,90.9 L65.7,90.8 L71.8,90.4 L78.2,89.9 L84.7,89.1 L91.3,88.1 L97.9,86.9 L104.3,85.5 L110.6,84.0 L116.7,82.3 L122.5,80.5 L127.9,78.5 L133.0,76.5 L137.5,74.3 L141.5,72.2 L145.0,70.0 L147.9,67.8 L150.1,65.7 L151.7,63.5 L152.5,61.5 L152.8,59.6 L152.3,57.7 L151.1,56.0 L149.3,54.5 L146.8,53.1 L143.7,51.9 L140.0,50.9 L135.8,50.1 L131.0,49.6 L125.8,49.2 L120.3,49.1 L114.3,49.2 L108.2,49.6 L101.8,50.1 L95.3,50.9 L88.7,51.9 L82.1,53.1 L75.7,54.5 L69.4,56.0 L63.3,57.7 L57.5,59.5 L52.1,61.5 L47.0,63.5 L42.5,65.7 L38.5,67.8 L35.0,70.0 L32.1,72.2 L29.9,74.3 L28.3,76.5 L27.5,78.5 L27.2,80.5 L27.7,82.3 L28.9,84.0 L30.7,85.5 L33.2,86.9 L36.3,88.1 L40.0,89.1 L44.2,89.9 L49.0,90.4 L54.2,90.8 L59.7,90.9 Z\" class=\"su\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"3 3\"/><line x1=\"90.0\" y1=\"115.0\" x2=\"117.7\" y2=\"127.0\" class=\"sb\" stroke-width=\"2.2\"/><line x1=\"117.7\" y1=\"127.0\" x2=\"117.7\" y2=\"82.0\" class=\"sg\" stroke-width=\"2.2\"/><line x1=\"90.0\" y1=\"70.0\" x2=\"117.7\" y2=\"82.0\" class=\"su\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><circle cx=\"117.7\" cy=\"82.0\" r=\"3.5\" class=\"fy\"/><text x=\"107.9\" y=\"133.0\" class=\"tb ti\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\">ρ</text><text x=\"127.7\" y=\"104.5\" class=\"tg ti\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\">z</text><path d=\"M81.2,121.1 L82.0,121.1 L82.8,121.1 L83.6,121.0 L84.4,121.0 L85.3,120.9 L86.1,120.8 L87.0,120.7 L87.8,120.6 L88.7,120.5 L89.6,120.4 L90.5,120.3 L91.3,120.1 L92.2,119.9 L93.1,119.8 L93.9,119.6 L94.8,119.4 L95.6,119.2 L96.5,118.9 L97.3,118.7 L98.1,118.5\" class=\"sm\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"85.6\" y=\"132.4\" class=\"tm ti\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\">φ</text></svg>",
   "dipolefield": "<svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"Field lines of an electric dipole\"><path d=\"M130.0,75.0 L129.9,75.0 L129.7,75.0 L129.3,74.9 L128.8,74.8 L128.2,74.6 L127.4,74.3 L126.6,74.0 L125.7,73.5 L124.8,72.9 L123.8,72.2 L122.9,71.4 L122.0,70.4 L121.2,69.4 L120.5,68.3 L119.9,67.0 L119.5,65.8 L119.2,64.4 L119.0,63.1 L119.1,61.7 L119.3,60.4 L119.7,59.1 L120.3,57.8 L121.1,56.7 L122.0,55.6 L123.1,54.7 L124.3,53.9 L125.7,53.3 L127.1,52.9 L128.5,52.6 L130.0,52.5 L131.5,52.6 L132.9,52.9 L134.3,53.3 L135.7,53.9 L136.9,54.7 L138.0,55.6 L138.9,56.7 L139.7,57.8 L140.3,59.1 L140.7,60.4 L140.9,61.7 L141.0,63.1 L140.8,64.4 L140.5,65.8 L140.1,67.0 L139.5,68.3 L138.8,69.4 L138.0,70.4 L137.1,71.4 L136.2,72.2 L135.2,72.9 L134.3,73.5 L133.4,74.0 L132.6,74.3 L131.8,74.6 L131.2,74.8 L130.7,74.9 L130.3,75.0 L130.1,75.0 L130.0,75.0\" class=\"sb\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M130.0,75.0 L129.9,75.0 L129.7,75.0 L129.3,75.1 L128.8,75.2 L128.2,75.4 L127.4,75.7 L126.6,76.0 L125.7,76.5 L124.8,77.1 L123.8,77.8 L122.9,78.6 L122.0,79.6 L121.2,80.6 L120.5,81.7 L119.9,83.0 L119.5,84.2 L119.2,85.6 L119.0,86.9 L119.1,88.3 L119.3,89.6 L119.7,90.9 L120.3,92.2 L121.1,93.3 L122.0,94.4 L123.1,95.3 L124.3,96.1 L125.7,96.7 L127.1,97.1 L128.5,97.4 L130.0,97.5 L131.5,97.4 L132.9,97.1 L134.3,96.7 L135.7,96.1 L136.9,95.3 L138.0,94.4 L138.9,93.3 L139.7,92.2 L140.3,90.9 L140.7,89.6 L140.9,88.3 L141.0,86.9 L140.8,85.6 L140.5,84.2 L140.1,83.0 L139.5,81.7 L138.8,80.6 L138.0,79.6 L137.1,78.6 L136.2,77.8 L135.2,77.1 L134.3,76.5 L133.4,76.0 L132.6,75.7 L131.8,75.4 L131.2,75.2 L130.7,75.1 L130.3,75.0 L130.1,75.0 L130.0,75.0\" class=\"sb\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M130.0,75.0 L129.8,75.0 L129.4,74.9 L128.6,74.8 L127.6,74.6 L126.3,74.2 L124.8,73.7 L123.2,72.9 L121.4,72.0 L119.5,70.8 L117.7,69.4 L115.8,67.7 L114.1,65.9 L112.5,63.8 L111.0,61.5 L109.8,59.1 L108.9,56.5 L108.3,53.9 L108.1,51.2 L108.2,48.5 L108.6,45.8 L109.5,43.2 L110.7,40.7 L112.2,38.4 L114.1,36.3 L116.2,34.4 L118.7,32.9 L121.3,31.6 L124.1,30.7 L127.0,30.2 L130.0,30.0 L133.0,30.2 L135.9,30.7 L138.7,31.6 L141.3,32.9 L143.8,34.4 L145.9,36.3 L147.8,38.4 L149.3,40.7 L150.5,43.2 L151.4,45.8 L151.8,48.5 L151.9,51.2 L151.7,53.9 L151.1,56.5 L150.2,59.1 L149.0,61.5 L147.5,63.8 L145.9,65.9 L144.2,67.7 L142.3,69.4 L140.5,70.8 L138.6,72.0 L136.8,72.9 L135.2,73.7 L133.7,74.2 L132.4,74.6 L131.4,74.8 L130.6,74.9 L130.2,75.0 L130.0,75.0\" class=\"sb\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M130.0,75.0 L129.8,75.0 L129.4,75.1 L128.6,75.2 L127.6,75.4 L126.3,75.8 L124.8,76.3 L123.2,77.1 L121.4,78.0 L119.5,79.2 L117.7,80.6 L115.8,82.3 L114.1,84.1 L112.5,86.2 L111.0,88.5 L109.8,90.9 L108.9,93.5 L108.3,96.1 L108.1,98.8 L108.2,101.5 L108.6,104.2 L109.5,106.8 L110.7,109.3 L112.2,111.6 L114.1,113.7 L116.2,115.6 L118.7,117.1 L121.3,118.4 L124.1,119.3 L127.0,119.8 L130.0,120.0 L133.0,119.8 L135.9,119.3 L138.7,118.4 L141.3,117.1 L143.8,115.6 L145.9,113.7 L147.8,111.6 L149.3,109.3 L150.5,106.8 L151.4,104.2 L151.8,101.5 L151.9,98.8 L151.7,96.1 L151.1,93.5 L150.2,90.9 L149.0,88.5 L147.5,86.2 L145.9,84.1 L144.2,82.3 L142.3,80.6 L140.5,79.2 L138.6,78.0 L136.8,77.1 L135.2,76.3 L133.7,75.8 L132.4,75.4 L131.4,75.2 L130.6,75.1 L130.2,75.0 L130.0,75.0\" class=\"sb\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M130.0,75.0 L129.7,75.0 L128.9,74.9 L127.7,74.7 L125.9,74.3 L123.7,73.7 L121.2,72.7 L118.4,71.5 L115.4,69.9 L112.2,67.8 L109.0,65.4 L105.9,62.6 L102.9,59.5 L100.2,55.9 L97.8,52.1 L95.7,48.0 L94.2,43.6 L93.2,39.1 L92.7,34.5 L92.9,29.9 L93.7,25.3 L95.1,20.9 L97.1,16.7 L99.7,12.8 L102.9,9.2 L106.6,6.1 L110.7,3.4 L115.2,1.3 L120.0,-0.2 L124.9,-1.2 L130.0,-1.5 L135.1,-1.2 L140.0,-0.2 L144.8,1.3 L149.3,3.4 L153.4,6.1 L157.1,9.2 L160.3,12.8 L162.9,16.7 L164.9,20.9 L166.3,25.3 L167.1,29.9 L167.3,34.5 L166.8,39.1 L165.8,43.6 L164.3,48.0 L162.2,52.1 L159.8,55.9 L157.1,59.5 L154.1,62.6 L151.0,65.4 L147.8,67.8 L144.6,69.9 L141.6,71.5 L138.8,72.7 L136.3,73.7 L134.1,74.3 L132.3,74.7 L131.1,74.9 L130.3,75.0 L130.0,75.0\" class=\"sb\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M130.0,75.0 L129.7,75.0 L128.9,75.1 L127.7,75.3 L125.9,75.7 L123.7,76.3 L121.2,77.3 L118.4,78.5 L115.4,80.1 L112.2,82.2 L109.0,84.6 L105.9,87.4 L102.9,90.5 L100.2,94.1 L97.8,97.9 L95.7,102.0 L94.2,106.4 L93.2,110.9 L92.7,115.5 L92.9,120.1 L93.7,124.7 L95.1,129.1 L97.1,133.3 L99.7,137.2 L102.9,140.8 L106.6,143.9 L110.7,146.6 L115.2,148.7 L120.0,150.2 L124.9,151.2 L130.0,151.5 L135.1,151.2 L140.0,150.2 L144.8,148.7 L149.3,146.6 L153.4,143.9 L157.1,140.8 L160.3,137.2 L162.9,133.3 L164.9,129.1 L166.3,124.7 L167.1,120.1 L167.3,115.5 L166.8,110.9 L165.8,106.4 L164.3,102.0 L162.2,97.9 L159.8,94.1 L157.1,90.5 L154.1,87.4 L151.0,84.6 L147.8,82.2 L144.6,80.1 L141.6,78.5 L138.8,77.3 L136.3,76.3 L134.1,75.7 L132.3,75.3 L131.1,75.1 L130.3,75.0 L130.0,75.0\" class=\"sb\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M130.0,75.0 L129.6,75.0 L128.3,74.9 L126.1,74.5 L123.3,73.9 L119.7,72.8 L115.5,71.3 L110.9,69.2 L105.9,66.5 L100.7,63.2 L95.4,59.3 L90.3,54.6 L85.4,49.4 L80.9,43.6 L76.9,37.3 L73.6,30.5 L71.0,23.3 L69.3,15.9 L68.6,8.3 L68.9,0.7 L70.2,-6.8 L72.5,-14.1 L75.8,-21.1 L80.1,-27.5 L85.4,-33.4 L91.5,-38.6 L98.3,-42.9 L105.6,-46.4 L113.5,-48.9 L121.7,-50.5 L130.0,-51.0 L138.3,-50.5 L146.5,-48.9 L154.4,-46.4 L161.7,-42.9 L168.5,-38.6 L174.6,-33.4 L179.9,-27.5 L184.2,-21.1 L187.5,-14.1 L189.8,-6.8 L191.1,0.7 L191.4,8.3 L190.7,15.9 L189.0,23.3 L186.4,30.5 L183.1,37.3 L179.1,43.6 L174.6,49.4 L169.7,54.6 L164.6,59.3 L159.3,63.2 L154.1,66.5 L149.1,69.2 L144.5,71.3 L140.3,72.8 L136.7,73.9 L133.9,74.5 L131.7,74.9 L130.4,75.0 L130.0,75.0\" class=\"sb\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M130.0,75.0 L129.6,75.0 L128.3,75.1 L126.1,75.5 L123.3,76.1 L119.7,77.2 L115.5,78.7 L110.9,80.8 L105.9,83.5 L100.7,86.8 L95.4,90.8 L90.3,95.4 L85.4,100.6 L80.9,106.4 L76.9,112.7 L73.6,119.5 L71.0,126.7 L69.3,134.1 L68.6,141.7 L68.9,149.3 L70.2,156.8 L72.5,164.1 L75.8,171.1 L80.1,177.5 L85.4,183.4 L91.5,188.6 L98.3,192.9 L105.6,196.4 L113.5,198.9 L121.7,200.5 L130.0,201.0 L138.3,200.5 L146.5,198.9 L154.4,196.4 L161.7,192.9 L168.5,188.6 L174.6,183.4 L179.9,177.5 L184.2,171.1 L187.5,164.1 L189.8,156.8 L191.1,149.3 L191.4,141.7 L190.7,134.1 L189.0,126.7 L186.4,119.5 L183.1,112.7 L179.1,106.4 L174.6,100.6 L169.7,95.4 L164.6,90.8 L159.3,86.8 L154.1,83.5 L149.1,80.8 L144.5,78.7 L140.3,77.2 L136.7,76.1 L133.9,75.5 L131.7,75.1 L130.4,75.0 L130.0,75.0\" class=\"sb\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"30.0\" y1=\"75.0\" x2=\"230.0\" y2=\"75.0\" class=\"sb\" stroke-width=\"1.2\"/><circle cx=\"160.0\" cy=\"75.0\" r=\"9.0\" class=\"sm fm\" stroke-width=\"1.6\" fill-opacity=\"0.4\"/><text x=\"160.0\" y=\"75.0\" class=\"tk\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">+</text><circle cx=\"100.0\" cy=\"75.0\" r=\"9.0\" class=\"su fu\" stroke-width=\"1.6\" fill-opacity=\"0.4\"/><text x=\"100.0\" y=\"75.0\" class=\"tk\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">−</text><line x1=\"112.0\" y1=\"98.0\" x2=\"142.4\" y2=\"98.0\" class=\"sy\" stroke-width=\"2\"/><path d=\"M148.0,98.0 L141.6,100.7 L141.6,95.3 Z\" class=\"fy\"/><text x=\"130.0\" y=\"110.0\" class=\"ty ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-weight=\"600\">p</text></svg>",
   "dispcap": "<svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"Conduction current in the wire, displacement current across the gap\"><line x1=\"20.0\" y1=\"75.0\" x2=\"110.0\" y2=\"75.0\" class=\"sk\" stroke-width=\"2\"/><line x1=\"150.0\" y1=\"75.0\" x2=\"240.0\" y2=\"75.0\" class=\"sk\" stroke-width=\"2\"/><line x1=\"110.0\" y1=\"35.0\" x2=\"110.0\" y2=\"115.0\" class=\"sk\" stroke-width=\"4\"/><line x1=\"150.0\" y1=\"35.0\" x2=\"150.0\" y2=\"115.0\" class=\"sk\" stroke-width=\"4\"/><line x1=\"40.0\" y1=\"65.0\" x2=\"84.4\" y2=\"65.0\" class=\"sb\" stroke-width=\"2\"/><path d=\"M90.0,65.0 L83.6,67.7 L83.6,62.3 Z\" class=\"fb\"/><text x=\"65.0\" y=\"52.0\" class=\"tb ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">I<tspan baseline-shift=\"sub\" font-size=\"72%\">c</tspan></text><line x1=\"115.0\" y1=\"50.0\" x2=\"140.2\" y2=\"50.0\" class=\"sm\" stroke-width=\"1.4\"/><path d=\"M145.0,50.0 L139.5,52.3 L139.5,47.7 Z\" class=\"fm\"/><line x1=\"115.0\" y1=\"75.0\" x2=\"140.2\" y2=\"75.0\" class=\"sm\" stroke-width=\"1.4\"/><path d=\"M145.0,75.0 L139.5,77.3 L139.5,72.7 Z\" class=\"fm\"/><line x1=\"115.0\" y1=\"100.0\" x2=\"140.2\" y2=\"100.0\" class=\"sm\" stroke-width=\"1.4\"/><path d=\"M145.0,100.0 L139.5,102.3 L139.5,97.7 Z\" class=\"fm\"/><text x=\"130.0\" y=\"128.0\" class=\"tm\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">I<tspan baseline-shift=\"sub\" font-size=\"72%\">d</tspan> = ∫ ∂D/∂t · ds</text></svg>",
   "distvec": "<svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"Distance vector from point 1 to point 2\"><line x1=\"30.0\" y1=\"130.0\" x2=\"76.7\" y2=\"64.6\" class=\"su\" stroke-width=\"1.4\"/><path d=\"M80.0,60.0 L78.5,66.8 L74.0,63.7 Z\" class=\"fu\"/><line x1=\"30.0\" y1=\"130.0\" x2=\"204.5\" y2=\"91.2\" class=\"su\" stroke-width=\"1.4\"/><path d=\"M210.0,90.0 L204.3,94.1 L203.1,88.7 Z\" class=\"fu\"/><line x1=\"80.0\" y1=\"60.0\" x2=\"204.5\" y2=\"88.7\" class=\"sb\" stroke-width=\"2.4\"/><path d=\"M210.0,90.0 L203.1,91.2 L204.3,85.9 Z\" class=\"fb\"/><circle cx=\"80.0\" cy=\"60.0\" r=\"3.5\" class=\"fk\"/><circle cx=\"210.0\" cy=\"90.0\" r=\"3.5\" class=\"fk\"/><text x=\"70.0\" y=\"50.0\" class=\"tk ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">P₁</text><text x=\"220.0\" y=\"80.0\" class=\"tk ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">P₂</text><text x=\"45.0\" y=\"90.0\" class=\"tu ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">R₁</text><text x=\"130.0\" y=\"122.0\" class=\"tu ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">R₂</text><text x=\"145.0\" y=\"62.0\" class=\"tb ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">R₁₂ = R₂ − R₁</text></svg>",
   "div": "<svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"Positive divergence: more flux leaves than enters\"><path d=\"M95.0,40.0 L165.0,40.0 L165.0,110.0 L95.0,110.0 Z\" class=\"su\" stroke-width=\"1.2\" fill=\"none\" stroke-dasharray=\"4 3\"/><line x1=\"142.0\" y1=\"75.0\" x2=\"189.4\" y2=\"75.0\" class=\"sb\" stroke-width=\"1.6\"/><path d=\"M195.0,75.0 L188.6,77.7 L188.6,72.3 Z\" class=\"fb\"/><line x1=\"140.4\" y1=\"69.0\" x2=\"181.3\" y2=\"47.6\" class=\"sb\" stroke-width=\"1.6\"/><path d=\"M186.3,45.0 L181.8,50.4 L179.3,45.6 Z\" class=\"fb\"/><line x1=\"136.0\" y1=\"64.6\" x2=\"159.5\" y2=\"27.8\" class=\"sb\" stroke-width=\"1.6\"/><path d=\"M162.5,23.0 L161.3,29.9 L156.7,27.0 Z\" class=\"fb\"/><line x1=\"130.0\" y1=\"63.0\" x2=\"130.0\" y2=\"20.6\" class=\"sb\" stroke-width=\"1.6\"/><path d=\"M130.0,15.0 L132.7,21.4 L127.3,21.4 Z\" class=\"fb\"/><line x1=\"124.0\" y1=\"64.6\" x2=\"100.5\" y2=\"27.8\" class=\"sb\" stroke-width=\"1.6\"/><path d=\"M97.5,23.0 L103.3,27.0 L98.7,29.9 Z\" class=\"fb\"/><line x1=\"119.6\" y1=\"69.0\" x2=\"78.7\" y2=\"47.6\" class=\"sb\" stroke-width=\"1.6\"/><path d=\"M73.7,45.0 L80.7,45.6 L78.2,50.4 Z\" class=\"fb\"/><line x1=\"118.0\" y1=\"75.0\" x2=\"70.6\" y2=\"75.0\" class=\"sb\" stroke-width=\"1.6\"/><path d=\"M65.0,75.0 L71.4,72.3 L71.4,77.7 Z\" class=\"fb\"/><line x1=\"119.6\" y1=\"81.0\" x2=\"78.7\" y2=\"102.4\" class=\"sb\" stroke-width=\"1.6\"/><path d=\"M73.7,105.0 L78.2,99.6 L80.7,104.4 Z\" class=\"fb\"/><line x1=\"124.0\" y1=\"85.4\" x2=\"100.5\" y2=\"122.2\" class=\"sb\" stroke-width=\"1.6\"/><path d=\"M97.5,127.0 L98.7,120.1 L103.3,123.0 Z\" class=\"fb\"/><line x1=\"130.0\" y1=\"87.0\" x2=\"130.0\" y2=\"129.4\" class=\"sb\" stroke-width=\"1.6\"/><path d=\"M130.0,135.0 L127.3,128.6 L132.7,128.6 Z\" class=\"fb\"/><line x1=\"136.0\" y1=\"85.4\" x2=\"159.5\" y2=\"122.2\" class=\"sb\" stroke-width=\"1.6\"/><path d=\"M162.5,127.0 L156.7,123.0 L161.3,120.1 Z\" class=\"fb\"/><line x1=\"140.4\" y1=\"81.0\" x2=\"181.3\" y2=\"102.4\" class=\"sb\" stroke-width=\"1.6\"/><path d=\"M186.3,105.0 L179.3,104.4 L181.8,99.6 Z\" class=\"fb\"/><text x=\"225.0\" y=\"140.0\" class=\"tk\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">∇·A > 0</text></svg>",
   "dot": "<svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"Projection of A onto B\"><line x1=\"30.0\" y1=\"120.0\" x2=\"224.4\" y2=\"120.0\" class=\"sb\" stroke-width=\"2.2\"/><path d=\"M230.0,120.0 L223.6,122.7 L223.6,117.3 Z\" class=\"fb\"/><line x1=\"30.0\" y1=\"120.0\" x2=\"145.3\" y2=\"43.1\" class=\"sm\" stroke-width=\"2.2\"/><path d=\"M150.0,40.0 L146.1,45.8 L143.1,41.3 Z\" class=\"fm\"/><line x1=\"150.0\" y1=\"40.0\" x2=\"150.0\" y2=\"120.0\" class=\"su\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"30.0\" y1=\"120.0\" x2=\"150.0\" y2=\"120.0\" class=\"sy\" stroke-width=\"4\"/><path d=\"M56.0,120.0 L55.9,118.1 L55.7,116.2 L55.4,114.3 L54.9,112.5 L54.3,110.7 L53.5,108.9 L52.6,107.2 L51.6,105.6\" class=\"sk\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"66.0\" y=\"108.0\" class=\"tk ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">θ</text><text x=\"140.0\" y=\"32.0\" class=\"tm ti\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-weight=\"600\">A</text><text x=\"235.0\" y=\"108.0\" class=\"tb ti\" font-size=\"15\" text-anchor=\"end\" dominant-baseline=\"middle\" font-weight=\"600\">B</text><text x=\"90.0\" y=\"134.0\" class=\"ty ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">|A| cos θ</text></svg>",
-  "dvol": "<svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"Cylindrical volume element with sides dr, r dφ and dz\"><path d=\"M61.9,124.3 L65.5,123.7 L69.1,123.1 L72.6,122.4 L76.2,121.6 L79.7,120.9 L83.2,120.1 L86.6,119.2 L90.0,118.3 L93.4,117.4 L96.7,116.5 L99.9,115.5 L103.1,114.6 L106.3,113.5 L109.3,112.5 L112.3,111.4 L115.2,110.4 L118.0,109.3 L120.7,108.1 L123.4,107.0 L125.9,105.9\" class=\"sk\" stroke-width=\"1.4\" fill=\"none\"/><path d=\"M63.2,142.4 L69.2,141.4 L75.3,140.3 L81.3,139.1 L87.3,137.9 L93.2,136.6 L99.1,135.2 L104.9,133.8 L110.6,132.3 L116.3,130.8 L121.9,129.2 L127.4,127.6 L132.8,125.9 L138.1,124.2 L143.2,122.5 L148.2,120.7 L153.1,118.9 L157.9,117.0 L162.5,115.1 L166.9,113.2 L171.2,111.3\" class=\"sk\" stroke-width=\"1.4\" fill=\"none\"/><line x1=\"61.9\" y1=\"124.3\" x2=\"63.2\" y2=\"142.4\" class=\"sk\" stroke-width=\"1.4\"/><line x1=\"125.9\" y1=\"105.9\" x2=\"171.2\" y2=\"111.3\" class=\"sk\" stroke-width=\"1.4\"/><path d=\"M61.9,69.3 L65.5,68.7 L69.1,68.1 L72.6,67.4 L76.2,66.6 L79.7,65.9 L83.2,65.1 L86.6,64.2 L90.0,63.3 L93.4,62.4 L96.7,61.5 L99.9,60.5 L103.1,59.6 L106.3,58.5 L109.3,57.5 L112.3,56.4 L115.2,55.4 L118.0,54.3 L120.7,53.1 L123.4,52.0 L125.9,50.9\" class=\"sk\" stroke-width=\"1.4\" fill=\"none\"/><path d=\"M63.2,87.4 L69.2,86.4 L75.3,85.3 L81.3,84.1 L87.3,82.9 L93.2,81.6 L99.1,80.2 L104.9,78.8 L110.6,77.3 L116.3,75.8 L121.9,74.2 L127.4,72.6 L132.8,70.9 L138.1,69.2 L143.2,67.5 L148.2,65.7 L153.1,63.9 L157.9,62.0 L162.5,60.1 L166.9,58.2 L171.2,56.3\" class=\"sk\" stroke-width=\"1.4\" fill=\"none\"/><line x1=\"61.9\" y1=\"69.3\" x2=\"63.2\" y2=\"87.4\" class=\"sk\" stroke-width=\"1.4\"/><line x1=\"125.9\" y1=\"50.9\" x2=\"171.2\" y2=\"56.3\" class=\"sk\" stroke-width=\"1.4\"/><line x1=\"61.9\" y1=\"124.3\" x2=\"61.9\" y2=\"69.3\" class=\"sk\" stroke-width=\"1.4\"/><line x1=\"125.9\" y1=\"105.9\" x2=\"125.9\" y2=\"50.9\" class=\"sk\" stroke-width=\"1.4\"/><line x1=\"63.2\" y1=\"142.4\" x2=\"63.2\" y2=\"87.4\" class=\"sk\" stroke-width=\"1.4\"/><line x1=\"171.2\" y1=\"111.3\" x2=\"171.2\" y2=\"56.3\" class=\"sk\" stroke-width=\"1.4\"/><line x1=\"61.9\" y1=\"124.3\" x2=\"63.2\" y2=\"142.4\" class=\"sb\" stroke-width=\"3\"/><path d=\"M61.9,124.3 L65.5,123.7 L69.1,123.1 L72.6,122.4 L76.2,121.6 L79.7,120.9 L83.2,120.1 L86.6,119.2 L90.0,118.3 L93.4,117.4 L96.7,116.5 L99.9,115.5 L103.1,114.6 L106.3,113.5 L109.3,112.5 L112.3,111.4 L115.2,110.4 L118.0,109.3 L120.7,108.1 L123.4,107.0 L125.9,105.9\" class=\"sm\" stroke-width=\"3\" fill=\"none\"/><line x1=\"61.9\" y1=\"124.3\" x2=\"61.9\" y2=\"69.3\" class=\"sg\" stroke-width=\"3\"/><text x=\"60.5\" y=\"145.4\" class=\"tb ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">dr</text><text x=\"77.9\" y=\"119.1\" class=\"tm ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">r dφ</text><text x=\"47.9\" y=\"96.8\" class=\"tg ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">dz</text><text x=\"200.0\" y=\"20.0\" class=\"tk\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">dv = r dr dφ dz</text></svg>",
+  "dvol": "<svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"Cylindrical volume element with sides dρ, ρ dφ and dz\"><path d=\"M61.9,124.3 L65.5,123.7 L69.1,123.1 L72.6,122.4 L76.2,121.6 L79.7,120.9 L83.2,120.1 L86.6,119.2 L90.0,118.3 L93.4,117.4 L96.7,116.5 L99.9,115.5 L103.1,114.6 L106.3,113.5 L109.3,112.5 L112.3,111.4 L115.2,110.4 L118.0,109.3 L120.7,108.1 L123.4,107.0 L125.9,105.9\" class=\"sk\" stroke-width=\"1.4\" fill=\"none\"/><path d=\"M63.2,142.4 L69.2,141.4 L75.3,140.3 L81.3,139.1 L87.3,137.9 L93.2,136.6 L99.1,135.2 L104.9,133.8 L110.6,132.3 L116.3,130.8 L121.9,129.2 L127.4,127.6 L132.8,125.9 L138.1,124.2 L143.2,122.5 L148.2,120.7 L153.1,118.9 L157.9,117.0 L162.5,115.1 L166.9,113.2 L171.2,111.3\" class=\"sk\" stroke-width=\"1.4\" fill=\"none\"/><line x1=\"61.9\" y1=\"124.3\" x2=\"63.2\" y2=\"142.4\" class=\"sk\" stroke-width=\"1.4\"/><line x1=\"125.9\" y1=\"105.9\" x2=\"171.2\" y2=\"111.3\" class=\"sk\" stroke-width=\"1.4\"/><path d=\"M61.9,69.3 L65.5,68.7 L69.1,68.1 L72.6,67.4 L76.2,66.6 L79.7,65.9 L83.2,65.1 L86.6,64.2 L90.0,63.3 L93.4,62.4 L96.7,61.5 L99.9,60.5 L103.1,59.6 L106.3,58.5 L109.3,57.5 L112.3,56.4 L115.2,55.4 L118.0,54.3 L120.7,53.1 L123.4,52.0 L125.9,50.9\" class=\"sk\" stroke-width=\"1.4\" fill=\"none\"/><path d=\"M63.2,87.4 L69.2,86.4 L75.3,85.3 L81.3,84.1 L87.3,82.9 L93.2,81.6 L99.1,80.2 L104.9,78.8 L110.6,77.3 L116.3,75.8 L121.9,74.2 L127.4,72.6 L132.8,70.9 L138.1,69.2 L143.2,67.5 L148.2,65.7 L153.1,63.9 L157.9,62.0 L162.5,60.1 L166.9,58.2 L171.2,56.3\" class=\"sk\" stroke-width=\"1.4\" fill=\"none\"/><line x1=\"61.9\" y1=\"69.3\" x2=\"63.2\" y2=\"87.4\" class=\"sk\" stroke-width=\"1.4\"/><line x1=\"125.9\" y1=\"50.9\" x2=\"171.2\" y2=\"56.3\" class=\"sk\" stroke-width=\"1.4\"/><line x1=\"61.9\" y1=\"124.3\" x2=\"61.9\" y2=\"69.3\" class=\"sk\" stroke-width=\"1.4\"/><line x1=\"125.9\" y1=\"105.9\" x2=\"125.9\" y2=\"50.9\" class=\"sk\" stroke-width=\"1.4\"/><line x1=\"63.2\" y1=\"142.4\" x2=\"63.2\" y2=\"87.4\" class=\"sk\" stroke-width=\"1.4\"/><line x1=\"171.2\" y1=\"111.3\" x2=\"171.2\" y2=\"56.3\" class=\"sk\" stroke-width=\"1.4\"/><line x1=\"61.9\" y1=\"124.3\" x2=\"63.2\" y2=\"142.4\" class=\"sb\" stroke-width=\"3\"/><path d=\"M61.9,124.3 L65.5,123.7 L69.1,123.1 L72.6,122.4 L76.2,121.6 L79.7,120.9 L83.2,120.1 L86.6,119.2 L90.0,118.3 L93.4,117.4 L96.7,116.5 L99.9,115.5 L103.1,114.6 L106.3,113.5 L109.3,112.5 L112.3,111.4 L115.2,110.4 L118.0,109.3 L120.7,108.1 L123.4,107.0 L125.9,105.9\" class=\"sm\" stroke-width=\"3\" fill=\"none\"/><line x1=\"61.9\" y1=\"124.3\" x2=\"61.9\" y2=\"69.3\" class=\"sg\" stroke-width=\"3\"/><text x=\"60.5\" y=\"145.4\" class=\"tb ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">dρ</text><text x=\"77.9\" y=\"119.1\" class=\"tm ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">ρ dφ</text><text x=\"47.9\" y=\"96.8\" class=\"tg ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">dz</text><text x=\"200.0\" y=\"20.0\" class=\"tk\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">dv = ρ dρ dφ dz</text></svg>",
   "ebound": "<svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"Tangential E is continuous across a boundary\"><path d=\"M20.0,75.0 L240.0,75.0 L240.0,145.0 L20.0,145.0 Z\" class=\"sg fg\" stroke-width=\"0.5\" fill-opacity=\"0.1\"/><line x1=\"20.0\" y1=\"75.0\" x2=\"240.0\" y2=\"75.0\" class=\"sk\" stroke-width=\"2\"/><text x=\"232.0\" y=\"60.0\" class=\"tk ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">ε₁</text><text x=\"232.0\" y=\"92.0\" class=\"tk ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">ε₂</text><line x1=\"90.0\" y1=\"75.0\" x2=\"145.9\" y2=\"23.8\" class=\"sb\" stroke-width=\"2.2\"/><path d=\"M150.0,20.0 L147.1,26.4 L143.4,22.3 Z\" class=\"fb\"/><line x1=\"90.0\" y1=\"75.0\" x2=\"145.7\" y2=\"121.4\" class=\"sm\" stroke-width=\"2.2\"/><path d=\"M150.0,125.0 L143.3,123.0 L146.8,118.8 Z\" class=\"fm\"/><line x1=\"90.0\" y1=\"75.0\" x2=\"150.0\" y2=\"75.0\" class=\"sy\" stroke-width=\"3.5\"/><line x1=\"150.0\" y1=\"20.0\" x2=\"150.0\" y2=\"75.0\" class=\"su\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"150.0\" y1=\"125.0\" x2=\"150.0\" y2=\"75.0\" class=\"su\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"158.0\" y=\"22.0\" class=\"tb ti\" font-size=\"13\" text-anchor=\"start\" dominant-baseline=\"middle\">E₁</text><text x=\"158.0\" y=\"126.0\" class=\"tm ti\" font-size=\"13\" text-anchor=\"start\" dominant-baseline=\"middle\">E₂</text><text x=\"110.0\" y=\"66.0\" class=\"ty ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">Eₜ</text><text x=\"60.0\" y=\"138.0\" class=\"ty\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">E₁ₜ = E₂ₜ</text></svg>",
   "equip": "<svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"Equipotential circles crossed at right angles by field lines\"><circle cx=\"130.0\" cy=\"75.0\" r=\"22.0\" class=\"sg\" stroke-width=\"1.4\" fill=\"none\" stroke-dasharray=\"4 3\"/><circle cx=\"130.0\" cy=\"75.0\" r=\"40.0\" class=\"sg\" stroke-width=\"1.4\" fill=\"none\" stroke-dasharray=\"4 3\"/><circle cx=\"130.0\" cy=\"75.0\" r=\"58.0\" class=\"sg\" stroke-width=\"1.4\" fill=\"none\" stroke-dasharray=\"4 3\"/><line x1=\"140.0\" y1=\"75.0\" x2=\"197.2\" y2=\"75.0\" class=\"sb\" stroke-width=\"1.3\"/><path d=\"M202.0,75.0 L196.5,77.3 L196.5,72.7 Z\" class=\"fb\"/><line x1=\"137.1\" y1=\"67.9\" x2=\"177.5\" y2=\"27.5\" class=\"sb\" stroke-width=\"1.3\"/><path d=\"M180.9,24.1 L178.7,29.6 L175.4,26.3 Z\" class=\"fb\"/><line x1=\"130.0\" y1=\"65.0\" x2=\"130.0\" y2=\"7.8\" class=\"sb\" stroke-width=\"1.3\"/><path d=\"M130.0,3.0 L132.3,8.5 L127.7,8.5 Z\" class=\"fb\"/><line x1=\"122.9\" y1=\"67.9\" x2=\"82.5\" y2=\"27.5\" class=\"sb\" stroke-width=\"1.3\"/><path d=\"M79.1,24.1 L84.6,26.3 L81.3,29.6 Z\" class=\"fb\"/><line x1=\"120.0\" y1=\"75.0\" x2=\"62.8\" y2=\"75.0\" class=\"sb\" stroke-width=\"1.3\"/><path d=\"M58.0,75.0 L63.5,72.7 L63.5,77.3 Z\" class=\"fb\"/><line x1=\"122.9\" y1=\"82.1\" x2=\"82.5\" y2=\"122.5\" class=\"sb\" stroke-width=\"1.3\"/><path d=\"M79.1,125.9 L81.3,120.4 L84.6,123.7 Z\" class=\"fb\"/><line x1=\"130.0\" y1=\"85.0\" x2=\"130.0\" y2=\"142.2\" class=\"sb\" stroke-width=\"1.3\"/><path d=\"M130.0,147.0 L127.7,141.5 L132.3,141.5 Z\" class=\"fb\"/><line x1=\"137.1\" y1=\"82.1\" x2=\"177.5\" y2=\"122.5\" class=\"sb\" stroke-width=\"1.3\"/><path d=\"M180.9,125.9 L175.4,123.7 L178.7,120.4 Z\" class=\"fb\"/><circle cx=\"130.0\" cy=\"75.0\" r=\"6.0\" class=\"sm fm\" stroke-width=\"1.6\" fill-opacity=\"0.4\"/><text x=\"222.0\" y=\"140.0\" class=\"tg\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">V = const</text></svg>",
   "family": "<svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"The antiderivatives F(x)+C are vertical shifts of one curve\"><path d=\"M20.0,124.0 L21.8,123.1 L23.7,122.2 L25.5,121.3 L27.3,120.3 L29.2,119.4 L31.0,118.5 L32.8,117.7 L34.7,116.8 L36.5,115.9 L38.3,115.0 L40.2,114.2 L42.0,113.4 L43.8,112.5 L45.7,111.7 L47.5,110.9 L49.3,110.2 L51.2,109.4 L53.0,108.7 L54.8,108.0 L56.7,107.3 L58.5,106.6 L60.3,106.0 L62.2,105.3 L64.0,104.7 L65.8,104.2 L67.7,103.6 L69.5,103.1 L71.3,102.6 L73.2,102.2 L75.0,101.7 L76.8,101.3 L78.7,100.9 L80.5,100.6 L82.3,100.3 L84.2,100.0 L86.0,99.8 L87.8,99.6 L89.7,99.4 L91.5,99.2 L93.3,99.1 L95.2,99.1 L97.0,99.0 L98.8,99.0 L100.7,99.0 L102.5,99.1 L104.3,99.2 L106.2,99.3 L108.0,99.4 L109.8,99.6 L111.7,99.9 L113.5,100.1 L115.3,100.4 L117.2,100.7 L119.0,101.1 L120.8,101.4 L122.7,101.9 L124.5,102.3 L126.3,102.8 L128.2,103.3 L130.0,103.8 L131.8,104.3 L133.7,104.9 L135.5,105.5 L137.3,106.2 L139.2,106.8 L141.0,107.5 L142.8,108.2 L144.7,108.9 L146.5,109.6 L148.3,110.4 L150.2,111.2 L152.0,112.0 L153.8,112.8 L155.7,113.6 L157.5,114.5 L159.3,115.3 L161.2,116.2 L163.0,117.1 L164.8,117.9 L166.7,118.8 L168.5,119.7 L170.3,120.6 L172.2,121.5 L174.0,122.5 L175.8,123.4 L177.7,124.3 L179.5,125.2 L181.3,126.1 L183.2,127.0 L185.0,127.9 L186.8,128.8 L188.7,129.7 L190.5,130.6 L192.3,131.5 L194.2,132.4 L196.0,133.2 L197.8,134.1 L199.7,134.9 L201.5,135.7 L203.3,136.5 L205.2,137.3 L207.0,138.1 L208.8,138.8 L210.7,139.6 L212.5,140.3 L214.3,141.0 L216.2,141.6 L218.0,142.3 L219.8,142.9 L221.7,143.5 L223.5,144.0 L225.3,144.6 L227.2,145.1 L229.0,145.5 L230.8,146.0 L232.7,146.4 L234.5,146.8 L236.3,147.2 L238.2,147.5 L240.0,147.8\" class=\"su\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M20.0,102.0 L21.8,101.1 L23.7,100.2 L25.5,99.3 L27.3,98.3 L29.2,97.4 L31.0,96.5 L32.8,95.7 L34.7,94.8 L36.5,93.9 L38.3,93.0 L40.2,92.2 L42.0,91.4 L43.8,90.5 L45.7,89.7 L47.5,88.9 L49.3,88.2 L51.2,87.4 L53.0,86.7 L54.8,86.0 L56.7,85.3 L58.5,84.6 L60.3,84.0 L62.2,83.3 L64.0,82.7 L65.8,82.2 L67.7,81.6 L69.5,81.1 L71.3,80.6 L73.2,80.2 L75.0,79.7 L76.8,79.3 L78.7,78.9 L80.5,78.6 L82.3,78.3 L84.2,78.0 L86.0,77.8 L87.8,77.6 L89.7,77.4 L91.5,77.2 L93.3,77.1 L95.2,77.1 L97.0,77.0 L98.8,77.0 L100.7,77.0 L102.5,77.1 L104.3,77.2 L106.2,77.3 L108.0,77.4 L109.8,77.6 L111.7,77.9 L113.5,78.1 L115.3,78.4 L117.2,78.7 L119.0,79.1 L120.8,79.4 L122.7,79.9 L124.5,80.3 L126.3,80.8 L128.2,81.3 L130.0,81.8 L131.8,82.3 L133.7,82.9 L135.5,83.5 L137.3,84.2 L139.2,84.8 L141.0,85.5 L142.8,86.2 L144.7,86.9 L146.5,87.6 L148.3,88.4 L150.2,89.2 L152.0,90.0 L153.8,90.8 L155.7,91.6 L157.5,92.5 L159.3,93.3 L161.2,94.2 L163.0,95.1 L164.8,95.9 L166.7,96.8 L168.5,97.7 L170.3,98.6 L172.2,99.5 L174.0,100.5 L175.8,101.4 L177.7,102.3 L179.5,103.2 L181.3,104.1 L183.2,105.0 L185.0,105.9 L186.8,106.8 L188.7,107.7 L190.5,108.6 L192.3,109.5 L194.2,110.4 L196.0,111.2 L197.8,112.1 L199.7,112.9 L201.5,113.7 L203.3,114.5 L205.2,115.3 L207.0,116.1 L208.8,116.8 L210.7,117.6 L212.5,118.3 L214.3,119.0 L216.2,119.6 L218.0,120.3 L219.8,120.9 L221.7,121.5 L223.5,122.0 L225.3,122.6 L227.2,123.1 L229.0,123.5 L230.8,124.0 L232.7,124.4 L234.5,124.8 L236.3,125.2 L238.2,125.5 L240.0,125.8\" class=\"su\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M20.0,80.0 L21.8,79.1 L23.7,78.2 L25.5,77.3 L27.3,76.3 L29.2,75.4 L31.0,74.5 L32.8,73.7 L34.7,72.8 L36.5,71.9 L38.3,71.0 L40.2,70.2 L42.0,69.4 L43.8,68.5 L45.7,67.7 L47.5,66.9 L49.3,66.2 L51.2,65.4 L53.0,64.7 L54.8,64.0 L56.7,63.3 L58.5,62.6 L60.3,62.0 L62.2,61.3 L64.0,60.7 L65.8,60.2 L67.7,59.6 L69.5,59.1 L71.3,58.6 L73.2,58.2 L75.0,57.7 L76.8,57.3 L78.7,56.9 L80.5,56.6 L82.3,56.3 L84.2,56.0 L86.0,55.8 L87.8,55.6 L89.7,55.4 L91.5,55.2 L93.3,55.1 L95.2,55.1 L97.0,55.0 L98.8,55.0 L100.7,55.0 L102.5,55.1 L104.3,55.2 L106.2,55.3 L108.0,55.4 L109.8,55.6 L111.7,55.9 L113.5,56.1 L115.3,56.4 L117.2,56.7 L119.0,57.1 L120.8,57.4 L122.7,57.9 L124.5,58.3 L126.3,58.8 L128.2,59.3 L130.0,59.8 L131.8,60.3 L133.7,60.9 L135.5,61.5 L137.3,62.2 L139.2,62.8 L141.0,63.5 L142.8,64.2 L144.7,64.9 L146.5,65.6 L148.3,66.4 L150.2,67.2 L152.0,68.0 L153.8,68.8 L155.7,69.6 L157.5,70.5 L159.3,71.3 L161.2,72.2 L163.0,73.1 L164.8,73.9 L166.7,74.8 L168.5,75.7 L170.3,76.6 L172.2,77.5 L174.0,78.5 L175.8,79.4 L177.7,80.3 L179.5,81.2 L181.3,82.1 L183.2,83.0 L185.0,83.9 L186.8,84.8 L188.7,85.7 L190.5,86.6 L192.3,87.5 L194.2,88.4 L196.0,89.2 L197.8,90.1 L199.7,90.9 L201.5,91.7 L203.3,92.5 L205.2,93.3 L207.0,94.1 L208.8,94.8 L210.7,95.6 L212.5,96.3 L214.3,97.0 L216.2,97.6 L218.0,98.3 L219.8,98.9 L221.7,99.5 L223.5,100.0 L225.3,100.6 L227.2,101.1 L229.0,101.5 L230.8,102.0 L232.7,102.4 L234.5,102.8 L236.3,103.2 L238.2,103.5 L240.0,103.8\" class=\"sy\" stroke-width=\"2.4\" fill=\"none\"/><path d=\"M20.0,58.0 L21.8,57.1 L23.7,56.2 L25.5,55.3 L27.3,54.3 L29.2,53.4 L31.0,52.5 L32.8,51.7 L34.7,50.8 L36.5,49.9 L38.3,49.0 L40.2,48.2 L42.0,47.4 L43.8,46.5 L45.7,45.7 L47.5,44.9 L49.3,44.2 L51.2,43.4 L53.0,42.7 L54.8,42.0 L56.7,41.3 L58.5,40.6 L60.3,40.0 L62.2,39.3 L64.0,38.7 L65.8,38.2 L67.7,37.6 L69.5,37.1 L71.3,36.6 L73.2,36.2 L75.0,35.7 L76.8,35.3 L78.7,34.9 L80.5,34.6 L82.3,34.3 L84.2,34.0 L86.0,33.8 L87.8,33.6 L89.7,33.4 L91.5,33.2 L93.3,33.1 L95.2,33.1 L97.0,33.0 L98.8,33.0 L100.7,33.0 L102.5,33.1 L104.3,33.2 L106.2,33.3 L108.0,33.4 L109.8,33.6 L111.7,33.9 L113.5,34.1 L115.3,34.4 L117.2,34.7 L119.0,35.1 L120.8,35.4 L122.7,35.9 L124.5,36.3 L126.3,36.8 L128.2,37.3 L130.0,37.8 L131.8,38.3 L133.7,38.9 L135.5,39.5 L137.3,40.2 L139.2,40.8 L141.0,41.5 L142.8,42.2 L144.7,42.9 L146.5,43.6 L148.3,44.4 L150.2,45.2 L152.0,46.0 L153.8,46.8 L155.7,47.6 L157.5,48.5 L159.3,49.3 L161.2,50.2 L163.0,51.1 L164.8,51.9 L166.7,52.8 L168.5,53.7 L170.3,54.6 L172.2,55.5 L174.0,56.5 L175.8,57.4 L177.7,58.3 L179.5,59.2 L181.3,60.1 L183.2,61.0 L185.0,61.9 L186.8,62.8 L188.7,63.7 L190.5,64.6 L192.3,65.5 L194.2,66.4 L196.0,67.2 L197.8,68.1 L199.7,68.9 L201.5,69.7 L203.3,70.5 L205.2,71.3 L207.0,72.1 L208.8,72.8 L210.7,73.6 L212.5,74.3 L214.3,75.0 L216.2,75.6 L218.0,76.3 L219.8,76.9 L221.7,77.5 L223.5,78.0 L225.3,78.6 L227.2,79.1 L229.0,79.5 L230.8,80.0 L232.7,80.4 L234.5,80.8 L236.3,81.2 L238.2,81.5 L240.0,81.8\" class=\"su\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M20.0,36.0 L21.8,35.1 L23.7,34.2 L25.5,33.3 L27.3,32.3 L29.2,31.4 L31.0,30.5 L32.8,29.7 L34.7,28.8 L36.5,27.9 L38.3,27.0 L40.2,26.2 L42.0,25.4 L43.8,24.5 L45.7,23.7 L47.5,22.9 L49.3,22.2 L51.2,21.4 L53.0,20.7 L54.8,20.0 L56.7,19.3 L58.5,18.6 L60.3,18.0 L62.2,17.3 L64.0,16.7 L65.8,16.2 L67.7,15.6 L69.5,15.1 L71.3,14.6 L73.2,14.2 L75.0,13.7 L76.8,13.3 L78.7,12.9 L80.5,12.6 L82.3,12.3 L84.2,12.0 L86.0,11.8 L87.8,11.6 L89.7,11.4 L91.5,11.2 L93.3,11.1 L95.2,11.1 L97.0,11.0 L98.8,11.0 L100.7,11.0 L102.5,11.1 L104.3,11.2 L106.2,11.3 L108.0,11.4 L109.8,11.6 L111.7,11.9 L113.5,12.1 L115.3,12.4 L117.2,12.7 L119.0,13.1 L120.8,13.4 L122.7,13.9 L124.5,14.3 L126.3,14.8 L128.2,15.3 L130.0,15.8 L131.8,16.3 L133.7,16.9 L135.5,17.5 L137.3,18.2 L139.2,18.8 L141.0,19.5 L142.8,20.2 L144.7,20.9 L146.5,21.6 L148.3,22.4 L150.2,23.2 L152.0,24.0 L153.8,24.8 L155.7,25.6 L157.5,26.5 L159.3,27.3 L161.2,28.2 L163.0,29.1 L164.8,29.9 L166.7,30.8 L168.5,31.7 L170.3,32.6 L172.2,33.5 L174.0,34.5 L175.8,35.4 L177.7,36.3 L179.5,37.2 L181.3,38.1 L183.2,39.0 L185.0,39.9 L186.8,40.8 L188.7,41.7 L190.5,42.6 L192.3,43.5 L194.2,44.4 L196.0,45.2 L197.8,46.1 L199.7,46.9 L201.5,47.7 L203.3,48.5 L205.2,49.3 L207.0,50.1 L208.8,50.8 L210.7,51.6 L212.5,52.3 L214.3,53.0 L216.2,53.6 L218.0,54.3 L219.8,54.9 L221.7,55.5 L223.5,56.0 L225.3,56.6 L227.2,57.1 L229.0,57.5 L230.8,58.0 L232.7,58.4 L234.5,58.8 L236.3,59.2 L238.2,59.5 L240.0,59.8\" class=\"su\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"245.0\" y=\"20.0\" class=\"tu\" font-size=\"12\" text-anchor=\"end\" dominant-baseline=\"middle\">+C</text></svg>",
@@ -13674,7 +13674,7 @@
   "tem": "<svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"A TEM plane wave: E, H and the direction of travel are mutually perpendicular\"><line x1=\"50.0\" y1=\"92.0\" x2=\"203.0\" y2=\"92.0\" class=\"su\" stroke-width=\"1\"/><path d=\"M50.0,58.0 L52.5,58.7 L55.1,60.9 L57.6,64.5 L60.2,69.2 L62.8,75.0 L65.3,81.5 L67.8,88.4 L70.4,95.6 L73.0,102.5 L75.5,109.0 L78.0,114.8 L80.6,119.5 L83.2,123.1 L85.7,125.3 L88.2,126.0 L90.8,125.3 L93.3,123.1 L95.9,119.5 L98.4,114.8 L101.0,109.0 L103.5,102.5 L106.1,95.6 L108.7,88.4 L111.2,81.5 L113.8,75.0 L116.3,69.2 L118.8,64.5 L121.4,60.9 L124.0,58.7 L126.5,58.0 L129.1,58.7 L131.6,60.9 L134.1,64.5 L136.7,69.2 L139.2,75.0 L141.8,81.5 L144.3,88.4 L146.9,95.6 L149.4,102.5 L152.0,109.0 L154.6,114.8 L157.1,119.5 L159.6,123.1 L162.2,125.3 L164.8,126.0 L167.3,125.3 L169.8,123.1 L172.4,119.5 L174.9,114.8 L177.5,109.0 L180.0,102.5 L182.6,95.6 L185.2,88.4 L187.7,81.5 L190.2,75.0 L192.8,69.2 L195.3,64.5 L197.9,60.9 L200.4,58.7 L203.0,58.0\" class=\"sb\" stroke-width=\"2\" fill=\"none\"/><path d=\"M73.4,75.8 L75.4,76.2 L76.5,77.2 L76.6,78.9 L75.8,81.2 L74.4,83.9 L72.5,87.0 L70.3,90.3 L68.0,93.7 L65.7,97.0 L63.8,100.1 L62.4,102.8 L61.7,105.1 L61.8,106.8 L62.8,107.8 L64.9,108.2 L67.9,107.8 L72.0,106.8 L77.0,105.1 L82.8,102.8 L89.3,100.1 L96.3,97.0 L103.7,93.7 L111.1,90.3 L118.4,87.0 L125.4,83.9 L131.9,81.2 L137.8,78.9 L142.8,77.2 L146.8,76.2 L149.9,75.8 L151.9,76.2 L153.0,77.2 L153.1,78.9 L152.3,81.2 L150.9,83.9 L149.0,87.0 L146.8,90.3 L144.5,93.7 L142.2,97.0 L140.3,100.1 L138.9,102.8 L138.2,105.1 L138.3,106.8 L139.3,107.8 L141.4,108.2 L144.4,107.8 L148.5,106.8 L153.5,105.1 L159.3,102.8 L165.8,100.1 L172.8,97.0 L180.2,93.7 L187.6,90.3 L194.9,87.0 L201.9,83.9 L208.4,81.2 L214.3,78.9 L219.3,77.2 L223.3,76.2 L226.4,75.8\" class=\"sm\" stroke-width=\"2\" fill=\"none\"/><line x1=\"207.2\" y1=\"92.0\" x2=\"227.2\" y2=\"92.0\" class=\"sy\" stroke-width=\"2.2\"/><path d=\"M232.8,92.0 L226.3,94.7 L226.3,89.3 Z\" class=\"fy\"/><text x=\"224.2\" y=\"78.4\" class=\"ty ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">k̂, S</text><text x=\"50.0\" y=\"47.8\" class=\"tb ti\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\">E</text><text x=\"79.0\" y=\"77.1\" class=\"tm ti\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\">H</text></svg>",
   "tir": "<svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"Beyond the critical angle the ray is totally reflected\"><path d=\"M20.0,8.0 L240.0,8.0 L240.0,75.0 L20.0,75.0 Z\" class=\"sg fg\" stroke-width=\"0.5\" fill-opacity=\"0.15\"/><line x1=\"20.0\" y1=\"75.0\" x2=\"240.0\" y2=\"75.0\" class=\"sk\" stroke-width=\"1.8\"/><line x1=\"130.0\" y1=\"8.0\" x2=\"130.0\" y2=\"142.0\" class=\"su\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"230.0\" y=\"20.0\" class=\"tk ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">n₁</text><text x=\"230.0\" y=\"90.0\" class=\"tk ti\" font-size=\"12\" text-anchor=\"end\" dominant-baseline=\"middle\">n₂ &lt; n₁</text><line x1=\"40.0\" y1=\"30.0\" x2=\"124.0\" y2=\"71.5\" class=\"sb\" stroke-width=\"2\"/><path d=\"M129.0,74.0 L122.0,73.6 L124.4,68.7 Z\" class=\"fb\"/><line x1=\"131.0\" y1=\"74.0\" x2=\"215.0\" y2=\"32.5\" class=\"sm\" stroke-width=\"2\"/><path d=\"M220.0,30.0 L215.4,35.3 L213.0,30.4 Z\" class=\"fm\"/><line x1=\"130.0\" y1=\"75.0\" x2=\"200.2\" y2=\"73.1\" class=\"sy\" stroke-width=\"1.2\"/><path d=\"M205.0,73.0 L199.5,75.5 L199.4,70.8 Z\" class=\"fy\"/><text x=\"215.0\" y=\"108.0\" class=\"tb\" font-size=\"12\" text-anchor=\"end\" dominant-baseline=\"middle\">θᵢ > θ<tspan baseline-shift=\"sub\" font-size=\"72%\">c</tspan></text></svg>",
   "tline": "<svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"A source driving a load through a transmission line\"><line x1=\"60.0\" y1=\"55.0\" x2=\"200.0\" y2=\"55.0\" class=\"sk\" stroke-width=\"2\"/><line x1=\"60.0\" y1=\"95.0\" x2=\"200.0\" y2=\"95.0\" class=\"sk\" stroke-width=\"2\"/><circle cx=\"30.0\" cy=\"75.0\" r=\"14.0\" class=\"sk\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"30.0\" y=\"75.0\" class=\"tk\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\">~</text><line x1=\"30.0\" y1=\"61.0\" x2=\"30.0\" y2=\"55.0\" class=\"sk\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"55.0\" x2=\"60.0\" y2=\"55.0\" class=\"sk\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"89.0\" x2=\"30.0\" y2=\"95.0\" class=\"sk\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"95.0\" x2=\"60.0\" y2=\"95.0\" class=\"sk\" stroke-width=\"2\"/><path d=\"M212.0,55.0 L212.0,62.0 L220.0,62.0 L220.0,88.0 L212.0,88.0 L212.0,95.0\" class=\"sk\" stroke-width=\"1.8\" fill=\"none\"/><line x1=\"200.0\" y1=\"55.0\" x2=\"212.0\" y2=\"55.0\" class=\"sk\" stroke-width=\"2\"/><line x1=\"200.0\" y1=\"95.0\" x2=\"212.0\" y2=\"95.0\" class=\"sk\" stroke-width=\"2\"/><text x=\"232.0\" y=\"75.0\" class=\"tk ti\" font-size=\"12\" text-anchor=\"start\" dominant-baseline=\"middle\">Z<tspan baseline-shift=\"sub\" font-size=\"72%\">L</tspan></text><text x=\"130.0\" y=\"75.0\" class=\"tb ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">Z₀, β</text><line x1=\"90.0\" y1=\"40.0\" x2=\"155.2\" y2=\"40.0\" class=\"sb\" stroke-width=\"1.6\"/><path d=\"M160.0,40.0 L154.5,42.3 L154.5,37.7 Z\" class=\"fb\"/><text x=\"125.0\" y=\"30.0\" class=\"tb\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">incident</text><line x1=\"160.0\" y1=\"112.0\" x2=\"94.8\" y2=\"112.0\" class=\"sm\" stroke-width=\"1.6\"/><path d=\"M90.0,112.0 L95.5,109.7 L95.5,114.3 Z\" class=\"fm\"/><text x=\"125.0\" y=\"126.0\" class=\"tm\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">reflected, Γ</text><text x=\"130.0\" y=\"145.0\" class=\"tu\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">z = −ℓ … 0</text></svg>",
-  "toroid": "<svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"A toroid: field inside the windings only\"><circle cx=\"130.0\" cy=\"75.0\" r=\"62.0\" class=\"su\" stroke-width=\"1.4\" fill=\"none\"/><circle cx=\"130.0\" cy=\"75.0\" r=\"34.0\" class=\"su\" stroke-width=\"1.4\" fill=\"none\"/><line x1=\"160.0\" y1=\"75.0\" x2=\"196.0\" y2=\"75.0\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"158.2\" y1=\"64.7\" x2=\"192.0\" y2=\"52.4\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"55.7\" x2=\"180.6\" y2=\"32.6\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"145.0\" y1=\"49.0\" x2=\"163.0\" y2=\"17.8\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"135.2\" y1=\"45.5\" x2=\"141.5\" y2=\"10.0\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"124.8\" y1=\"45.5\" x2=\"118.5\" y2=\"10.0\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"115.0\" y1=\"49.0\" x2=\"97.0\" y2=\"17.8\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"107.0\" y1=\"55.7\" x2=\"79.4\" y2=\"32.6\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"101.8\" y1=\"64.7\" x2=\"68.0\" y2=\"52.4\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"100.0\" y1=\"75.0\" x2=\"64.0\" y2=\"75.0\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"101.8\" y1=\"85.3\" x2=\"68.0\" y2=\"97.6\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"107.0\" y1=\"94.3\" x2=\"79.4\" y2=\"117.4\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"115.0\" y1=\"101.0\" x2=\"97.0\" y2=\"132.2\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"124.8\" y1=\"104.5\" x2=\"118.5\" y2=\"140.0\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"135.2\" y1=\"104.5\" x2=\"141.5\" y2=\"140.0\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"145.0\" y1=\"101.0\" x2=\"163.0\" y2=\"132.2\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"94.3\" x2=\"180.6\" y2=\"117.4\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"158.2\" y1=\"85.3\" x2=\"192.0\" y2=\"97.6\" class=\"sb\" stroke-width=\"1.4\"/><path d=\"M175.1,58.6 L173.8,55.5 L172.4,52.4 L170.7,49.5 L168.8,46.7 L166.7,44.1 L164.4,41.6 L162.0,39.2 L159.4,37.1 L156.7,35.1 L153.8,33.3 L150.8,31.8 L147.7,30.4 L144.6,29.3 L141.3,28.4 L138.0,27.7 L134.7,27.2 L131.3,27.0 L127.9,27.0 L124.6,27.3 L121.2,27.8 L117.9,28.5 L114.7,29.5 L111.6,30.7 L108.5,32.1 L105.5,33.7 L102.7,35.5 L100.0,37.5 L97.4,39.7 L95.0,42.1 L92.8,44.6 L90.8,47.3 L88.9,50.2 L87.3,53.1 L85.9,56.2 L84.6,59.3 L83.6,62.5 L82.9,65.8 L82.4,69.1 L82.1,72.5 L82.0,75.9 L82.2,79.2 L82.6,82.6 L83.3,85.9 L84.1,89.1 L85.2,92.3 L86.6,95.4 L88.1,98.4 L89.9,101.3 L91.8,104.1 L93.9,106.7 L96.3,109.1 L98.7,111.4 L101.4,113.5 L104.1,115.4 L107.0,117.2 L110.1,118.7 L113.2,120.0 L116.4,121.0 L119.6,121.9 L123.0,122.5 L126.3,122.9 L129.7,123.0 L133.0,122.9 L136.4,122.6 L139.7,122.0 L143.0,121.2 L146.2,120.2 L149.3,118.9 L152.4,117.5 L155.3,115.8 L158.1,113.9 L160.8,111.8 L163.3,109.6 L165.6,107.2 L167.8,104.6 L169.8,101.9 L171.6,99.0\" class=\"sy\" stroke-width=\"2\" fill=\"none\"/><line x1=\"169.8\" y1=\"101.9\" x2=\"169.0\" y2=\"103.1\" class=\"sy\" stroke-width=\"2\"/><path d=\"M171.6,99.0 L170.6,104.9 L166.7,102.4 Z\" class=\"fy\"/><text x=\"130.0\" y=\"75.0\" class=\"tu\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">H = 0</text><text x=\"188.0\" y=\"137.0\" class=\"ty\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">H = NI/(2πr)</text></svg>",
+  "toroid": "<svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"A toroid: field inside the windings only\"><circle cx=\"130.0\" cy=\"75.0\" r=\"62.0\" class=\"su\" stroke-width=\"1.4\" fill=\"none\"/><circle cx=\"130.0\" cy=\"75.0\" r=\"34.0\" class=\"su\" stroke-width=\"1.4\" fill=\"none\"/><line x1=\"160.0\" y1=\"75.0\" x2=\"196.0\" y2=\"75.0\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"158.2\" y1=\"64.7\" x2=\"192.0\" y2=\"52.4\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"55.7\" x2=\"180.6\" y2=\"32.6\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"145.0\" y1=\"49.0\" x2=\"163.0\" y2=\"17.8\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"135.2\" y1=\"45.5\" x2=\"141.5\" y2=\"10.0\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"124.8\" y1=\"45.5\" x2=\"118.5\" y2=\"10.0\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"115.0\" y1=\"49.0\" x2=\"97.0\" y2=\"17.8\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"107.0\" y1=\"55.7\" x2=\"79.4\" y2=\"32.6\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"101.8\" y1=\"64.7\" x2=\"68.0\" y2=\"52.4\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"100.0\" y1=\"75.0\" x2=\"64.0\" y2=\"75.0\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"101.8\" y1=\"85.3\" x2=\"68.0\" y2=\"97.6\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"107.0\" y1=\"94.3\" x2=\"79.4\" y2=\"117.4\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"115.0\" y1=\"101.0\" x2=\"97.0\" y2=\"132.2\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"124.8\" y1=\"104.5\" x2=\"118.5\" y2=\"140.0\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"135.2\" y1=\"104.5\" x2=\"141.5\" y2=\"140.0\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"145.0\" y1=\"101.0\" x2=\"163.0\" y2=\"132.2\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"94.3\" x2=\"180.6\" y2=\"117.4\" class=\"sb\" stroke-width=\"1.4\"/><line x1=\"158.2\" y1=\"85.3\" x2=\"192.0\" y2=\"97.6\" class=\"sb\" stroke-width=\"1.4\"/><path d=\"M175.1,58.6 L173.8,55.5 L172.4,52.4 L170.7,49.5 L168.8,46.7 L166.7,44.1 L164.4,41.6 L162.0,39.2 L159.4,37.1 L156.7,35.1 L153.8,33.3 L150.8,31.8 L147.7,30.4 L144.6,29.3 L141.3,28.4 L138.0,27.7 L134.7,27.2 L131.3,27.0 L127.9,27.0 L124.6,27.3 L121.2,27.8 L117.9,28.5 L114.7,29.5 L111.6,30.7 L108.5,32.1 L105.5,33.7 L102.7,35.5 L100.0,37.5 L97.4,39.7 L95.0,42.1 L92.8,44.6 L90.8,47.3 L88.9,50.2 L87.3,53.1 L85.9,56.2 L84.6,59.3 L83.6,62.5 L82.9,65.8 L82.4,69.1 L82.1,72.5 L82.0,75.9 L82.2,79.2 L82.6,82.6 L83.3,85.9 L84.1,89.1 L85.2,92.3 L86.6,95.4 L88.1,98.4 L89.9,101.3 L91.8,104.1 L93.9,106.7 L96.3,109.1 L98.7,111.4 L101.4,113.5 L104.1,115.4 L107.0,117.2 L110.1,118.7 L113.2,120.0 L116.4,121.0 L119.6,121.9 L123.0,122.5 L126.3,122.9 L129.7,123.0 L133.0,122.9 L136.4,122.6 L139.7,122.0 L143.0,121.2 L146.2,120.2 L149.3,118.9 L152.4,117.5 L155.3,115.8 L158.1,113.9 L160.8,111.8 L163.3,109.6 L165.6,107.2 L167.8,104.6 L169.8,101.9 L171.6,99.0\" class=\"sy\" stroke-width=\"2\" fill=\"none\"/><line x1=\"169.8\" y1=\"101.9\" x2=\"169.0\" y2=\"103.1\" class=\"sy\" stroke-width=\"2\"/><path d=\"M171.6,99.0 L170.6,104.9 L166.7,102.4 Z\" class=\"fy\"/><text x=\"130.0\" y=\"75.0\" class=\"tu\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">H = 0</text><text x=\"188.0\" y=\"137.0\" class=\"ty\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">H = NI/(2πρ)</text></svg>",
   "travel": "<svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"A wave at two instants, moving toward +z\"><line x1=\"10.0\" y1=\"80.0\" x2=\"250.0\" y2=\"80.0\" class=\"su\" stroke-width=\"1\"/><path d=\"M10.0,92.4 L12.0,87.5 L14.0,82.5 L16.0,77.5 L18.0,72.5 L20.0,67.6 L22.0,63.0 L24.0,58.6 L26.0,54.5 L28.0,50.8 L30.0,47.6 L32.0,44.9 L34.0,42.8 L36.0,41.3 L38.0,40.3 L40.0,40.0 L42.0,40.3 L44.0,41.3 L46.0,42.8 L48.0,44.9 L50.0,47.6 L52.0,50.8 L54.0,54.5 L56.0,58.6 L58.0,63.0 L60.0,67.6 L62.0,72.5 L64.0,77.5 L66.0,82.5 L68.0,87.5 L70.0,92.4 L72.0,97.0 L74.0,101.4 L76.0,105.5 L78.0,109.2 L80.0,112.4 L82.0,115.1 L84.0,117.2 L86.0,118.7 L88.0,119.7 L90.0,120.0 L92.0,119.7 L94.0,118.7 L96.0,117.2 L98.0,115.1 L100.0,112.4 L102.0,109.2 L104.0,105.5 L106.0,101.4 L108.0,97.0 L110.0,92.4 L112.0,87.5 L114.0,82.5 L116.0,77.5 L118.0,72.5 L120.0,67.6 L122.0,63.0 L124.0,58.6 L126.0,54.5 L128.0,50.8 L130.0,47.6 L132.0,44.9 L134.0,42.8 L136.0,41.3 L138.0,40.3 L140.0,40.0 L142.0,40.3 L144.0,41.3 L146.0,42.8 L148.0,44.9 L150.0,47.6 L152.0,50.8 L154.0,54.5 L156.0,58.6 L158.0,63.0 L160.0,67.6 L162.0,72.5 L164.0,77.5 L166.0,82.5 L168.0,87.5 L170.0,92.4 L172.0,97.0 L174.0,101.4 L176.0,105.5 L178.0,109.2 L180.0,112.4 L182.0,115.1 L184.0,117.2 L186.0,118.7 L188.0,119.7 L190.0,120.0 L192.0,119.7 L194.0,118.7 L196.0,117.2 L198.0,115.1 L200.0,112.4 L202.0,109.2 L204.0,105.5 L206.0,101.4 L208.0,97.0 L210.0,92.4 L212.0,87.5 L214.0,82.5 L216.0,77.5 L218.0,72.5 L220.0,67.6 L222.0,63.0 L224.0,58.6 L226.0,54.5 L228.0,50.8 L230.0,47.6 L232.0,44.9 L234.0,42.8 L236.0,41.3 L238.0,40.3 L240.0,40.0 L242.0,40.3 L244.0,41.3 L246.0,42.8 L248.0,44.9 L250.0,47.6\" class=\"su\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M10.0,112.4 L12.0,115.1 L14.0,117.2 L16.0,118.7 L18.0,119.7 L20.0,120.0 L22.0,119.7 L24.0,118.7 L26.0,117.2 L28.0,115.1 L30.0,112.4 L32.0,109.2 L34.0,105.5 L36.0,101.4 L38.0,97.0 L40.0,92.4 L42.0,87.5 L44.0,82.5 L46.0,77.5 L48.0,72.5 L50.0,67.6 L52.0,63.0 L54.0,58.6 L56.0,54.5 L58.0,50.8 L60.0,47.6 L62.0,44.9 L64.0,42.8 L66.0,41.3 L68.0,40.3 L70.0,40.0 L72.0,40.3 L74.0,41.3 L76.0,42.8 L78.0,44.9 L80.0,47.6 L82.0,50.8 L84.0,54.5 L86.0,58.6 L88.0,63.0 L90.0,67.6 L92.0,72.5 L94.0,77.5 L96.0,82.5 L98.0,87.5 L100.0,92.4 L102.0,97.0 L104.0,101.4 L106.0,105.5 L108.0,109.2 L110.0,112.4 L112.0,115.1 L114.0,117.2 L116.0,118.7 L118.0,119.7 L120.0,120.0 L122.0,119.7 L124.0,118.7 L126.0,117.2 L128.0,115.1 L130.0,112.4 L132.0,109.2 L134.0,105.5 L136.0,101.4 L138.0,97.0 L140.0,92.4 L142.0,87.5 L144.0,82.5 L146.0,77.5 L148.0,72.5 L150.0,67.6 L152.0,63.0 L154.0,58.6 L156.0,54.5 L158.0,50.8 L160.0,47.6 L162.0,44.9 L164.0,42.8 L166.0,41.3 L168.0,40.3 L170.0,40.0 L172.0,40.3 L174.0,41.3 L176.0,42.8 L178.0,44.9 L180.0,47.6 L182.0,50.8 L184.0,54.5 L186.0,58.6 L188.0,63.0 L190.0,67.6 L192.0,72.5 L194.0,77.5 L196.0,82.5 L198.0,87.5 L200.0,92.4 L202.0,97.0 L204.0,101.4 L206.0,105.5 L208.0,109.2 L210.0,112.4 L212.0,115.1 L214.0,117.2 L216.0,118.7 L218.0,119.7 L220.0,120.0 L222.0,119.7 L224.0,118.7 L226.0,117.2 L228.0,115.1 L230.0,112.4 L232.0,109.2 L234.0,105.5 L236.0,101.4 L238.0,97.0 L240.0,92.4 L242.0,87.5 L244.0,82.5 L246.0,77.5 L248.0,72.5 L250.0,67.6\" class=\"sy\" stroke-width=\"2.4\" fill=\"none\"/><line x1=\"40.0\" y1=\"32.0\" x2=\"65.2\" y2=\"32.0\" class=\"sm\" stroke-width=\"1.8\"/><path d=\"M70.0,32.0 L64.5,34.3 L64.5,29.7 Z\" class=\"fm\"/><text x=\"55.0\" y=\"20.0\" class=\"tm ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">u<tspan baseline-shift=\"sub\" font-size=\"72%\">p</tspan>Δt</text><text x=\"160.0\" y=\"142.0\" class=\"tu\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">t = 0 (grey) and t = Δt</text></svg>",
   "triangle": "<svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"General triangle with sides a, b, c opposite angles A, B, C\"><path d=\"M30.0,125.0 L230.0,125.0 L90.0,30.0 Z\" class=\"sk\" stroke-width=\"1.8\" fill=\"none\"/><text x=\"22.0\" y=\"131.0\" class=\"tk ti\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\">A</text><text x=\"238.0\" y=\"131.0\" class=\"tk ti\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\">B</text><text x=\"90.0\" y=\"18.0\" class=\"tk ti\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\">C</text><text x=\"170.0\" y=\"72.0\" class=\"tm ti\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\">a</text><text x=\"48.0\" y=\"74.0\" class=\"tb ti\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\">b</text><text x=\"130.0\" y=\"138.0\" class=\"tg ti\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"middle\">c</text><line x1=\"230.0\" y1=\"125.0\" x2=\"90.0\" y2=\"30.0\" class=\"sm\" stroke-width=\"2.5\"/><line x1=\"30.0\" y1=\"125.0\" x2=\"90.0\" y2=\"30.0\" class=\"sb\" stroke-width=\"2.5\"/><line x1=\"30.0\" y1=\"125.0\" x2=\"230.0\" y2=\"125.0\" class=\"sg\" stroke-width=\"2.5\"/></svg>",
   "unitcircle": "<svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"Unit circle with the point (cos θ, sin θ)\"><line x1=\"23.0\" y1=\"75.0\" x2=\"167.0\" y2=\"75.0\" class=\"su\" stroke-width=\"1\"/><line x1=\"95.0\" y1=\"7.0\" x2=\"95.0\" y2=\"143.0\" class=\"su\" stroke-width=\"1\"/><circle cx=\"95.0\" cy=\"75.0\" r=\"58.0\" class=\"su\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"95.0\" y1=\"75.0\" x2=\"139.4\" y2=\"37.7\" class=\"sk\" stroke-width=\"1.8\"/><line x1=\"95.0\" y1=\"75.0\" x2=\"139.4\" y2=\"75.0\" class=\"sb\" stroke-width=\"3.5\"/><line x1=\"139.4\" y1=\"75.0\" x2=\"139.4\" y2=\"37.7\" class=\"sm\" stroke-width=\"3.5\"/><circle cx=\"139.4\" cy=\"37.7\" r=\"3.5\" class=\"fk\"/><path d=\"M111.0,75.0 L111.0,73.9 L110.8,72.8 L110.7,71.7 L110.4,70.6 L110.0,69.5 L109.6,68.5 L109.1,67.5 L108.6,66.5 L107.9,65.6 L107.3,64.7\" class=\"sy\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"119.4\" y=\"66.1\" class=\"ty ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">θ</text><text x=\"112.9\" y=\"52.1\" class=\"tk ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">1</text><text x=\"117.2\" y=\"86.0\" class=\"tb ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">cos θ</text><text x=\"145.4\" y=\"56.4\" class=\"tm ti\" font-size=\"12\" text-anchor=\"start\" dominant-baseline=\"middle\">sin θ</text><text x=\"147.4\" y=\"27.7\" class=\"tk ti\" font-size=\"12\" text-anchor=\"start\" dominant-baseline=\"middle\">(cos θ, sin θ)</text></svg>",
@@ -13682,12 +13682,12 @@
   "wavelength": "<svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"A sine wave with one wavelength marked\"><line x1=\"10.0\" y1=\"80.0\" x2=\"250.0\" y2=\"80.0\" class=\"su\" stroke-width=\"1\"/><path d=\"M10.0,93.9 L12.0,88.4 L14.0,82.8 L16.0,77.2 L18.0,71.6 L20.0,66.1 L22.0,60.8 L24.0,55.9 L26.0,51.3 L28.0,47.2 L30.0,43.6 L32.0,40.6 L34.0,38.2 L36.0,36.4 L38.0,35.4 L40.0,35.0 L42.0,35.4 L44.0,36.4 L46.0,38.2 L48.0,40.6 L50.0,43.6 L52.0,47.2 L54.0,51.3 L56.0,55.9 L58.0,60.8 L60.0,66.1 L62.0,71.6 L64.0,77.2 L66.0,82.8 L68.0,88.4 L70.0,93.9 L72.0,99.2 L74.0,104.1 L76.0,108.7 L78.0,112.8 L80.0,116.4 L82.0,119.4 L84.0,121.8 L86.0,123.6 L88.0,124.6 L90.0,125.0 L92.0,124.6 L94.0,123.6 L96.0,121.8 L98.0,119.4 L100.0,116.4 L102.0,112.8 L104.0,108.7 L106.0,104.1 L108.0,99.2 L110.0,93.9 L112.0,88.4 L114.0,82.8 L116.0,77.2 L118.0,71.6 L120.0,66.1 L122.0,60.8 L124.0,55.9 L126.0,51.3 L128.0,47.2 L130.0,43.6 L132.0,40.6 L134.0,38.2 L136.0,36.4 L138.0,35.4 L140.0,35.0 L142.0,35.4 L144.0,36.4 L146.0,38.2 L148.0,40.6 L150.0,43.6 L152.0,47.2 L154.0,51.3 L156.0,55.9 L158.0,60.8 L160.0,66.1 L162.0,71.6 L164.0,77.2 L166.0,82.8 L168.0,88.4 L170.0,93.9 L172.0,99.2 L174.0,104.1 L176.0,108.7 L178.0,112.8 L180.0,116.4 L182.0,119.4 L184.0,121.8 L186.0,123.6 L188.0,124.6 L190.0,125.0 L192.0,124.6 L194.0,123.6 L196.0,121.8 L198.0,119.4 L200.0,116.4 L202.0,112.8 L204.0,108.7 L206.0,104.1 L208.0,99.2 L210.0,93.9 L212.0,88.4 L214.0,82.8 L216.0,77.2 L218.0,71.6 L220.0,66.1 L222.0,60.8 L224.0,55.9 L226.0,51.3 L228.0,47.2 L230.0,43.6 L232.0,40.6 L234.0,38.2 L236.0,36.4 L238.0,35.4 L240.0,35.0 L242.0,35.4 L244.0,36.4 L246.0,38.2 L248.0,40.6 L250.0,43.6\" class=\"sy\" stroke-width=\"2.4\" fill=\"none\"/><line x1=\"40.0\" y1=\"29.0\" x2=\"40.0\" y2=\"19.0\" class=\"sb\" stroke-width=\"1.2\"/><line x1=\"140.0\" y1=\"29.0\" x2=\"140.0\" y2=\"19.0\" class=\"sb\" stroke-width=\"1.2\"/><line x1=\"90.0\" y1=\"24.0\" x2=\"135.2\" y2=\"24.0\" class=\"sb\" stroke-width=\"1.4\"/><path d=\"M140.0,24.0 L134.5,26.3 L134.5,21.7 Z\" class=\"fb\"/><line x1=\"90.0\" y1=\"24.0\" x2=\"44.8\" y2=\"24.0\" class=\"sb\" stroke-width=\"1.4\"/><path d=\"M40.0,24.0 L45.5,21.7 L45.5,26.3 Z\" class=\"fb\"/><text x=\"90.0\" y=\"41.0\" class=\"tb ti\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"middle\">λ</text><text x=\"245.0\" y=\"94.0\" class=\"tu ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">z</text></svg>",
   "zin": "<svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"Input impedance seen at the start of a line\"><line x1=\"70.0\" y1=\"55.0\" x2=\"200.0\" y2=\"55.0\" class=\"sk\" stroke-width=\"2\"/><line x1=\"70.0\" y1=\"95.0\" x2=\"200.0\" y2=\"95.0\" class=\"sk\" stroke-width=\"2\"/><path d=\"M212.0,55.0 L212.0,62.0 L220.0,62.0 L220.0,88.0 L212.0,88.0 L212.0,95.0\" class=\"sk\" stroke-width=\"1.8\" fill=\"none\"/><line x1=\"200.0\" y1=\"55.0\" x2=\"212.0\" y2=\"55.0\" class=\"sk\" stroke-width=\"2\"/><line x1=\"200.0\" y1=\"95.0\" x2=\"212.0\" y2=\"95.0\" class=\"sk\" stroke-width=\"2\"/><text x=\"232.0\" y=\"75.0\" class=\"tk ti\" font-size=\"12\" text-anchor=\"start\" dominant-baseline=\"middle\">Z<tspan baseline-shift=\"sub\" font-size=\"72%\">L</tspan></text><line x1=\"55.0\" y1=\"75.0\" x2=\"67.2\" y2=\"75.0\" class=\"sb\" stroke-width=\"1.8\"/><path d=\"M72.0,75.0 L66.5,77.3 L66.5,72.7 Z\" class=\"fb\"/><text x=\"30.0\" y=\"75.0\" class=\"tb ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">Z<tspan baseline-shift=\"sub\" font-size=\"72%\">in</tspan></text><text x=\"135.0\" y=\"75.0\" class=\"tk ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">Z₀</text><line x1=\"135.0\" y1=\"115.0\" x2=\"74.8\" y2=\"115.0\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M70.0,115.0 L75.5,112.7 L75.5,117.3 Z\" class=\"fu\"/><line x1=\"135.0\" y1=\"115.0\" x2=\"195.2\" y2=\"115.0\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M200.0,115.0 L194.5,117.3 L194.5,112.7 Z\" class=\"fu\"/><text x=\"135.0\" y=\"128.0\" class=\"tu ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">ℓ</text></svg>",
   "prob-calculus-11": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><line x1=\"130.0\" y1=\"15.0\" x2=\"130.0\" y2=\"135.0\" class=\"sb\" stroke-width=\"3\"/><text x=\"140.0\" y=\"20.0\" class=\"tb\" font-size=\"12\" text-anchor=\"start\" dominant-baseline=\"middle\">z = L</text><text x=\"140.0\" y=\"130.0\" class=\"tb\" font-size=\"12\" text-anchor=\"start\" dominant-baseline=\"middle\">z = −L</text><text x=\"120.0\" y=\"110.0\" class=\"tb ti\" font-size=\"13\" text-anchor=\"end\" dominant-baseline=\"middle\">ρ<tspan baseline-shift=\"sub\" font-size=\"72%\">ℓ</tspan></text><circle cx=\"220.0\" cy=\"75.0\" r=\"3.5\" class=\"fk\"/><line x1=\"130.0\" y1=\"75.0\" x2=\"220.0\" y2=\"75.0\" class=\"su\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"175.0\" y=\"84.0\" class=\"tk ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">a</text><text x=\"226.0\" y=\"75.0\" class=\"tk ti\" font-size=\"13\" text-anchor=\"start\" dominant-baseline=\"middle\">P</text><text x=\"122.0\" y=\"75.0\" class=\"tu\" font-size=\"10\" text-anchor=\"end\" dominant-baseline=\"middle\">z = 0</text><line x1=\"130.0\" y1=\"34.0\" x2=\"130.0\" y2=\"46.0\" class=\"sy\" stroke-width=\"6\"/><line x1=\"130.0\" y1=\"40.0\" x2=\"220.0\" y2=\"75.0\" class=\"su\" stroke-width=\"1\" stroke-dasharray=\"2 3\"/><text x=\"122.0\" y=\"40.0\" class=\"ty\" font-size=\"11\" text-anchor=\"end\" dominant-baseline=\"middle\">dz at z</text><text x=\"180.0\" y=\"48.0\" class=\"tu ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">R</text></svg>",
-  "prob-calculus-13": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><circle cx=\"110.0\" cy=\"75.0\" r=\"60.0\" class=\"sb fb\" stroke-width=\"1.6\" fill-opacity=\"0.12\"/><circle cx=\"110.0\" cy=\"75.0\" r=\"34.0\" class=\"sm\" stroke-width=\"1.2\" fill=\"none\"/><circle cx=\"110.0\" cy=\"75.0\" r=\"40.0\" class=\"sm\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"110.0\" y1=\"75.0\" x2=\"156.0\" y2=\"113.5\" class=\"sk\" stroke-width=\"1.2\"/><text x=\"162.0\" y=\"127.0\" class=\"tk\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">a = 10 cm</text><text x=\"88.0\" y=\"31.0\" class=\"tm ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">dr</text><text x=\"240.0\" y=\"50.0\" class=\"tb\" font-size=\"12\" text-anchor=\"end\" dominant-baseline=\"middle\">ρ<tspan baseline-shift=\"sub\" font-size=\"72%\">s</tspan> = r C/m²</text><text x=\"240.0\" y=\"72.0\" class=\"tm\" font-size=\"12\" text-anchor=\"end\" dominant-baseline=\"middle\">dA = 2πr dr</text><text x=\"240.0\" y=\"94.0\" class=\"tk\" font-size=\"12\" text-anchor=\"end\" dominant-baseline=\"middle\">Q = ?</text></svg>",
+  "prob-calculus-13": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><circle cx=\"110.0\" cy=\"75.0\" r=\"60.0\" class=\"sb fb\" stroke-width=\"1.6\" fill-opacity=\"0.12\"/><circle cx=\"110.0\" cy=\"75.0\" r=\"34.0\" class=\"sm\" stroke-width=\"1.2\" fill=\"none\"/><circle cx=\"110.0\" cy=\"75.0\" r=\"40.0\" class=\"sm\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"110.0\" y1=\"75.0\" x2=\"156.0\" y2=\"113.5\" class=\"sk\" stroke-width=\"1.2\"/><text x=\"162.0\" y=\"127.0\" class=\"tk\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">a = 10 cm</text><text x=\"88.0\" y=\"31.0\" class=\"tm ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">dr</text><text x=\"240.0\" y=\"50.0\" class=\"tb\" font-size=\"12\" text-anchor=\"end\" dominant-baseline=\"middle\">ρ<tspan baseline-shift=\"sub\" font-size=\"72%\">s</tspan> = ρ C/m²</text><text x=\"240.0\" y=\"72.0\" class=\"tm\" font-size=\"12\" text-anchor=\"end\" dominant-baseline=\"middle\">dA = 2πρ dρ</text><text x=\"240.0\" y=\"94.0\" class=\"tk\" font-size=\"12\" text-anchor=\"end\" dominant-baseline=\"middle\">Q = ?</text></svg>",
   "prob-calculus-14": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><line x1=\"50.0\" y1=\"35.0\" x2=\"210.0\" y2=\"35.0\" class=\"sm\" stroke-width=\"4\"/><line x1=\"50.0\" y1=\"115.0\" x2=\"210.0\" y2=\"115.0\" class=\"sb\" stroke-width=\"4\"/><path d=\"M50.0,38.0 L210.0,38.0 L210.0,112.0 L50.0,112.0 Z\" class=\"sg fg\" stroke-width=\"0.5\" fill-opacity=\"0.12\"/><line x1=\"38.0\" y1=\"75.0\" x2=\"38.0\" y2=\"39.0\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M38.0,35.0 L39.9,39.6 L36.1,39.6 Z\" class=\"fu\"/><line x1=\"38.0\" y1=\"75.0\" x2=\"38.0\" y2=\"111.0\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M38.0,115.0 L36.1,110.4 L39.9,110.4 Z\" class=\"fu\"/><text x=\"32.0\" y=\"75.0\" class=\"tu\" font-size=\"12\" text-anchor=\"end\" dominant-baseline=\"middle\">gap d</text><text x=\"130.0\" y=\"22.0\" class=\"tk\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">area A</text><text x=\"130.0\" y=\"75.0\" class=\"tg\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">ε</text><text x=\"130.0\" y=\"135.0\" class=\"tu\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">C = εA/d: d grows 1%</text></svg>",
   "prob-conductors-01": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><ellipse cx=\"40.0\" cy=\"75.0\" rx=\"10.0\" ry=\"22.0\" class=\"sk\" stroke-width=\"1.6\" fill=\"none\"/><line x1=\"40.0\" y1=\"53.0\" x2=\"210.0\" y2=\"53.0\" class=\"sk\" stroke-width=\"1.6\"/><line x1=\"40.0\" y1=\"97.0\" x2=\"210.0\" y2=\"97.0\" class=\"sk\" stroke-width=\"1.6\"/><path d=\"M210,53 A10,22 0 0 1 210,97\" class=\"sk\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M40.0,53.0 L210.0,53.0 L210.0,97.0 L40.0,97.0 Z\" class=\"su fu\" stroke-width=\"0.1\" fill-opacity=\"0.12\"/><line x1=\"125.0\" y1=\"118.0\" x2=\"44.0\" y2=\"118.0\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M40.0,118.0 L44.6,116.1 L44.6,119.9 Z\" class=\"fu\"/><line x1=\"125.0\" y1=\"118.0\" x2=\"206.0\" y2=\"118.0\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M210.0,118.0 L205.4,119.9 L205.4,116.1 Z\" class=\"fu\"/><text x=\"125.0\" y=\"130.0\" class=\"tu\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">ℓ = 100 m</text><line x1=\"24.0\" y1=\"53.0\" x2=\"24.0\" y2=\"97.0\" class=\"sk\" stroke-width=\"1\"/><text x=\"18.0\" y=\"75.0\" class=\"tk\" font-size=\"11\" text-anchor=\"end\" dominant-baseline=\"middle\">1 mm</text><text x=\"130.0\" y=\"30.0\" class=\"tk\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">copper, σ = 5.8×10⁷ S/m   R = ?</text></svg>",
   "prob-conductors-02": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><ellipse cx=\"40.0\" cy=\"75.0\" rx=\"10.0\" ry=\"22.0\" class=\"sk\" stroke-width=\"1.6\" fill=\"none\"/><line x1=\"40.0\" y1=\"53.0\" x2=\"210.0\" y2=\"53.0\" class=\"sk\" stroke-width=\"1.6\"/><line x1=\"40.0\" y1=\"97.0\" x2=\"210.0\" y2=\"97.0\" class=\"sk\" stroke-width=\"1.6\"/><path d=\"M210,53 A10,22 0 0 1 210,97\" class=\"sk\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M40.0,53.0 L210.0,53.0 L210.0,97.0 L40.0,97.0 Z\" class=\"su fu\" stroke-width=\"0.1\" fill-opacity=\"0.12\"/><line x1=\"125.0\" y1=\"118.0\" x2=\"44.0\" y2=\"118.0\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M40.0,118.0 L44.6,116.1 L44.6,119.9 Z\" class=\"fu\"/><line x1=\"125.0\" y1=\"118.0\" x2=\"206.0\" y2=\"118.0\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M210.0,118.0 L205.4,119.9 L205.4,116.1 Z\" class=\"fu\"/><text x=\"125.0\" y=\"130.0\" class=\"tu\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">1 km: voltage drop = ?</text><line x1=\"24.0\" y1=\"53.0\" x2=\"24.0\" y2=\"97.0\" class=\"sk\" stroke-width=\"1\"/><text x=\"18.0\" y=\"75.0\" class=\"tk\" font-size=\"11\" text-anchor=\"end\" dominant-baseline=\"middle\">2 mm</text><line x1=\"90.0\" y1=\"75.0\" x2=\"154.4\" y2=\"75.0\" class=\"sy\" stroke-width=\"2.2\"/><path d=\"M160.0,75.0 L153.6,77.7 L153.6,72.3 Z\" class=\"fy\"/><text x=\"125.0\" y=\"64.0\" class=\"ty\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">I = 2 A</text><text x=\"130.0\" y=\"30.0\" class=\"tk\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">aluminium, σ = 3.5×10⁷ S/m   J, E = ?</text></svg>",
   "prob-conductors-03": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><ellipse cx=\"40.0\" cy=\"75.0\" rx=\"10.0\" ry=\"22.0\" class=\"sk\" stroke-width=\"1.6\" fill=\"none\"/><line x1=\"40.0\" y1=\"53.0\" x2=\"210.0\" y2=\"53.0\" class=\"sk\" stroke-width=\"1.6\"/><line x1=\"40.0\" y1=\"97.0\" x2=\"210.0\" y2=\"97.0\" class=\"sk\" stroke-width=\"1.6\"/><path d=\"M210,53 A10,22 0 0 1 210,97\" class=\"sk\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M40.0,53.0 L210.0,53.0 L210.0,97.0 L40.0,97.0 Z\" class=\"su fu\" stroke-width=\"0.1\" fill-opacity=\"0.12\"/><line x1=\"24.0\" y1=\"53.0\" x2=\"24.0\" y2=\"97.0\" class=\"sk\" stroke-width=\"1\"/><text x=\"18.0\" y=\"75.0\" class=\"tk\" font-size=\"11\" text-anchor=\"end\" dominant-baseline=\"middle\"></text><line x1=\"90.0\" y1=\"75.0\" x2=\"154.4\" y2=\"75.0\" class=\"sy\" stroke-width=\"2.2\"/><path d=\"M160.0,75.0 L153.6,77.7 L153.6,72.3 Z\" class=\"fy\"/><text x=\"125.0\" y=\"64.0\" class=\"ty\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">I = 1 A</text><text x=\"130.0\" y=\"30.0\" class=\"tk\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">copper, A = 1 mm²   drift speed = ?</text></svg>",
-  "prob-conductors-04": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><circle cx=\"70.0\" cy=\"75.0\" r=\"48.0\" class=\"sk\" stroke-width=\"1.6\" fill=\"none\"/><circle cx=\"70.0\" cy=\"75.0\" r=\"4.0\" class=\"sy fy\" stroke-width=\"1\" fill-opacity=\"0.06\"/><circle cx=\"70.0\" cy=\"75.0\" r=\"10.0\" class=\"sy fy\" stroke-width=\"1\" fill-opacity=\"0.06\"/><circle cx=\"70.0\" cy=\"75.0\" r=\"16.0\" class=\"sy fy\" stroke-width=\"1\" fill-opacity=\"0.06\"/><circle cx=\"70.0\" cy=\"75.0\" r=\"22.0\" class=\"sy fy\" stroke-width=\"1\" fill-opacity=\"0.06\"/><circle cx=\"70.0\" cy=\"75.0\" r=\"28.0\" class=\"sy fy\" stroke-width=\"1\" fill-opacity=\"0.06\"/><circle cx=\"70.0\" cy=\"75.0\" r=\"34.0\" class=\"sy fy\" stroke-width=\"1\" fill-opacity=\"0.06\"/><circle cx=\"70.0\" cy=\"75.0\" r=\"40.0\" class=\"sy fy\" stroke-width=\"1\" fill-opacity=\"0.06\"/><circle cx=\"70.0\" cy=\"75.0\" r=\"46.0\" class=\"sy fy\" stroke-width=\"1\" fill-opacity=\"0.06\"/><line x1=\"70.0\" y1=\"75.0\" x2=\"118.0\" y2=\"75.0\" class=\"sk\" stroke-width=\"1.2\"/><text x=\"70.0\" y=\"137.0\" class=\"tk\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">a = 1 mm</text><line x1=\"140.0\" y1=\"120.0\" x2=\"240.0\" y2=\"120.0\" class=\"su\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"120.0\" x2=\"140.0\" y2=\"20.0\" class=\"su\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"30.0\" x2=\"230.0\" y2=\"120.0\" class=\"sy\" stroke-width=\"2.2\"/><text x=\"146.0\" y=\"26.0\" class=\"ty ti\" font-size=\"12\" text-anchor=\"start\" dominant-baseline=\"middle\">J<tspan baseline-shift=\"sub\" font-size=\"72%\">0</tspan></text><text x=\"232.0\" y=\"132.0\" class=\"tu\" font-size=\"11\" text-anchor=\"end\" dominant-baseline=\"middle\">r = a</text><text x=\"190.0\" y=\"60.0\" class=\"ty\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">J(r)</text></svg>",
+  "prob-conductors-04": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><circle cx=\"70.0\" cy=\"75.0\" r=\"48.0\" class=\"sk\" stroke-width=\"1.6\" fill=\"none\"/><circle cx=\"70.0\" cy=\"75.0\" r=\"4.0\" class=\"sy fy\" stroke-width=\"1\" fill-opacity=\"0.06\"/><circle cx=\"70.0\" cy=\"75.0\" r=\"10.0\" class=\"sy fy\" stroke-width=\"1\" fill-opacity=\"0.06\"/><circle cx=\"70.0\" cy=\"75.0\" r=\"16.0\" class=\"sy fy\" stroke-width=\"1\" fill-opacity=\"0.06\"/><circle cx=\"70.0\" cy=\"75.0\" r=\"22.0\" class=\"sy fy\" stroke-width=\"1\" fill-opacity=\"0.06\"/><circle cx=\"70.0\" cy=\"75.0\" r=\"28.0\" class=\"sy fy\" stroke-width=\"1\" fill-opacity=\"0.06\"/><circle cx=\"70.0\" cy=\"75.0\" r=\"34.0\" class=\"sy fy\" stroke-width=\"1\" fill-opacity=\"0.06\"/><circle cx=\"70.0\" cy=\"75.0\" r=\"40.0\" class=\"sy fy\" stroke-width=\"1\" fill-opacity=\"0.06\"/><circle cx=\"70.0\" cy=\"75.0\" r=\"46.0\" class=\"sy fy\" stroke-width=\"1\" fill-opacity=\"0.06\"/><line x1=\"70.0\" y1=\"75.0\" x2=\"118.0\" y2=\"75.0\" class=\"sk\" stroke-width=\"1.2\"/><text x=\"70.0\" y=\"137.0\" class=\"tk\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">a = 1 mm</text><line x1=\"140.0\" y1=\"120.0\" x2=\"240.0\" y2=\"120.0\" class=\"su\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"120.0\" x2=\"140.0\" y2=\"20.0\" class=\"su\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"30.0\" x2=\"230.0\" y2=\"120.0\" class=\"sy\" stroke-width=\"2.2\"/><text x=\"146.0\" y=\"26.0\" class=\"ty ti\" font-size=\"12\" text-anchor=\"start\" dominant-baseline=\"middle\">J<tspan baseline-shift=\"sub\" font-size=\"72%\">0</tspan></text><text x=\"232.0\" y=\"132.0\" class=\"tu\" font-size=\"11\" text-anchor=\"end\" dominant-baseline=\"middle\">ρ = a</text><text x=\"190.0\" y=\"60.0\" class=\"ty\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">J(ρ)</text></svg>",
   "prob-conductors-06": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><circle cx=\"80.0\" cy=\"75.0\" r=\"58.0\" class=\"sg fg\" stroke-width=\"0.1\" fill-opacity=\"0.15\"/><circle cx=\"80.0\" cy=\"75.0\" r=\"58.0\" class=\"sk\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"80.0\" cy=\"75.0\" r=\"22.0\" class=\"sk fu\" stroke-width=\"1.6\" fill-opacity=\"0.5\"/><line x1=\"80.0\" y1=\"75.0\" x2=\"122.4\" y2=\"104.7\" class=\"sm\" stroke-width=\"1.6\"/><path d=\"M126.3,107.4 L120.4,106.2 L123.1,102.3 Z\" class=\"fm\"/><line x1=\"80.0\" y1=\"75.0\" x2=\"80.0\" y2=\"58.0\" class=\"sb\" stroke-width=\"1.8\"/><path d=\"M80.0,54.0 L81.9,58.6 L78.1,58.6 Z\" class=\"fb\"/><circle cx=\"80.0\" cy=\"75.0\" r=\"2.5\" class=\"fk\"/><text x=\"86.0\" y=\"63.0\" class=\"tb ti\" font-size=\"13\" text-anchor=\"start\" dominant-baseline=\"middle\">a</text><text x=\"106.0\" y=\"107.0\" class=\"tm ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">b</text><text x=\"150.0\" y=\"45.0\" class=\"tb\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">a = 1 mm</text><text x=\"150.0\" y=\"65.0\" class=\"tm\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">b = 4 mm</text><text x=\"150.0\" y=\"85.0\" class=\"tk\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">σ = 10⁻⁴ S/m</text><text x=\"150.0\" y=\"105.0\" class=\"tk\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">G′, R (1 m) = ?</text></svg>",
   "prob-conductors-08": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><path d=\"M30.0,30.0 L120.0,30.0 L120.0,60.0 L30.0,60.0 Z\" class=\"sy fy\" stroke-width=\"1.4\" fill-opacity=\"0.2\"/><text x=\"75.0\" y=\"45.0\" class=\"tk\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">copper</text><path d=\"M140.0,30.0 L230.0,30.0 L230.0,60.0 L140.0,60.0 Z\" class=\"sb fb\" stroke-width=\"1.4\" fill-opacity=\"0.2\"/><text x=\"185.0\" y=\"45.0\" class=\"tk\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">seawater</text><line x1=\"75.0\" y1=\"78.0\" x2=\"34.0\" y2=\"78.0\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M30.0,78.0 L34.6,76.1 L34.6,79.9 Z\" class=\"fu\"/><line x1=\"75.0\" y1=\"78.0\" x2=\"116.0\" y2=\"78.0\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M120.0,78.0 L115.4,79.9 L115.4,76.1 Z\" class=\"fu\"/><text x=\"75.0\" y=\"90.0\" class=\"tu\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">1 m</text><line x1=\"185.0\" y1=\"78.0\" x2=\"144.0\" y2=\"78.0\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M140.0,78.0 L144.6,76.1 L144.6,79.9 Z\" class=\"fu\"/><line x1=\"185.0\" y1=\"78.0\" x2=\"226.0\" y2=\"78.0\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M230.0,78.0 L225.4,79.9 L225.4,76.1 Z\" class=\"fu\"/><text x=\"185.0\" y=\"90.0\" class=\"tu\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">1 m</text><text x=\"130.0\" y=\"112.0\" class=\"tu\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">cross-section 1 cm² each</text><text x=\"130.0\" y=\"132.0\" class=\"tk\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">R = ?</text></svg>",
   "prob-conductors-09": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><ellipse cx=\"40.0\" cy=\"75.0\" rx=\"10.0\" ry=\"22.0\" class=\"sk\" stroke-width=\"1.6\" fill=\"none\"/><line x1=\"40.0\" y1=\"53.0\" x2=\"210.0\" y2=\"53.0\" class=\"sk\" stroke-width=\"1.6\"/><line x1=\"40.0\" y1=\"97.0\" x2=\"210.0\" y2=\"97.0\" class=\"sk\" stroke-width=\"1.6\"/><path d=\"M210,53 A10,22 0 0 1 210,97\" class=\"sk\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M40.0,53.0 L210.0,53.0 L210.0,97.0 L40.0,97.0 Z\" class=\"su fu\" stroke-width=\"0.1\" fill-opacity=\"0.12\"/><line x1=\"24.0\" y1=\"53.0\" x2=\"24.0\" y2=\"97.0\" class=\"sk\" stroke-width=\"1\"/><text x=\"18.0\" y=\"75.0\" class=\"tk\" font-size=\"11\" text-anchor=\"end\" dominant-baseline=\"middle\"></text><line x1=\"90.0\" y1=\"75.0\" x2=\"154.4\" y2=\"75.0\" class=\"sy\" stroke-width=\"2.2\"/><path d=\"M160.0,75.0 L153.6,77.7 L153.6,72.3 Z\" class=\"fy\"/><text x=\"125.0\" y=\"64.0\" class=\"ty\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">I = 10 A</text><text x=\"130.0\" y=\"30.0\" class=\"tk\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">R = 0.5 Ω   P = ?</text></svg>",
@@ -13695,7 +13695,7 @@
   "prob-electrostatics-02": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><line x1=\"20.0\" y1=\"110.0\" x2=\"240.0\" y2=\"110.0\" class=\"su\" stroke-width=\"1\"/><line x1=\"130.0\" y1=\"140.0\" x2=\"130.0\" y2=\"15.0\" class=\"su\" stroke-width=\"1\"/><text x=\"236.0\" y=\"122.0\" class=\"tu ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">x</text><text x=\"138.0\" y=\"18.0\" class=\"tu ti\" font-size=\"12\" text-anchor=\"start\" dominant-baseline=\"middle\">y</text><circle cx=\"70.0\" cy=\"110.0\" r=\"9.0\" class=\"sm fm\" stroke-width=\"1.6\" fill-opacity=\"0.3\"/><text x=\"70.0\" y=\"129.0\" class=\"tk\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">+4 nC at x = −10 cm</text><circle cx=\"190.0\" cy=\"110.0\" r=\"9.0\" class=\"sb fb\" stroke-width=\"1.6\" fill-opacity=\"0.3\"/><text x=\"190.0\" y=\"129.0\" class=\"tk\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">−4 nC at x = 10 cm</text><circle cx=\"130.0\" cy=\"50.0\" r=\"3.5\" class=\"fk\"/><text x=\"138.0\" y=\"46.0\" class=\"tk\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">P (0, 10, 0) cm</text><text x=\"138.0\" y=\"62.0\" class=\"tk\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">E, V = ?</text><line x1=\"70.0\" y1=\"110.0\" x2=\"130.0\" y2=\"50.0\" class=\"su\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"190.0\" y1=\"110.0\" x2=\"130.0\" y2=\"50.0\" class=\"su\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/></svg>",
   "prob-electrostatics-03": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><ellipse cx=\"110.0\" cy=\"110.0\" rx=\"70.0\" ry=\"18.0\" class=\"sm\" stroke-width=\"2.4\" fill=\"none\"/><line x1=\"110.0\" y1=\"110.0\" x2=\"110.0\" y2=\"15.0\" class=\"su\" stroke-width=\"1\"/><text x=\"116.0\" y=\"18.0\" class=\"tu ti\" font-size=\"12\" text-anchor=\"start\" dominant-baseline=\"middle\">z</text><circle cx=\"110.0\" cy=\"40.0\" r=\"3.5\" class=\"fk\"/><text x=\"118.0\" y=\"40.0\" class=\"tk\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">z = 20 cm: E = ?</text><line x1=\"110.0\" y1=\"110.0\" x2=\"180.0\" y2=\"110.0\" class=\"sk\" stroke-width=\"1\"/><text x=\"145.0\" y=\"120.0\" class=\"tk\" font-size=\"10\" text-anchor=\"middle\" dominant-baseline=\"middle\">10 cm</text><text x=\"36.0\" y=\"90.0\" class=\"tm\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">ρ<tspan baseline-shift=\"sub\" font-size=\"72%\">ℓ</tspan> = 5 nC/m</text></svg>",
   "prob-electrostatics-04": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><ellipse cx=\"110.0\" cy=\"110.0\" rx=\"80.0\" ry=\"20.0\" class=\"sb\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M30,110 A80,20 0 1 0 190,110 A80,20 0 1 0 30,110\" class=\"sb fb\" stroke-width=\"0.1\" fill-opacity=\"0.2\"/><line x1=\"110.0\" y1=\"110.0\" x2=\"110.0\" y2=\"15.0\" class=\"su\" stroke-width=\"1\"/><circle cx=\"110.0\" cy=\"55.0\" r=\"3.5\" class=\"fk\"/><text x=\"118.0\" y=\"55.0\" class=\"tk\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">10 cm above: E = ?</text><line x1=\"110.0\" y1=\"110.0\" x2=\"190.0\" y2=\"110.0\" class=\"sk\" stroke-width=\"1\"/><text x=\"150.0\" y=\"120.0\" class=\"tk\" font-size=\"10\" text-anchor=\"middle\" dominant-baseline=\"middle\">20 cm</text><text x=\"20.0\" y=\"135.0\" class=\"tb\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">ρ<tspan baseline-shift=\"sub\" font-size=\"72%\">s</tspan> = 1 μC/m²</text></svg>",
-  "prob-electrostatics-05": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><line x1=\"110.0\" y1=\"10.0\" x2=\"110.0\" y2=\"140.0\" class=\"sm\" stroke-width=\"3\"/><text x=\"116.0\" y=\"14.0\" class=\"tm ti\" font-size=\"13\" text-anchor=\"start\" dominant-baseline=\"middle\">ρ<tspan baseline-shift=\"sub\" font-size=\"72%\">ℓ</tspan></text><ellipse cx=\"110.0\" cy=\"40.0\" rx=\"45.0\" ry=\"10.0\" class=\"sg\" stroke-width=\"1.4\" fill=\"none\" stroke-dasharray=\"4 3\"/><ellipse cx=\"110.0\" cy=\"110.0\" rx=\"45.0\" ry=\"10.0\" class=\"sg\" stroke-width=\"1.4\" fill=\"none\" stroke-dasharray=\"4 3\"/><line x1=\"65.0\" y1=\"40.0\" x2=\"65.0\" y2=\"110.0\" class=\"sg\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><line x1=\"155.0\" y1=\"40.0\" x2=\"155.0\" y2=\"110.0\" class=\"sg\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><line x1=\"110.0\" y1=\"75.0\" x2=\"155.0\" y2=\"75.0\" class=\"sk\" stroke-width=\"1\"/><text x=\"132.0\" y=\"66.0\" class=\"tk ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">r</text><text x=\"160.0\" y=\"110.0\" class=\"tg\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">Gaussian cylinder</text><text x=\"170.0\" y=\"75.0\" class=\"tk\" font-size=\"12\" text-anchor=\"start\" dominant-baseline=\"middle\">E = ?</text><text x=\"170.0\" y=\"30.0\" class=\"tm\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">ρ<tspan baseline-shift=\"sub\" font-size=\"72%\">ℓ</tspan> = 10 nC/m</text><text x=\"170.0\" y=\"50.0\" class=\"tk\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">r = 50 cm</text></svg>",
+  "prob-electrostatics-05": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><line x1=\"110.0\" y1=\"10.0\" x2=\"110.0\" y2=\"140.0\" class=\"sm\" stroke-width=\"3\"/><text x=\"116.0\" y=\"14.0\" class=\"tm ti\" font-size=\"13\" text-anchor=\"start\" dominant-baseline=\"middle\">ρ<tspan baseline-shift=\"sub\" font-size=\"72%\">ℓ</tspan></text><ellipse cx=\"110.0\" cy=\"40.0\" rx=\"45.0\" ry=\"10.0\" class=\"sg\" stroke-width=\"1.4\" fill=\"none\" stroke-dasharray=\"4 3\"/><ellipse cx=\"110.0\" cy=\"110.0\" rx=\"45.0\" ry=\"10.0\" class=\"sg\" stroke-width=\"1.4\" fill=\"none\" stroke-dasharray=\"4 3\"/><line x1=\"65.0\" y1=\"40.0\" x2=\"65.0\" y2=\"110.0\" class=\"sg\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><line x1=\"155.0\" y1=\"40.0\" x2=\"155.0\" y2=\"110.0\" class=\"sg\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><line x1=\"110.0\" y1=\"75.0\" x2=\"155.0\" y2=\"75.0\" class=\"sk\" stroke-width=\"1\"/><text x=\"132.0\" y=\"66.0\" class=\"tk ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">ρ</text><text x=\"160.0\" y=\"110.0\" class=\"tg\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">Gaussian cylinder</text><text x=\"170.0\" y=\"75.0\" class=\"tk\" font-size=\"12\" text-anchor=\"start\" dominant-baseline=\"middle\">E = ?</text><text x=\"170.0\" y=\"30.0\" class=\"tm\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">ρ<tspan baseline-shift=\"sub\" font-size=\"72%\">ℓ</tspan> = 10 nC/m</text><text x=\"170.0\" y=\"50.0\" class=\"tk\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">ρ = 50 cm</text></svg>",
   "prob-electrostatics-06": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><circle cx=\"100.0\" cy=\"75.0\" r=\"45.0\" class=\"sm fm\" stroke-width=\"1.6\" fill-opacity=\"0.15\"/><text x=\"100.0\" y=\"45.0\" class=\"tm\" font-size=\"10\" text-anchor=\"middle\" dominant-baseline=\"middle\">ρ<tspan baseline-shift=\"sub\" font-size=\"72%\">v</tspan> = 2 μC/m³</text><line x1=\"100.0\" y1=\"75.0\" x2=\"68.5\" y2=\"106.5\" class=\"sk\" stroke-width=\"1\"/><text x=\"64.0\" y=\"97.0\" class=\"tk\" font-size=\"10\" text-anchor=\"end\" dominant-baseline=\"middle\">5 cm</text><circle cx=\"118.0\" cy=\"75.0\" r=\"3.5\" class=\"fk\"/><text x=\"118.0\" y=\"87.0\" class=\"tk\" font-size=\"10\" text-anchor=\"middle\" dominant-baseline=\"middle\">R = 2 cm</text><circle cx=\"190.0\" cy=\"75.0\" r=\"3.5\" class=\"fk\"/><text x=\"190.0\" y=\"87.0\" class=\"tk\" font-size=\"10\" text-anchor=\"middle\" dominant-baseline=\"middle\">R = 10 cm</text><text x=\"240.0\" y=\"40.0\" class=\"tk\" font-size=\"11\" text-anchor=\"end\" dominant-baseline=\"middle\">E = ? at each dot</text></svg>",
   "prob-electrostatics-09": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><circle cx=\"40.0\" cy=\"60.0\" r=\"10.0\" class=\"sm fm\" stroke-width=\"1.6\" fill-opacity=\"0.3\"/><text x=\"40.0\" y=\"80.0\" class=\"tk\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">3 nC, fixed</text><circle cx=\"220.0\" cy=\"60.0\" r=\"5\" class=\"fb\"/><circle cx=\"90.0\" cy=\"60.0\" r=\"5.0\" class=\"sb\" stroke-width=\"1.4\" fill=\"none\" stroke-dasharray=\"2 2\"/><line x1=\"212.0\" y1=\"46.0\" x2=\"104.8\" y2=\"46.0\" class=\"sb\" stroke-width=\"1.6\"/><path d=\"M100.0,46.0 L105.5,43.7 L105.5,48.3 Z\" class=\"fb\"/><text x=\"220.0\" y=\"76.0\" class=\"tb\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">−2 nC</text><text x=\"155.0\" y=\"32.0\" class=\"tk\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">W = ?</text><line x1=\"40.0\" y1=\"92.0\" x2=\"40.0\" y2=\"132.0\" class=\"su\" stroke-width=\"1\"/><line x1=\"65.0\" y1=\"100.0\" x2=\"44.0\" y2=\"100.0\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M40.0,100.0 L44.6,98.1 L44.6,101.9 Z\" class=\"fu\"/><line x1=\"65.0\" y1=\"100.0\" x2=\"86.0\" y2=\"100.0\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M90.0,100.0 L85.4,101.9 L85.4,98.1 Z\" class=\"fu\"/><text x=\"65.0\" y=\"112.0\" class=\"tu\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">5 cm</text><line x1=\"130.0\" y1=\"124.0\" x2=\"44.0\" y2=\"124.0\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M40.0,124.0 L44.6,122.1 L44.6,125.9 Z\" class=\"fu\"/><line x1=\"130.0\" y1=\"124.0\" x2=\"216.0\" y2=\"124.0\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M220.0,124.0 L215.4,125.9 L215.4,122.1 Z\" class=\"fu\"/><text x=\"130.0\" y=\"136.0\" class=\"tu\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">20 cm</text></svg>",
   "prob-electrostatics-10": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><path d=\"M20.0,75.0 L240.0,75.0 L240.0,145.0 L20.0,145.0 Z\" class=\"sg fg\" stroke-width=\"0.5\" fill-opacity=\"0.15\"/><line x1=\"20.0\" y1=\"75.0\" x2=\"240.0\" y2=\"75.0\" class=\"sk\" stroke-width=\"2\"/><text x=\"30.0\" y=\"20.0\" class=\"tk\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">medium 1: ε<tspan baseline-shift=\"sub\" font-size=\"72%\">r1</tspan> = 2</text><text x=\"236.0\" y=\"134.0\" class=\"tk\" font-size=\"11\" text-anchor=\"end\" dominant-baseline=\"middle\">medium 2: ε<tspan baseline-shift=\"sub\" font-size=\"72%\">r2</tspan> = 8</text><line x1=\"120.0\" y1=\"75.0\" x2=\"156.8\" y2=\"22.6\" class=\"sb\" stroke-width=\"2.2\"/><path d=\"M160.0,18.0 L158.5,24.8 L154.1,21.7 Z\" class=\"fb\"/><text x=\"166.0\" y=\"22.0\" class=\"tb\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">E<tspan baseline-shift=\"sub\" font-size=\"72%\">1</tspan> = (2, −3, 5)</text><line x1=\"120.0\" y1=\"10.0\" x2=\"120.0\" y2=\"140.0\" class=\"su\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"70.0\" y1=\"128.0\" x2=\"134.7\" y2=\"105.8\" class=\"sm\" stroke-width=\"2.2\"/><path d=\"M140.0,104.0 L134.8,108.7 L133.0,103.5 Z\" class=\"fm\"/><text x=\"146.0\" y=\"104.0\" class=\"tm\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">E<tspan baseline-shift=\"sub\" font-size=\"72%\">2</tspan> = ?</text><text x=\"236.0\" y=\"86.0\" class=\"tu\" font-size=\"10\" text-anchor=\"end\" dominant-baseline=\"middle\">z = 0</text></svg>",
@@ -13773,13 +13773,13 @@
   "prob-trig-15": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><line x1=\"70.0\" y1=\"110.0\" x2=\"22.8\" y2=\"142.6\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M18.9,145.3 L22.1,140.3 L24.8,144.1 Z\" class=\"fu\"/><text x=\"10.9\" y=\"151.3\" class=\"tu ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">x</text><line x1=\"70.0\" y1=\"110.0\" x2=\"191.9\" y2=\"110.0\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M196.8,110.0 L191.2,112.3 L191.2,107.7 Z\" class=\"fu\"/><text x=\"204.8\" y=\"110.0\" class=\"tu ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">y</text><line x1=\"70.0\" y1=\"110.0\" x2=\"70.0\" y2=\"30.3\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M70.0,25.5 L72.3,31.0 L67.7,31.0 Z\" class=\"fu\"/><text x=\"70.0\" y=\"17.5\" class=\"tu ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">z</text><line x1=\"88.8\" y1=\"75.9\" x2=\"114.4\" y2=\"88.3\" class=\"sb\" stroke-width=\"2.2\"/><path d=\"M119.4,90.8 L112.4,90.4 L114.8,85.5 Z\" class=\"fb\"/><circle cx=\"88.8\" cy=\"75.9\" r=\"3.5\" class=\"fk\"/><circle cx=\"119.4\" cy=\"90.8\" r=\"3.5\" class=\"fk\"/><text x=\"82.8\" y=\"65.9\" class=\"tk\" font-size=\"11\" text-anchor=\"end\" dominant-baseline=\"middle\">P₁ (1, 2, 3)</text><text x=\"119.4\" y=\"106.8\" class=\"tk\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">P₂ (4, 6, 3)</text><text x=\"250.0\" y=\"140.0\" class=\"tk\" font-size=\"10\" text-anchor=\"end\" dominant-baseline=\"middle\">R₁₂, |R₁₂|, unit vector = ?</text></svg>",
   "prob-trig-16": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><path d=\"M30.0,125.0 L230.0,125.0 L95.0,30.0 Z\" class=\"sk\" stroke-width=\"1.8\" fill=\"none\"/><text x=\"22.0\" y=\"131.0\" class=\"tk ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">A</text><text x=\"238.0\" y=\"131.0\" class=\"tk ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">B</text><text x=\"95.0\" y=\"18.0\" class=\"tk ti\" font-size=\"13\" text-anchor=\"middle\" dominant-baseline=\"middle\">C</text><text x=\"50.0\" y=\"72.0\" class=\"tb\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">6</text><text x=\"130.0\" y=\"138.0\" class=\"tb\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">8</text><text x=\"66.0\" y=\"114.0\" class=\"tb\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">40°</text><text x=\"172.0\" y=\"72.0\" class=\"tm\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">area = ?</text></svg>",
   "prob-vectors-02": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><line x1=\"70.0\" y1=\"110.0\" x2=\"22.8\" y2=\"142.6\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M18.9,145.3 L22.1,140.3 L24.8,144.1 Z\" class=\"fu\"/><text x=\"10.9\" y=\"151.3\" class=\"tu ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">x</text><line x1=\"70.0\" y1=\"110.0\" x2=\"191.9\" y2=\"110.0\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M196.8,110.0 L191.2,112.3 L191.2,107.7 Z\" class=\"fu\"/><text x=\"204.8\" y=\"110.0\" class=\"tu ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">y</text><line x1=\"70.0\" y1=\"110.0\" x2=\"70.0\" y2=\"30.3\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M70.0,25.5 L72.3,31.0 L67.7,31.0 Z\" class=\"fu\"/><text x=\"70.0\" y=\"17.5\" class=\"tu ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">z</text><line x1=\"88.8\" y1=\"75.9\" x2=\"20.9\" y2=\"89.7\" class=\"sb\" stroke-width=\"2.2\"/><path d=\"M15.4,90.8 L21.2,86.8 L22.3,92.2 Z\" class=\"fb\"/><circle cx=\"88.8\" cy=\"75.9\" r=\"3.5\" class=\"fk\"/><circle cx=\"15.4\" cy=\"90.8\" r=\"3.5\" class=\"fk\"/><text x=\"82.8\" y=\"65.9\" class=\"tk\" font-size=\"11\" text-anchor=\"end\" dominant-baseline=\"middle\">P₁ (1, 2, 3)</text><text x=\"15.4\" y=\"106.8\" class=\"tk\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">P₂ (4, −2, 3)</text><text x=\"250.0\" y=\"140.0\" class=\"tk\" font-size=\"10\" text-anchor=\"end\" dominant-baseline=\"middle\">R₁₂, |R₁₂|, unit vector = ?</text></svg>",
-  "prob-vectors-03": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><line x1=\"95.0\" y1=\"110.0\" x2=\"55.7\" y2=\"137.2\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M51.7,139.9 L55.0,134.8 L57.6,138.7 Z\" class=\"fu\"/><text x=\"43.7\" y=\"145.9\" class=\"tu ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">x</text><line x1=\"95.0\" y1=\"110.0\" x2=\"197.4\" y2=\"110.0\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M202.2,110.0 L196.7,112.3 L196.7,107.7 Z\" class=\"fu\"/><text x=\"210.2\" y=\"110.0\" class=\"tu ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">y</text><line x1=\"95.0\" y1=\"110.0\" x2=\"95.0\" y2=\"43.3\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M95.0,38.5 L97.3,44.0 L92.7,44.0 Z\" class=\"fu\"/><text x=\"95.0\" y=\"30.5\" class=\"tu ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">z</text><line x1=\"95.0\" y1=\"110.0\" x2=\"120.8\" y2=\"67.5\" class=\"sb\" stroke-width=\"2\"/><line x1=\"95.0\" y1=\"110.0\" x2=\"120.8\" y2=\"122.5\" class=\"su\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"120.8\" y1=\"122.5\" x2=\"120.8\" y2=\"67.5\" class=\"su\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><circle cx=\"120.8\" cy=\"67.5\" r=\"3.5\" class=\"fy\"/><text x=\"128.8\" y=\"67.5\" class=\"tk\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">P (3, 4, 5)</text><text x=\"250.0\" y=\"140.0\" class=\"tk\" font-size=\"11\" text-anchor=\"end\" dominant-baseline=\"middle\">(r, φ, z), (R, θ, φ) = ?</text></svg>",
-  "prob-vectors-04": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><line x1=\"95.0\" y1=\"105.0\" x2=\"76.0\" y2=\"118.6\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M72.1,121.4 L75.2,116.3 L77.9,120.1 Z\" class=\"fu\"/><text x=\"64.1\" y=\"127.4\" class=\"tu ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">x</text><line x1=\"95.0\" y1=\"105.0\" x2=\"201.8\" y2=\"105.0\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M206.6,105.0 L201.1,107.3 L201.1,102.7 Z\" class=\"fu\"/><text x=\"214.6\" y=\"105.0\" class=\"tu ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">y</text><line x1=\"95.0\" y1=\"105.0\" x2=\"95.0\" y2=\"35.4\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M95.0,30.6 L97.3,36.1 L92.7,36.1 Z\" class=\"fu\"/><text x=\"95.0\" y=\"22.6\" class=\"tu ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">z</text><line x1=\"95.0\" y1=\"105.0\" x2=\"156.7\" y2=\"42.6\" class=\"sb\" stroke-width=\"2\"/><line x1=\"95.0\" y1=\"105.0\" x2=\"156.7\" y2=\"90.6\" class=\"su\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"156.7\" y1=\"90.6\" x2=\"156.7\" y2=\"42.6\" class=\"su\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><circle cx=\"156.7\" cy=\"42.6\" r=\"3.5\" class=\"fy\"/><path d=\"M95.0,83.4 L95.8,83.2 L96.7,83.1 L97.5,83.1 L98.3,83.1 L99.2,83.2 L100.0,83.3 L100.7,83.5 L101.5,83.7 L102.3,84.1 L103.0,84.4 L103.7,84.8 L104.4,85.3 L105.1,85.9 L105.7,86.4 L106.3,87.1 L106.9,87.8 L107.5,88.5 L108.0,89.3 L108.5,90.1 L108.9,91.0\" class=\"sg\" stroke-width=\"1.4\" fill=\"none\"/><path d=\"M90.3,108.4 L92.5,108.3 L94.8,108.2 L97.1,108.1 L99.3,107.9 L101.5,107.7 L103.6,107.4 L105.5,107.0 L107.2,106.7 L108.7,106.3 L110.0,105.9 L111.0,105.4 L111.8,105.0 L112.3,104.6 L112.4,104.1 L112.3,103.7 L111.9,103.3 L111.2,103.0 L110.2,102.6 L109.0,102.3 L107.5,102.1\" class=\"sm\" stroke-width=\"1.4\" fill=\"none\"/><text x=\"255.0\" y=\"20.0\" class=\"tk\" font-size=\"11\" text-anchor=\"end\" dominant-baseline=\"middle\">R = 4, θ = 60°, φ = 150°</text><text x=\"255.0\" y=\"140.0\" class=\"tk\" font-size=\"11\" text-anchor=\"end\" dominant-baseline=\"middle\">(x, y, z), r = ?</text></svg>",
-  "prob-vectors-11": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><ellipse cx=\"110.0\" cy=\"30.0\" rx=\"60.0\" ry=\"14.0\" class=\"sb\" stroke-width=\"1.6\" fill=\"none\"/><ellipse cx=\"110.0\" cy=\"120.0\" rx=\"60.0\" ry=\"14.0\" class=\"sb\" stroke-width=\"1.6\" fill=\"none\" stroke-dasharray=\"4 3\"/><line x1=\"50.0\" y1=\"30.0\" x2=\"50.0\" y2=\"120.0\" class=\"sb\" stroke-width=\"1.6\"/><line x1=\"170.0\" y1=\"30.0\" x2=\"170.0\" y2=\"120.0\" class=\"sb\" stroke-width=\"1.6\"/><line x1=\"110.0\" y1=\"30.0\" x2=\"170.0\" y2=\"30.0\" class=\"sk\" stroke-width=\"1\"/><text x=\"140.0\" y=\"22.0\" class=\"tk\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">r = 2</text><line x1=\"184.0\" y1=\"75.0\" x2=\"184.0\" y2=\"34.0\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M184.0,30.0 L185.9,34.6 L182.1,34.6 Z\" class=\"fu\"/><line x1=\"184.0\" y1=\"75.0\" x2=\"184.0\" y2=\"116.0\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M184.0,120.0 L182.1,115.4 L185.9,115.4 Z\" class=\"fu\"/><text x=\"190.0\" y=\"75.0\" class=\"tu\" font-size=\"12\" text-anchor=\"start\" dominant-baseline=\"middle\">z = 0 … 3</text><line x1=\"110.0\" y1=\"75.0\" x2=\"146.0\" y2=\"75.0\" class=\"sy\" stroke-width=\"1.4\"/><path d=\"M150.0,75.0 L145.4,76.9 L145.4,73.1 Z\" class=\"fy\"/><line x1=\"110.0\" y1=\"75.0\" x2=\"126.5\" y2=\"66.5\" class=\"sy\" stroke-width=\"1.4\"/><path d=\"M130.0,64.6 L126.8,68.5 L125.0,65.0 Z\" class=\"fy\"/><line x1=\"110.0\" y1=\"75.0\" x2=\"93.5\" y2=\"66.5\" class=\"sy\" stroke-width=\"1.4\"/><path d=\"M90.0,64.6 L95.0,65.0 L93.2,68.5 Z\" class=\"fy\"/><line x1=\"110.0\" y1=\"75.0\" x2=\"74.0\" y2=\"75.0\" class=\"sy\" stroke-width=\"1.4\"/><path d=\"M70.0,75.0 L74.6,73.1 L74.6,76.9 Z\" class=\"fy\"/><line x1=\"110.0\" y1=\"75.0\" x2=\"93.5\" y2=\"83.5\" class=\"sy\" stroke-width=\"1.4\"/><path d=\"M90.0,85.4 L93.2,81.5 L95.0,85.0 Z\" class=\"fy\"/><line x1=\"110.0\" y1=\"75.0\" x2=\"126.5\" y2=\"83.5\" class=\"sy\" stroke-width=\"1.4\"/><path d=\"M130.0,85.4 L125.0,85.0 L126.8,81.5 Z\" class=\"fy\"/><text x=\"20.0\" y=\"140.0\" class=\"ty\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">A = r̂ r</text></svg>",
-  "prob-vectors-12": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><ellipse cx=\"110.0\" cy=\"80.0\" rx=\"80.0\" ry=\"24.0\" class=\"sb\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M30,80 A80,24 0 1 0 190,80 A80,24 0 1 0 30,80\" class=\"sb fb\" stroke-width=\"0.1\" fill-opacity=\"0.12\"/><line x1=\"120.0\" y1=\"104.0\" x2=\"105.6\" y2=\"104.0\" class=\"sb\" stroke-width=\"2\"/><path d=\"M100.0,104.0 L106.4,101.3 L106.4,106.7 Z\" class=\"fb\"/><line x1=\"110.0\" y1=\"80.0\" x2=\"110.0\" y2=\"25.6\" class=\"sg\" stroke-width=\"2\"/><path d=\"M110.0,20.0 L112.7,26.4 L107.3,26.4 Z\" class=\"fg\"/><text x=\"116.0\" y=\"22.0\" class=\"tg\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">ds along +ẑ</text><line x1=\"110.0\" y1=\"80.0\" x2=\"190.0\" y2=\"80.0\" class=\"sk\" stroke-width=\"1\"/><text x=\"150.0\" y=\"90.0\" class=\"tk\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">r = 3</text><text x=\"20.0\" y=\"140.0\" class=\"ty\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">A = φ̂ r</text></svg>",
+  "prob-vectors-03": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><line x1=\"95.0\" y1=\"110.0\" x2=\"55.7\" y2=\"137.2\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M51.7,139.9 L55.0,134.8 L57.6,138.7 Z\" class=\"fu\"/><text x=\"43.7\" y=\"145.9\" class=\"tu ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">x</text><line x1=\"95.0\" y1=\"110.0\" x2=\"197.4\" y2=\"110.0\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M202.2,110.0 L196.7,112.3 L196.7,107.7 Z\" class=\"fu\"/><text x=\"210.2\" y=\"110.0\" class=\"tu ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">y</text><line x1=\"95.0\" y1=\"110.0\" x2=\"95.0\" y2=\"43.3\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M95.0,38.5 L97.3,44.0 L92.7,44.0 Z\" class=\"fu\"/><text x=\"95.0\" y=\"30.5\" class=\"tu ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">z</text><line x1=\"95.0\" y1=\"110.0\" x2=\"120.8\" y2=\"67.5\" class=\"sb\" stroke-width=\"2\"/><line x1=\"95.0\" y1=\"110.0\" x2=\"120.8\" y2=\"122.5\" class=\"su\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"120.8\" y1=\"122.5\" x2=\"120.8\" y2=\"67.5\" class=\"su\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><circle cx=\"120.8\" cy=\"67.5\" r=\"3.5\" class=\"fy\"/><text x=\"128.8\" y=\"67.5\" class=\"tk\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">P (3, 4, 5)</text><text x=\"250.0\" y=\"140.0\" class=\"tk\" font-size=\"11\" text-anchor=\"end\" dominant-baseline=\"middle\">(ρ, φ, z), (R, θ, φ) = ?</text></svg>",
+  "prob-vectors-04": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><line x1=\"95.0\" y1=\"105.0\" x2=\"76.0\" y2=\"118.6\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M72.1,121.4 L75.2,116.3 L77.9,120.1 Z\" class=\"fu\"/><text x=\"64.1\" y=\"127.4\" class=\"tu ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">x</text><line x1=\"95.0\" y1=\"105.0\" x2=\"201.8\" y2=\"105.0\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M206.6,105.0 L201.1,107.3 L201.1,102.7 Z\" class=\"fu\"/><text x=\"214.6\" y=\"105.0\" class=\"tu ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">y</text><line x1=\"95.0\" y1=\"105.0\" x2=\"95.0\" y2=\"35.4\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M95.0,30.6 L97.3,36.1 L92.7,36.1 Z\" class=\"fu\"/><text x=\"95.0\" y=\"22.6\" class=\"tu ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">z</text><line x1=\"95.0\" y1=\"105.0\" x2=\"156.7\" y2=\"42.6\" class=\"sb\" stroke-width=\"2\"/><line x1=\"95.0\" y1=\"105.0\" x2=\"156.7\" y2=\"90.6\" class=\"su\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"156.7\" y1=\"90.6\" x2=\"156.7\" y2=\"42.6\" class=\"su\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><circle cx=\"156.7\" cy=\"42.6\" r=\"3.5\" class=\"fy\"/><path d=\"M95.0,83.4 L95.8,83.2 L96.7,83.1 L97.5,83.1 L98.3,83.1 L99.2,83.2 L100.0,83.3 L100.7,83.5 L101.5,83.7 L102.3,84.1 L103.0,84.4 L103.7,84.8 L104.4,85.3 L105.1,85.9 L105.7,86.4 L106.3,87.1 L106.9,87.8 L107.5,88.5 L108.0,89.3 L108.5,90.1 L108.9,91.0\" class=\"sg\" stroke-width=\"1.4\" fill=\"none\"/><path d=\"M90.3,108.4 L92.5,108.3 L94.8,108.2 L97.1,108.1 L99.3,107.9 L101.5,107.7 L103.6,107.4 L105.5,107.0 L107.2,106.7 L108.7,106.3 L110.0,105.9 L111.0,105.4 L111.8,105.0 L112.3,104.6 L112.4,104.1 L112.3,103.7 L111.9,103.3 L111.2,103.0 L110.2,102.6 L109.0,102.3 L107.5,102.1\" class=\"sm\" stroke-width=\"1.4\" fill=\"none\"/><text x=\"255.0\" y=\"20.0\" class=\"tk\" font-size=\"11\" text-anchor=\"end\" dominant-baseline=\"middle\">R = 4, θ = 60°, φ = 150°</text><text x=\"255.0\" y=\"140.0\" class=\"tk\" font-size=\"11\" text-anchor=\"end\" dominant-baseline=\"middle\">(x, y, z), ρ = ?</text></svg>",
+  "prob-vectors-11": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><ellipse cx=\"110.0\" cy=\"30.0\" rx=\"60.0\" ry=\"14.0\" class=\"sb\" stroke-width=\"1.6\" fill=\"none\"/><ellipse cx=\"110.0\" cy=\"120.0\" rx=\"60.0\" ry=\"14.0\" class=\"sb\" stroke-width=\"1.6\" fill=\"none\" stroke-dasharray=\"4 3\"/><line x1=\"50.0\" y1=\"30.0\" x2=\"50.0\" y2=\"120.0\" class=\"sb\" stroke-width=\"1.6\"/><line x1=\"170.0\" y1=\"30.0\" x2=\"170.0\" y2=\"120.0\" class=\"sb\" stroke-width=\"1.6\"/><line x1=\"110.0\" y1=\"30.0\" x2=\"170.0\" y2=\"30.0\" class=\"sk\" stroke-width=\"1\"/><text x=\"140.0\" y=\"22.0\" class=\"tk\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">ρ = 2</text><line x1=\"184.0\" y1=\"75.0\" x2=\"184.0\" y2=\"34.0\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M184.0,30.0 L185.9,34.6 L182.1,34.6 Z\" class=\"fu\"/><line x1=\"184.0\" y1=\"75.0\" x2=\"184.0\" y2=\"116.0\" class=\"su\" stroke-width=\"1.2\"/><path d=\"M184.0,120.0 L182.1,115.4 L185.9,115.4 Z\" class=\"fu\"/><text x=\"190.0\" y=\"75.0\" class=\"tu\" font-size=\"12\" text-anchor=\"start\" dominant-baseline=\"middle\">z = 0 … 3</text><line x1=\"110.0\" y1=\"75.0\" x2=\"146.0\" y2=\"75.0\" class=\"sy\" stroke-width=\"1.4\"/><path d=\"M150.0,75.0 L145.4,76.9 L145.4,73.1 Z\" class=\"fy\"/><line x1=\"110.0\" y1=\"75.0\" x2=\"126.5\" y2=\"66.5\" class=\"sy\" stroke-width=\"1.4\"/><path d=\"M130.0,64.6 L126.8,68.5 L125.0,65.0 Z\" class=\"fy\"/><line x1=\"110.0\" y1=\"75.0\" x2=\"93.5\" y2=\"66.5\" class=\"sy\" stroke-width=\"1.4\"/><path d=\"M90.0,64.6 L95.0,65.0 L93.2,68.5 Z\" class=\"fy\"/><line x1=\"110.0\" y1=\"75.0\" x2=\"74.0\" y2=\"75.0\" class=\"sy\" stroke-width=\"1.4\"/><path d=\"M70.0,75.0 L74.6,73.1 L74.6,76.9 Z\" class=\"fy\"/><line x1=\"110.0\" y1=\"75.0\" x2=\"93.5\" y2=\"83.5\" class=\"sy\" stroke-width=\"1.4\"/><path d=\"M90.0,85.4 L93.2,81.5 L95.0,85.0 Z\" class=\"fy\"/><line x1=\"110.0\" y1=\"75.0\" x2=\"126.5\" y2=\"83.5\" class=\"sy\" stroke-width=\"1.4\"/><path d=\"M130.0,85.4 L125.0,85.0 L126.8,81.5 Z\" class=\"fy\"/><text x=\"20.0\" y=\"140.0\" class=\"ty\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">A = ρ̂ ρ</text></svg>",
+  "prob-vectors-12": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><ellipse cx=\"110.0\" cy=\"80.0\" rx=\"80.0\" ry=\"24.0\" class=\"sb\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M30,80 A80,24 0 1 0 190,80 A80,24 0 1 0 30,80\" class=\"sb fb\" stroke-width=\"0.1\" fill-opacity=\"0.12\"/><line x1=\"120.0\" y1=\"104.0\" x2=\"105.6\" y2=\"104.0\" class=\"sb\" stroke-width=\"2\"/><path d=\"M100.0,104.0 L106.4,101.3 L106.4,106.7 Z\" class=\"fb\"/><line x1=\"110.0\" y1=\"80.0\" x2=\"110.0\" y2=\"25.6\" class=\"sg\" stroke-width=\"2\"/><path d=\"M110.0,20.0 L112.7,26.4 L107.3,26.4 Z\" class=\"fg\"/><text x=\"116.0\" y=\"22.0\" class=\"tg\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">ds along +ẑ</text><line x1=\"110.0\" y1=\"80.0\" x2=\"190.0\" y2=\"80.0\" class=\"sk\" stroke-width=\"1\"/><text x=\"150.0\" y=\"90.0\" class=\"tk\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">ρ = 3</text><text x=\"20.0\" y=\"140.0\" class=\"ty\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">A = φ̂ ρ</text></svg>",
   "prob-vectors-13": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><line x1=\"40.0\" y1=\"130.0\" x2=\"230.0\" y2=\"130.0\" class=\"su\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"130.0\" x2=\"40.0\" y2=\"10.0\" class=\"su\" stroke-width=\"1\"/><text x=\"226.0\" y=\"140.0\" class=\"tu ti\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">x</text><text x=\"30.0\" y=\"14.0\" class=\"tu ti\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">y</text><path d=\"M40.0,130.0 L190.0,20.0\" class=\"sb\" stroke-width=\"2\" fill=\"none\"/><path d=\"M40.0,130.0 L43.8,129.9 L47.5,129.7 L51.2,129.4 L55.0,128.9 L58.8,128.3 L62.5,127.5 L66.2,126.6 L70.0,125.6 L73.8,124.4 L77.5,123.1 L81.2,121.7 L85.0,120.1 L88.8,118.4 L92.5,116.5 L96.2,114.5 L100.0,112.4 L103.8,110.1 L107.5,107.7 L111.2,105.2 L115.0,102.5 L118.8,99.7 L122.5,96.7 L126.2,93.6 L130.0,90.4 L133.8,87.0 L137.5,83.5 L141.2,79.9 L145.0,76.1 L148.8,72.2 L152.5,68.1 L156.2,63.9 L160.0,59.6 L163.8,55.1 L167.5,50.5 L171.2,45.8 L175.0,40.9 L178.8,35.9 L182.5,30.7 L186.2,25.4 L190.0,20.0\" class=\"sm\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"40.0\" cy=\"130.0\" r=\"3.5\" class=\"fk\"/><circle cx=\"190.0\" cy=\"20.0\" r=\"3.5\" class=\"fk\"/><text x=\"196.0\" y=\"20.0\" class=\"tk\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">(1, 2)</text><text x=\"236.0\" y=\"64.0\" class=\"tk\" font-size=\"11\" text-anchor=\"end\" dominant-baseline=\"middle\">F = x̂ y + ŷ x</text><text x=\"107.5\" y=\"66.8\" class=\"tb\" font-size=\"11\" text-anchor=\"end\" dominant-baseline=\"middle\">(a) y = 2x</text><text x=\"152.5\" y=\"97.0\" class=\"tm\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">(b) y = 2x²</text></svg>",
   "prob-vectors-14": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><circle cx=\"110.0\" cy=\"85.0\" r=\"60.0\" class=\"su\" stroke-width=\"1.2\" fill=\"none\"/><ellipse cx=\"110.0\" cy=\"85.0\" rx=\"60.0\" ry=\"14.0\" class=\"su\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"3 3\"/><ellipse cx=\"110.0\" cy=\"55.0\" rx=\"52.0\" ry=\"8.0\" class=\"sb\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M58.0,55.0 A60,60 0 0 1 162.0,55.0\" class=\"sb fb\" stroke-width=\"0.1\" fill-opacity=\"0.3\"/><line x1=\"110.0\" y1=\"85.0\" x2=\"110.0\" y2=\"15.0\" class=\"su\" stroke-width=\"1\"/><line x1=\"110.0\" y1=\"85.0\" x2=\"162.0\" y2=\"55.0\" class=\"sk\" stroke-width=\"1\"/><path d=\"M119.0,69.4 L117.8,68.8 L116.6,68.2 L115.3,67.8 L114.0,67.5 L112.7,67.2 L111.3,67.1 L110.0,67.0\" class=\"sy\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"120.0\" y=\"57.0\" class=\"ty\" font-size=\"10\" text-anchor=\"start\" dominant-baseline=\"middle\">60°</text><text x=\"140.0\" y=\"93.0\" class=\"tk\" font-size=\"11\" text-anchor=\"middle\" dominant-baseline=\"middle\">R = 2 m</text><text x=\"240.0\" y=\"40.0\" class=\"tb\" font-size=\"11\" text-anchor=\"end\" dominant-baseline=\"middle\">cap area = ?</text></svg>",
-  "prob-vectors-15": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><line x1=\"85.0\" y1=\"108.0\" x2=\"85.0\" y2=\"13.0\" class=\"su\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"85.0\" y=\"5.0\" class=\"tu ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">z</text><line x1=\"85.0\" y1=\"108.0\" x2=\"54.8\" y2=\"128.9\" class=\"su\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"85.0\" y1=\"108.0\" x2=\"140.0\" y2=\"108.0\" class=\"su\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M54.8,128.9 L59.2,128.8 L63.7,128.6 L68.4,128.3 L73.2,127.9 L78.1,127.3 L83.0,126.6 L87.9,125.8 L92.9,124.9 L97.7,123.9 L102.5,122.8 L107.2,121.6 L111.7,120.3 L116.1,118.9 L120.3,117.5 L124.2,116.0 L128.0,114.5 L131.4,112.9 L134.6,111.3 L137.5,109.6 L140.0,108.0\" class=\"sk\" stroke-width=\"1.4\" fill=\"none\"/><path d=\"M24.5,149.8 L33.3,149.7 L42.5,149.3 L51.9,148.6 L61.5,147.8 L71.2,146.6 L81.0,145.2 L90.9,143.6 L100.7,141.8 L110.4,139.8 L120.0,137.6 L129.4,135.1 L138.4,132.6 L147.2,129.8 L155.5,127.0 L163.5,124.0 L170.9,120.9 L177.8,117.8 L184.2,114.5 L189.9,111.3 L195.0,108.0\" class=\"sk\" stroke-width=\"1.4\" fill=\"none\"/><line x1=\"54.8\" y1=\"128.9\" x2=\"24.5\" y2=\"149.8\" class=\"sk\" stroke-width=\"1.4\"/><line x1=\"140.0\" y1=\"108.0\" x2=\"195.0\" y2=\"108.0\" class=\"sk\" stroke-width=\"1.4\"/><path d=\"M54.8,53.9 L59.2,53.8 L63.7,53.6 L68.4,53.3 L73.2,52.9 L78.1,52.3 L83.0,51.6 L87.9,50.8 L92.9,49.9 L97.7,48.9 L102.5,47.8 L107.2,46.6 L111.7,45.3 L116.1,43.9 L120.3,42.5 L124.2,41.0 L128.0,39.5 L131.4,37.9 L134.6,36.3 L137.5,34.6 L140.0,33.0\" class=\"sk\" stroke-width=\"1.4\" fill=\"none\"/><path d=\"M24.5,74.8 L33.3,74.7 L42.5,74.3 L51.9,73.6 L61.5,72.8 L71.2,71.6 L81.0,70.2 L90.9,68.6 L100.7,66.8 L110.4,64.8 L120.0,62.6 L129.4,60.1 L138.4,57.6 L147.2,54.8 L155.5,52.0 L163.5,49.0 L170.9,45.9 L177.8,42.8 L184.2,39.5 L189.9,36.3 L195.0,33.0\" class=\"sk\" stroke-width=\"1.4\" fill=\"none\"/><line x1=\"54.8\" y1=\"53.9\" x2=\"24.5\" y2=\"74.8\" class=\"sk\" stroke-width=\"1.4\"/><line x1=\"140.0\" y1=\"33.0\" x2=\"195.0\" y2=\"33.0\" class=\"sk\" stroke-width=\"1.4\"/><line x1=\"54.8\" y1=\"128.9\" x2=\"54.8\" y2=\"53.9\" class=\"sk\" stroke-width=\"1.4\"/><line x1=\"140.0\" y1=\"108.0\" x2=\"140.0\" y2=\"33.0\" class=\"sk\" stroke-width=\"1.4\"/><line x1=\"24.5\" y1=\"149.8\" x2=\"24.5\" y2=\"74.8\" class=\"sk\" stroke-width=\"1.4\"/><line x1=\"195.0\" y1=\"108.0\" x2=\"195.0\" y2=\"33.0\" class=\"sk\" stroke-width=\"1.4\"/><text x=\"214.0\" y=\"25.0\" class=\"tk\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">1 ≤ r ≤ 2 m</text><text x=\"214.0\" y=\"45.0\" class=\"tk\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">0 ≤ φ ≤ 90°</text><text x=\"214.0\" y=\"65.0\" class=\"tk\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">0 ≤ z ≤ 3 m</text><text x=\"214.0\" y=\"95.0\" class=\"tk\" font-size=\"12\" text-anchor=\"start\" dominant-baseline=\"middle\">V = ?</text></svg>",
+  "prob-vectors-15": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><line x1=\"85.0\" y1=\"108.0\" x2=\"85.0\" y2=\"13.0\" class=\"su\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"85.0\" y=\"5.0\" class=\"tu ti\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"middle\">z</text><line x1=\"85.0\" y1=\"108.0\" x2=\"54.8\" y2=\"128.9\" class=\"su\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"85.0\" y1=\"108.0\" x2=\"140.0\" y2=\"108.0\" class=\"su\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M54.8,128.9 L59.2,128.8 L63.7,128.6 L68.4,128.3 L73.2,127.9 L78.1,127.3 L83.0,126.6 L87.9,125.8 L92.9,124.9 L97.7,123.9 L102.5,122.8 L107.2,121.6 L111.7,120.3 L116.1,118.9 L120.3,117.5 L124.2,116.0 L128.0,114.5 L131.4,112.9 L134.6,111.3 L137.5,109.6 L140.0,108.0\" class=\"sk\" stroke-width=\"1.4\" fill=\"none\"/><path d=\"M24.5,149.8 L33.3,149.7 L42.5,149.3 L51.9,148.6 L61.5,147.8 L71.2,146.6 L81.0,145.2 L90.9,143.6 L100.7,141.8 L110.4,139.8 L120.0,137.6 L129.4,135.1 L138.4,132.6 L147.2,129.8 L155.5,127.0 L163.5,124.0 L170.9,120.9 L177.8,117.8 L184.2,114.5 L189.9,111.3 L195.0,108.0\" class=\"sk\" stroke-width=\"1.4\" fill=\"none\"/><line x1=\"54.8\" y1=\"128.9\" x2=\"24.5\" y2=\"149.8\" class=\"sk\" stroke-width=\"1.4\"/><line x1=\"140.0\" y1=\"108.0\" x2=\"195.0\" y2=\"108.0\" class=\"sk\" stroke-width=\"1.4\"/><path d=\"M54.8,53.9 L59.2,53.8 L63.7,53.6 L68.4,53.3 L73.2,52.9 L78.1,52.3 L83.0,51.6 L87.9,50.8 L92.9,49.9 L97.7,48.9 L102.5,47.8 L107.2,46.6 L111.7,45.3 L116.1,43.9 L120.3,42.5 L124.2,41.0 L128.0,39.5 L131.4,37.9 L134.6,36.3 L137.5,34.6 L140.0,33.0\" class=\"sk\" stroke-width=\"1.4\" fill=\"none\"/><path d=\"M24.5,74.8 L33.3,74.7 L42.5,74.3 L51.9,73.6 L61.5,72.8 L71.2,71.6 L81.0,70.2 L90.9,68.6 L100.7,66.8 L110.4,64.8 L120.0,62.6 L129.4,60.1 L138.4,57.6 L147.2,54.8 L155.5,52.0 L163.5,49.0 L170.9,45.9 L177.8,42.8 L184.2,39.5 L189.9,36.3 L195.0,33.0\" class=\"sk\" stroke-width=\"1.4\" fill=\"none\"/><line x1=\"54.8\" y1=\"53.9\" x2=\"24.5\" y2=\"74.8\" class=\"sk\" stroke-width=\"1.4\"/><line x1=\"140.0\" y1=\"33.0\" x2=\"195.0\" y2=\"33.0\" class=\"sk\" stroke-width=\"1.4\"/><line x1=\"54.8\" y1=\"128.9\" x2=\"54.8\" y2=\"53.9\" class=\"sk\" stroke-width=\"1.4\"/><line x1=\"140.0\" y1=\"108.0\" x2=\"140.0\" y2=\"33.0\" class=\"sk\" stroke-width=\"1.4\"/><line x1=\"24.5\" y1=\"149.8\" x2=\"24.5\" y2=\"74.8\" class=\"sk\" stroke-width=\"1.4\"/><line x1=\"195.0\" y1=\"108.0\" x2=\"195.0\" y2=\"33.0\" class=\"sk\" stroke-width=\"1.4\"/><text x=\"214.0\" y=\"25.0\" class=\"tk\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">1 ≤ ρ ≤ 2 m</text><text x=\"214.0\" y=\"45.0\" class=\"tk\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">0 ≤ φ ≤ 90°</text><text x=\"214.0\" y=\"65.0\" class=\"tk\" font-size=\"11\" text-anchor=\"start\" dominant-baseline=\"middle\">0 ≤ z ≤ 3 m</text><text x=\"214.0\" y=\"95.0\" class=\"tk\" font-size=\"12\" text-anchor=\"start\" dominant-baseline=\"middle\">V = ?</text></svg>",
   "prob-vectors-16": "<svg viewBox=\"-24 -6 324 162\" role=\"img\" aria-label=\"Setup for this problem\"><circle cx=\"100.0\" cy=\"85.0\" r=\"62.0\" class=\"su\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"100.0\" y1=\"85.0\" x2=\"100.0\" y2=\"13.0\" class=\"su\" stroke-width=\"1\"/><ellipse cx=\"100.0\" cy=\"54.0\" rx=\"53.7\" ry=\"10.0\" class=\"su\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"3 3\"/><path d=\"M100.0,64.0 L102.8,64.0 L105.6,63.9 L108.4,63.9 L111.2,63.8 L113.9,63.7 L116.6,63.5 L119.2,63.3 L121.8,63.1 L124.4,62.9 L126.8,62.7 L129.2,62.4 L131.6,62.1 L133.8,61.8 L135.9,61.4 L138.0,61.1\" class=\"sb\" stroke-width=\"3\" fill=\"none\"/><line x1=\"100.0\" y1=\"85.0\" x2=\"100.0\" y2=\"54.0\" class=\"su\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"100.0\" y1=\"54.0\" x2=\"100.0\" y2=\"64.0\" class=\"sk\" stroke-width=\"1\"/><text x=\"114.0\" y=\"48.0\" class=\"tk\" font-size=\"10\" text-anchor=\"start\" dominant-baseline=\"middle\">R sin θ</text><text x=\"240.0\" y=\"40.0\" class=\"tk\" font-size=\"11\" text-anchor=\"end\" dominant-baseline=\"middle\">R = 2 m, θ = 60°</text><text x=\"240.0\" y=\"62.0\" class=\"tk\" font-size=\"11\" text-anchor=\"end\" dominant-baseline=\"middle\">φ: 0 → 45°</text><text x=\"240.0\" y=\"84.0\" class=\"tb\" font-size=\"11\" text-anchor=\"end\" dominant-baseline=\"middle\">arc = ?</text></svg>"
  },
  "tables": {
@@ -14455,7 +14455,7 @@
         ],
         [
          "Field of a disk",
-         "\\int \\frac{r\\,dr}{(r^2+a^2)^{3/2}} = -\\frac{1}{\\sqrt{r^2+a^2}}"
+         "\\int \\frac{\\rho\\,d\\rho}{(\\rho^2+a^2)^{3/2}} = -\\frac{1}{\\sqrt{\\rho^2+a^2}}"
         ],
         [
          "Log form",
@@ -14472,11 +14472,11 @@
        [
         [
          "Coax potential, capacitance, resistance",
-         "\\int_a^b \\frac{dr}{r} = \\ln\\frac{b}{a}"
+         "\\int_a^b \\frac{d\\rho}{\\rho} = \\ln\\frac{b}{a}"
         ],
         [
          "Cylindrical area element",
-         "\\int_0^{2\\pi}\\!\\!\\int_0^a r\\,dr\\,d\\phi = \\pi a^2"
+         "\\int_0^{2\\pi}\\!\\!\\int_0^a \\rho\\,d\\rho\\,d\\phi = \\pi a^2"
         ],
         [
          "Spherical shell, theta part",
@@ -14540,11 +14540,11 @@
        [
         [
          "Cartesian from cylindrical",
-         "x = r\\cos\\phi,\\quad y = r\\sin\\phi,\\quad z = z"
+         "x = \\rho\\cos\\phi,\\quad y = \\rho\\sin\\phi,\\quad z = z"
         ],
         [
          "Cylindrical from Cartesian",
-         "r = \\sqrt{x^2+y^2},\\quad \\phi = \\tan^{-1}\\frac{y}{x},\\quad z = z"
+         "\\rho = \\sqrt{x^2+y^2},\\quad \\phi = \\tan^{-1}\\frac{y}{x},\\quad z = z"
         ],
         [
          "Cartesian from spherical",
@@ -14556,7 +14556,7 @@
         ],
         [
          "Cylindrical from spherical",
-         "r = R\\sin\\theta,\\quad \\phi = \\phi,\\quad z = R\\cos\\theta"
+         "\\rho = R\\sin\\theta,\\quad \\phi = \\phi,\\quad z = R\\cos\\theta"
         ],
         [
          "Spherical from cylindrical",
@@ -14564,7 +14564,7 @@
         ],
         [
          "Ranges",
-         "r \\ge 0,\\quad R \\ge 0,\\quad 0 \\le \\theta \\le \\pi,\\quad 0 \\le \\phi < 2\\pi"
+         "\\rho \\ge 0,\\quad R \\ge 0,\\quad 0 \\le \\theta \\le \\pi,\\quad 0 \\le \\phi < 2\\pi"
         ],
         [
          "Finding φ",
@@ -14576,8 +14576,8 @@
        "Converting unit vectors",
        [
         [
-         "r̂",
-         "\\hat{\\mathbf{r}} = \\hat{\\mathbf{x}}\\cos\\phi + \\hat{\\mathbf{y}}\\sin\\phi"
+         "ρ̂",
+         "\\hat{\\boldsymbol{\\rho}} = \\hat{\\mathbf{x}}\\cos\\phi + \\hat{\\mathbf{y}}\\sin\\phi"
         ],
         [
          "φ̂",
@@ -14592,8 +14592,8 @@
          "\\hat{\\boldsymbol{\\theta}} = \\hat{\\mathbf{x}}\\cos\\theta\\cos\\phi + \\hat{\\mathbf{y}}\\cos\\theta\\sin\\phi - \\hat{\\mathbf{z}}\\sin\\theta"
         ],
         [
-         "x̂ and ŷ from r̂ and φ̂",
-         "\\hat{\\mathbf{x}} = \\hat{\\mathbf{r}}\\cos\\phi - \\hat{\\boldsymbol{\\phi}}\\sin\\phi,\\quad \\hat{\\mathbf{y}} = \\hat{\\mathbf{r}}\\sin\\phi + \\hat{\\boldsymbol{\\phi}}\\cos\\phi"
+         "x̂ and ŷ from ρ̂ and φ̂",
+         "\\hat{\\mathbf{x}} = \\hat{\\boldsymbol{\\rho}}\\cos\\phi - \\hat{\\boldsymbol{\\phi}}\\sin\\phi,\\quad \\hat{\\mathbf{y}} = \\hat{\\boldsymbol{\\rho}}\\sin\\phi + \\hat{\\boldsymbol{\\phi}}\\cos\\phi"
         ],
         [
          "x̂ from spherical",
@@ -14608,16 +14608,16 @@
          "\\hat{\\mathbf{z}} = \\hat{\\mathbf{R}}\\cos\\theta - \\hat{\\boldsymbol{\\theta}}\\sin\\theta"
         ],
         [
-         "R̂ and θ̂ from r̂ and ẑ",
-         "\\hat{\\mathbf{R}} = \\hat{\\mathbf{r}}\\sin\\theta + \\hat{\\mathbf{z}}\\cos\\theta,\\quad \\hat{\\boldsymbol{\\theta}} = \\hat{\\mathbf{r}}\\cos\\theta - \\hat{\\mathbf{z}}\\sin\\theta"
+         "R̂ and θ̂ from ρ̂ and ẑ",
+         "\\hat{\\mathbf{R}} = \\hat{\\boldsymbol{\\rho}}\\sin\\theta + \\hat{\\mathbf{z}}\\cos\\theta,\\quad \\hat{\\boldsymbol{\\theta}} = \\hat{\\boldsymbol{\\rho}}\\cos\\theta - \\hat{\\mathbf{z}}\\sin\\theta"
         ],
         [
-         "r̂ from R̂ and θ̂",
-         "\\hat{\\mathbf{r}} = \\hat{\\mathbf{R}}\\sin\\theta + \\hat{\\boldsymbol{\\theta}}\\cos\\theta"
+         "ρ̂ from R̂ and θ̂",
+         "\\hat{\\boldsymbol{\\rho}} = \\hat{\\mathbf{R}}\\sin\\theta + \\hat{\\boldsymbol{\\theta}}\\cos\\theta"
         ],
         [
          "Right-handed order",
-         "\\hat{\\mathbf{x}}\\times\\hat{\\mathbf{y}} = \\hat{\\mathbf{z}},\\quad \\hat{\\mathbf{r}}\\times\\hat{\\boldsymbol{\\phi}} = \\hat{\\mathbf{z}},\\quad \\hat{\\mathbf{R}}\\times\\hat{\\boldsymbol{\\theta}} = \\hat{\\boldsymbol{\\phi}}"
+         "\\hat{\\mathbf{x}}\\times\\hat{\\mathbf{y}} = \\hat{\\mathbf{z}},\\quad \\hat{\\boldsymbol{\\rho}}\\times\\hat{\\boldsymbol{\\phi}} = \\hat{\\mathbf{z}},\\quad \\hat{\\mathbf{R}}\\times\\hat{\\boldsymbol{\\theta}} = \\hat{\\boldsymbol{\\phi}}"
         ]
        ]
       ],
@@ -14630,7 +14630,7 @@
         ],
         [
          "Cylindrical",
-         "d\\mathbf{l} = \\hat{\\mathbf{r}}\\,dr + \\hat{\\boldsymbol{\\phi}}\\,r\\,d\\phi + \\hat{\\mathbf{z}}\\,dz"
+         "d\\mathbf{l} = \\hat{\\boldsymbol{\\rho}}\\,d\\rho + \\hat{\\boldsymbol{\\phi}}\\,\\rho\\,d\\phi + \\hat{\\mathbf{z}}\\,dz"
         ],
         [
          "Spherical",
@@ -14647,7 +14647,7 @@
         ],
         [
          "Cylindrical",
-         "ds_r = r\\,d\\phi\\,dz,\\quad ds_\\phi = dr\\,dz,\\quad ds_z = r\\,dr\\,d\\phi"
+         "ds_\\rho = \\rho\\,d\\phi\\,dz,\\quad ds_\\phi = d\\rho\\,dz,\\quad ds_z = \\rho\\,d\\rho\\,d\\phi"
         ],
         [
          "Spherical, on a sphere",
@@ -14668,7 +14668,7 @@
         ],
         [
          "Cylindrical",
-         "dv = r\\,dr\\,d\\phi\\,dz"
+         "dv = \\rho\\,d\\rho\\,d\\phi\\,dz"
         ],
         [
          "Spherical",
@@ -14744,7 +14744,7 @@
        [
         [
          "Gradient",
-         "\\nabla V = \\hat{\\mathbf{r}}\\frac{\\partial V}{\\partial r} + \\hat{\\boldsymbol{\\phi}}\\frac{1}{r}\\frac{\\partial V}{\\partial \\phi} + \\hat{\\mathbf{z}}\\frac{\\partial V}{\\partial z}"
+         "\\nabla V = \\hat{\\boldsymbol{\\rho}}\\frac{\\partial V}{\\partial \\rho} + \\hat{\\boldsymbol{\\phi}}\\frac{1}{\\rho}\\frac{\\partial V}{\\partial \\phi} + \\hat{\\mathbf{z}}\\frac{\\partial V}{\\partial z}"
         ],
         [
          "Directional derivative",
@@ -14757,7 +14757,7 @@
        [
         [
          "Divergence",
-         "\\nabla\\cdot\\mathbf{A} = \\frac{1}{r}\\frac{\\partial (rA_r)}{\\partial r} + \\frac{1}{r}\\frac{\\partial A_\\phi}{\\partial \\phi} + \\frac{\\partial A_z}{\\partial z}"
+         "\\nabla\\cdot\\mathbf{A} = \\frac{1}{\\rho}\\frac{\\partial (\\rho A_\\rho)}{\\partial \\rho} + \\frac{1}{\\rho}\\frac{\\partial A_\\phi}{\\partial \\phi} + \\frac{\\partial A_z}{\\partial z}"
         ]
        ]
       ],
@@ -14766,7 +14766,7 @@
        [
         [
          "Curl",
-         "\\begin{aligned}\\nabla\\times\\mathbf{A} &= \\hat{\\mathbf{r}}\\left(\\frac{1}{r}\\frac{\\partial A_z}{\\partial \\phi} - \\frac{\\partial A_\\phi}{\\partial z}\\right)\\\\ &\\quad + \\hat{\\boldsymbol{\\phi}}\\left(\\frac{\\partial A_r}{\\partial z} - \\frac{\\partial A_z}{\\partial r}\\right)\\\\ &\\quad + \\hat{\\mathbf{z}}\\,\\frac{1}{r}\\left(\\frac{\\partial (rA_\\phi)}{\\partial r} - \\frac{\\partial A_r}{\\partial \\phi}\\right)\\end{aligned}"
+         "\\begin{aligned}\\nabla\\times\\mathbf{A} &= \\hat{\\boldsymbol{\\rho}}\\left(\\frac{1}{\\rho}\\frac{\\partial A_z}{\\partial \\phi} - \\frac{\\partial A_\\phi}{\\partial z}\\right)\\\\ &\\quad + \\hat{\\boldsymbol{\\phi}}\\left(\\frac{\\partial A_\\rho}{\\partial z} - \\frac{\\partial A_z}{\\partial \\rho}\\right)\\\\ &\\quad + \\hat{\\mathbf{z}}\\,\\frac{1}{\\rho}\\left(\\frac{\\partial (\\rho A_\\phi)}{\\partial \\rho} - \\frac{\\partial A_\\rho}{\\partial \\phi}\\right)\\end{aligned}"
         ]
        ]
       ],
@@ -14775,7 +14775,7 @@
        [
         [
          "Laplacian",
-         "\\nabla^2 V = \\frac{1}{r}\\frac{\\partial}{\\partial r}\\left(r\\frac{\\partial V}{\\partial r}\\right) + \\frac{1}{r^2}\\frac{\\partial^2 V}{\\partial \\phi^2} + \\frac{\\partial^2 V}{\\partial z^2}"
+         "\\nabla^2 V = \\frac{1}{\\rho}\\frac{\\partial}{\\partial \\rho}\\left(\\rho\\frac{\\partial V}{\\partial \\rho}\\right) + \\frac{1}{\\rho^2}\\frac{\\partial^2 V}{\\partial \\phi^2} + \\frac{\\partial^2 V}{\\partial z^2}"
         ]
        ]
       ],
@@ -14783,12 +14783,12 @@
        "Laplacian of a vector",
        [
         [
-         "r̂ part",
-         "(\\nabla^2\\mathbf{A})_r = \\nabla^2 A_r - \\frac{A_r}{r^2} - \\frac{2}{r^2}\\frac{\\partial A_\\phi}{\\partial \\phi}"
+         "ρ̂ part",
+         "(\\nabla^2\\mathbf{A})_\\rho = \\nabla^2 A_\\rho - \\frac{A_\\rho}{\\rho^2} - \\frac{2}{\\rho^2}\\frac{\\partial A_\\phi}{\\partial \\phi}"
         ],
         [
          "φ̂ part",
-         "(\\nabla^2\\mathbf{A})_\\phi = \\nabla^2 A_\\phi - \\frac{A_\\phi}{r^2} + \\frac{2}{r^2}\\frac{\\partial A_r}{\\partial \\phi}"
+         "(\\nabla^2\\mathbf{A})_\\phi = \\nabla^2 A_\\phi - \\frac{A_\\phi}{\\rho^2} + \\frac{2}{\\rho^2}\\frac{\\partial A_\\rho}{\\partial \\phi}"
         ],
         [
          "ẑ part",
@@ -14900,7 +14900,7 @@
         ],
         [
          "Right-hand cycles",
-         "\\hat{\\mathbf{x}}\\times\\hat{\\mathbf{y}} = \\hat{\\mathbf{z}},\\quad \\hat{\\mathbf{r}}\\times\\hat{\\boldsymbol{\\phi}} = \\hat{\\mathbf{z}},\\quad \\hat{\\mathbf{R}}\\times\\hat{\\boldsymbol{\\theta}} = \\hat{\\boldsymbol{\\phi}}"
+         "\\hat{\\mathbf{x}}\\times\\hat{\\mathbf{y}} = \\hat{\\mathbf{z}},\\quad \\hat{\\boldsymbol{\\rho}}\\times\\hat{\\boldsymbol{\\phi}} = \\hat{\\mathbf{z}},\\quad \\hat{\\mathbf{R}}\\times\\hat{\\boldsymbol{\\theta}} = \\hat{\\boldsymbol{\\phi}}"
         ],
         [
          "Scalar triple product",
@@ -15323,7 +15323,7 @@
         ],
         [
          "Infinite line charge",
-         "\\mathbf{E} = \\frac{\\rho_\\ell}{2\\pi\\varepsilon r}\\,\\hat{\\mathbf{r}}"
+         "\\mathbf{E} = \\frac{\\rho_\\ell}{2\\pi\\varepsilon \\rho}\\,\\hat{\\boldsymbol{\\rho}}"
         ],
         [
          "Infinite sheet of charge",
@@ -15645,15 +15645,15 @@
        [
         [
          "Infinite straight wire",
-         "\\mathbf{H} = \\hat{\\boldsymbol{\\phi}}\\,\\frac{I}{2\\pi r}"
+         "\\mathbf{H} = \\hat{\\boldsymbol{\\phi}}\\,\\frac{I}{2\\pi \\rho}"
         ],
         [
          "Finite wire segment",
-         "\\mathbf{H} = \\hat{\\boldsymbol{\\phi}}\\,\\frac{I}{4\\pi r}\\left(\\cos\\theta_1 - \\cos\\theta_2\\right)"
+         "\\mathbf{H} = \\hat{\\boldsymbol{\\phi}}\\,\\frac{I}{4\\pi \\rho}\\left(\\cos\\theta_1 - \\cos\\theta_2\\right)"
         ],
         [
          "Segment of length ℓ, at its midpoint plane",
-         "\\mathbf{H} = \\hat{\\boldsymbol{\\phi}}\\,\\frac{I\\ell}{2\\pi r\\sqrt{4r^2 + \\ell^2}}"
+         "\\mathbf{H} = \\hat{\\boldsymbol{\\phi}}\\,\\frac{I\\ell}{2\\pi \\rho\\sqrt{4\\rho^2 + \\ell^2}}"
         ],
         [
          "Loop on its axis, radius a",
@@ -15669,15 +15669,15 @@
         ],
         [
          "Toroid, inside",
-         "\\mathbf{H} = \\hat{\\boldsymbol{\\phi}}\\,\\frac{NI}{2\\pi r}"
+         "\\mathbf{H} = \\hat{\\boldsymbol{\\phi}}\\,\\frac{NI}{2\\pi \\rho}"
         ],
         [
          "Coax, inside the inner conductor",
-         "\\mathbf{H} = \\hat{\\boldsymbol{\\phi}}\\,\\frac{Ir}{2\\pi a^2}\\quad (r \\le a)"
+         "\\mathbf{H} = \\hat{\\boldsymbol{\\phi}}\\,\\frac{I\\rho}{2\\pi a^2}\\quad (\\rho \\le a)"
         ],
         [
          "Coax, between conductors",
-         "\\mathbf{H} = \\hat{\\boldsymbol{\\phi}}\\,\\frac{I}{2\\pi r}\\quad (a \\le r \\le b)"
+         "\\mathbf{H} = \\hat{\\boldsymbol{\\phi}}\\,\\frac{I}{2\\pi \\rho}\\quad (a \\le \\rho \\le b)"
         ],
         [
          "Infinite current sheet",
@@ -15728,7 +15728,7 @@
         ],
         [
          "Toroid, thin",
-         "L = \\frac{\\mu N^2 A}{2\\pi r}"
+         "L = \\frac{\\mu N^2 A}{2\\pi \\rho}"
         ],
         [
          "Energy in an inductor",

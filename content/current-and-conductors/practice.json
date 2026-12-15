@@ -88,12 +88,12 @@
    "id": "conductors-04",
    "difficulty": 2,
    "title": "Current from a nonuniform current density",
-   "prompt": "In a wire of radius $a=1\\ \\mathrm{mm}$, $\\mathbf{J}=\\hat{\\mathbf{z}}\\,J_0\\left(1-\\dfrac{r}{a}\\right)$ with $J_0=2\\times10^6\\ \\mathrm{A/m^2}$. Find the total current.",
+   "prompt": "In a wire of radius $a=1\\ \\mathrm{mm}$, $\\mathbf{J}=\\hat{\\mathbf{z}}\\,J_0\\left(1-\\dfrac{\\rho}{a}\\right)$ with $J_0=2\\times10^6\\ \\mathrm{A/m^2}$. Find the total current.",
    "hints": [
-    "$d\\mathbf{s}=\\hat{\\mathbf{z}}\\,r\\,dr\\,d\\phi$ on the cross-section."
+    "$d\\mathbf{s}=\\hat{\\mathbf{z}}\\,\\rho\\,d\\rho\\,d\\phi$ on the cross-section."
    ],
    "steps": [
-    "$$I=\\int_0^{2\\pi}\\!\\!\\int_0^aJ_0\\left(1-\\frac{r}{a}\\right)r\\,dr\\,d\\phi=2\\pi J_0\\left(\\frac{a^2}{2}-\\frac{a^2}{3}\\right)=\\frac{\\pi J_0a^2}{3}$$",
+    "$$I=\\int_0^{2\\pi}\\!\\!\\int_0^aJ_0\\left(1-\\frac{\\rho}{a}\\right)\\rho\\,d\\rho\\,d\\phi=2\\pi J_0\\left(\\frac{a^2}{2}-\\frac{a^2}{3}\\right)=\\frac{\\pi J_0a^2}{3}$$",
     "$$I=\\frac{\\pi(2\\times10^6)(10^{-3})^2}{3}=2.09\\ \\mathrm{A}$$"
    ],
    "answers": [
@@ -143,11 +143,11 @@
    "title": "Leakage through a coax dielectric",
    "prompt": "A coax has $a=1\\ \\mathrm{mm}$, $b=4\\ \\mathrm{mm}$, and a slightly lossy filling with $\\sigma=10^{-4}\\ \\mathrm{S/m}$. Find the leakage conductance per meter and the leakage resistance of a $1\\ \\mathrm{m}$ length.",
    "hints": [
-    "A leakage current $I$ per meter spreads out radially: $J_r=\\dfrac{I}{2\\pi r}$.",
-    "Find $E_r=J_r/\\sigma$, integrate from $a$ to $b$ for $V$, then $G'=I/V$."
+    "A leakage current $I$ per meter spreads out radially: $J_\\rho=\\dfrac{I}{2\\pi \\rho}$.",
+    "Find $E_\\rho=J_\\rho/\\sigma$, integrate from $a$ to $b$ for $V$, then $G'=I/V$."
    ],
    "steps": [
-    "$$V=\\int_a^b\\frac{I}{2\\pi\\sigma r}\\,dr=\\frac{I}{2\\pi\\sigma}\\ln\\frac{b}{a}$$",
+    "$$V=\\int_a^b\\frac{I}{2\\pi\\sigma \\rho}\\,d\\rho=\\frac{I}{2\\pi\\sigma}\\ln\\frac{b}{a}$$",
     "$$G'=\\frac{I}{V}=\\frac{2\\pi\\sigma}{\\ln(b/a)}$$",
     "$$G'=\\frac{2\\pi(10^{-4})}{\\ln4}=453\\ \\mathrm{\\mu S/m}$$",
     "$$R=\\frac{1}{G'\\ell}=2.21\\ \\mathrm{k\\Omega}$$"

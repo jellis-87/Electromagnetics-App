@@ -339,13 +339,13 @@
    "id": "calculus-13",
    "difficulty": 2,
    "title": "Charge on a disk, in polar coordinates",
-   "prompt": "A disk of radius $a=10\\ \\mathrm{cm}$ carries surface charge $\\rho_s=r\\ \\mathrm{C/m^2}$ ($r$ in metres). Find the total charge.",
+   "prompt": "A disk of radius $a=10\\ \\mathrm{cm}$ carries surface charge $\\rho_s=\\rho\\ \\mathrm{C/m^2}$ ($\\rho$ in metres). Find the total charge.",
    "hints": [
-    "$dA=r\\,dr\\,d\\phi$: do not forget the $r$.",
-    "$Q=\\int_0^{2\\pi}\\int_0^a\\rho_s\\,r\\,dr\\,d\\phi$."
+    "$dA=\\rho\\,d\\rho\\,d\\phi$: do not forget the $\\rho$.",
+    "$Q=\\int_0^{2\\pi}\\int_0^a\\rho_s\\,\\rho\\,d\\rho\\,d\\phi$."
    ],
    "steps": [
-    "$$Q=\\int_0^{2\\pi}\\!\\!\\int_0^a r\\cdot r\\,dr\\,d\\phi=2\\pi\\frac{a^3}{3}$$",
+    "$$Q=\\int_0^{2\\pi}\\!\\!\\int_0^a \\rho\\cdot \\rho\\,d\\rho\\,d\\phi=2\\pi\\frac{a^3}{3}$$",
     "$$Q=\\frac{2\\pi(0.1)^3}{3}=2.09\\ \\mathrm{mC}$$"
    ],
    "answers": [

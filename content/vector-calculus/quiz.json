@@ -96,13 +96,13 @@
    "id": "quiz-vectors-07",
    "question": "The point $(x,y)=(3,4)$ has cylindrical coordinates",
    "choices": [
-    "$r=5,\\ \\phi=53.1^\\circ$",
-    "$r=7,\\ \\phi=53.1^\\circ$",
-    "$r=5,\\ \\phi=36.9^\\circ$",
-    "$r=25,\\ \\phi=53.1^\\circ$"
+    "$\\rho=5,\\ \\phi=53.1^\\circ$",
+    "$\\rho=7,\\ \\phi=53.1^\\circ$",
+    "$\\rho=5,\\ \\phi=36.9^\\circ$",
+    "$\\rho=25,\\ \\phi=53.1^\\circ$"
    ],
    "answer": 0,
-   "explain": "$r=\\sqrt{x^2+y^2}$, $\\phi=\\tan^{-1}(y/x)$.",
+   "explain": "$\\rho=\\sqrt{x^2+y^2}$, $\\phi=\\tan^{-1}(y/x)$.",
    "topics": [
     "vectors"
    ]
@@ -126,13 +126,13 @@
    "id": "quiz-vectors-09",
    "question": "Which unit vector changes direction from point to point?",
    "choices": [
-    "$\\hat{\\mathbf{r}}$ (cylindrical)",
+    "$\\hat{\\boldsymbol{\\rho}}$ (cylindrical)",
     "$\\hat{\\mathbf{x}}$",
     "$\\hat{\\mathbf{z}}$",
     "$\\hat{\\mathbf{y}}$"
    ],
    "answer": 0,
-   "explain": "$\\hat{\\mathbf{r}}$ points away from the $z$ axis, so it depends on $\\phi$.",
+   "explain": "$\\hat{\\boldsymbol{\\rho}}$ points away from the $z$ axis, so it depends on $\\phi$.",
    "topics": [
     "vectors"
    ]

@@ -111,13 +111,13 @@
    "id": "quiz-calculus-08",
    "question": "To integrate over a disk in polar coordinates, $dA=$",
    "choices": [
-    "$r\\,dr\\,d\\phi$",
-    "$dr\\,d\\phi$",
-    "$r^2\\,dr\\,d\\phi$",
-    "$dr\\,d\\phi/r$"
+    "$\\rho\\,d\\rho\\,d\\phi$",
+    "$d\\rho\\,d\\phi$",
+    "$\\rho^2\\,d\\rho\\,d\\phi$",
+    "$d\\rho\\,d\\phi/\\rho$"
    ],
    "answer": 0,
-   "explain": "A patch has sides $dr$ and $r\\,d\\phi$.",
+   "explain": "A patch has sides $d\\rho$ and $\\rho\\,d\\phi$.",
    "topics": [
     "calculus"
    ]
