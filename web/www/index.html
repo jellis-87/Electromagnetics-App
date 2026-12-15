@@ -36,6 +36,12 @@ select.btn{font-size:16px}
 .topics button[aria-selected="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}.topics.sub{margin-top:8px}.topics.sub button{font-size:.82rem;padding:4px 12px}.topics.sub button[aria-selected="true"]{background:var(--accent,var(--fg));border-color:var(--accent,var(--fg))}.topics.sub[hidden]{display:none}
 .tabs{display:flex;gap:6px;margin:12px calc(-1 * max(16px,env(safe-area-inset-left,0px))) 0;padding:8px max(16px,env(safe-area-inset-left,0px));overflow-x:auto;position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .tabs::-webkit-scrollbar{display:none}
+.tabs[hidden]{display:none}
+.tabs .tg{align-self:center;flex:none;font:700 .7rem var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted,var(--fg));opacity:.75;padding:0 2px 0 10px;white-space:nowrap}
+.tabs .tg:first-child{padding-left:0}.tabs .tg[hidden]{display:none}
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:16px;padding:4px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.cats button{font:700 .95rem var(--f-body);border:0;background:none;color:var(--fg);border-radius:8px;padding:8px 4px;min-height:40px;cursor:pointer}
+.cats button[aria-selected="true"]{background:var(--accent);color:var(--accent-ink)}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
 .tabs button{border-radius:6px;font-size:.9rem;padding:8px 12px;min-height:40px}
 .tabs button[aria-selected="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
@@ -153,10 +159,16 @@ html.embed .wrap{padding-block:8px 32px}
 <header>
   <h1>Electromagnetics</h1>
   <p>Interactive widgets, flashcards, quizzes and practice problems for electromagnetics. Change any value and the plot redraws. Lossless lines unless a widget says otherwise; load sits at $z=0$ and the source at $z=-\ell$, as in class.</p>
+  <div class="cats" role="tablist" aria-label="Section" id="cats">
+    <button role="tab" data-c="widgets">Widgets</button>
+    <button role="tab" data-c="tables">Tables</button>
+    <button role="tab" data-c="study">Study</button>
+    <button role="tab" data-c="glossary">Glossary</button>
+  </div>
   <div class="topics" role="tablist" aria-label="Unit" id="topics"></div>
   <div class="topics sub" role="tablist" aria-label="Topic in this unit" id="subtopics" hidden></div>
 </header>
-  <nav class="tabs" role="tablist" aria-label="Widget" id="tabs">
+  <nav class="tabs" role="tablist" aria-label="Page" id="tabs">
     <button role="tab" data-t="waves">Standing waves</button>
     <button role="tab" data-t="calc">Line calculator</button>
     <button role="tab" data-t="smith">Smith chart</button>
@@ -931,7 +943,7 @@ const niceTicks=(lo,hi,n=5)=>{const span=hi-lo||1;const raw=span/n;const p=Math.
 /* tabs */
 const tabs=[...document.querySelectorAll("#tabs button")];
 const draws={};
-function show(t){if(!$(t))t="waves";const tb=tabs.find(b=>b.dataset.t===t);if(tb&&tb.hidden&&!EMBED)t=tabs.find(b=>!b.hidden).dataset.t;tabs.forEach(b=>b.setAttribute("aria-selected",b.dataset.t===t));document.querySelectorAll("section.w").forEach(s=>s.hidden=s.id!==t);if(!EMBED)try{localStorage.setItem("ece343-tab",t)}catch(e){}draws[t]&&draws[t]();const b=tabs.find(x=>x.dataset.t===t);b&&b.scrollIntoView({block:"nearest",inline:"nearest"})}
+function show(t){if(!$(t))t="waves";if(!EMBED){setCat(catOf(t));const tb=tabs.find(b=>b.dataset.t===t);if(tb&&tb.hidden)t=(tabs.find(b=>!b.hidden)||tb).dataset.t;lastIn[catOf(t)]=t}tabs.forEach(b=>b.setAttribute("aria-selected",b.dataset.t===t));document.querySelectorAll("section.w").forEach(s=>s.hidden=s.id!==t);if(!EMBED)try{localStorage.setItem("ece343-tab",t)}catch(e){}draws[t]&&draws[t]();const b=tabs.find(x=>x.dataset.t===t);b&&b.scrollIntoView({block:"nearest",inline:"nearest"})}
 tabs.forEach(b=>b.onclick=()=>show(b.dataset.t));
 
 /* ---------------- STANDING WAVES ---------------- */
@@ -2161,6 +2173,8 @@ const TOPIC=Object.fromEntries(DATA.topics.map(t=>[t.id,t]));
 const GROUPS=DATA.groups||[],GROUP_OF={};
 GROUPS.forEach(g=>{TOPIC[g.id]={...g,available:true,members:g.topics};g.topics.forEach(t=>GROUP_OF[t]=g.id)});
 let topic=null;                                    // null = all topics
+let cat="widgets";const lastIn={};
+const catOf=t=>t==="glossary"?"glossary":["cards","quiz","practice"].includes(t)?"study":DATA.widgets[t]&&DATA.widgets[t].table?"tables":"widgets";
 const inTopic=x=>{if(!topic)return true;const m=TOPIC[topic].members||[topic];return (x.topics||[]).some(t=>m.includes(t))};
 const tname=id=>TOPIC[id]?TOPIC[id].title:id;
 const native=m=>{try{if(window.webkit&&webkit.messageHandlers&&webkit.messageHandlers.app){webkit.messageHandlers.app.postMessage(m);return true}}catch(e){}return false};
@@ -2228,7 +2242,7 @@ $("gl-q").addEventListener("input",glRender);draws.glossary=glRender;
 /* boot */
 function setTopic(id){topic=TOPIC[id]&&TOPIC[id].available?id:null;
   renderTopicBars();
-  tabs.forEach(b=>{const w=DATA.widgets[b.dataset.t];b.hidden=!!(topic&&w&&!TOPIC[topic].widgets.includes(b.dataset.t))});
+  setCat(cat);
   if(!EMBED)try{localStorage.setItem("ece343-topic",topic||"")}catch(e){}
   fcPile=[];fcHist=[];prOpen=null;qzSet=[]}
 // Unit bar (All + one button per unit) and, once a unit is picked, a second bar with its topics.
@@ -2239,11 +2253,21 @@ function renderTopicBars(){
   sub.innerHTML=g?`<button role="tab" data-topic="${g}" aria-selected="${topic===g}">Whole unit</button>`+TOPIC[g].topics.filter(t=>TOPIC[t]&&TOPIC[t].available).map(t=>`<button role="tab" data-topic="${t}" aria-selected="${topic===t}">${esc(TOPIC[t].title)}</button>`).join(""):"";
   document.querySelectorAll("#topics button,#subtopics button").forEach(b=>b.onclick=()=>{setTopic(b.dataset.topic);const cur=tabs.find(x=>x.getAttribute("aria-selected")==="true");show(cur&&!cur.hidden?cur.dataset.t:tabs.find(x=>!x.hidden).dataset.t)});
 }
+// Sections: widgets, reference tables, study tools and the glossary each get their own set of tabs.
+function setCat(c){cat=c;
+  tabs.forEach(b=>{const t=b.dataset.t,w=DATA.widgets[t];b.hidden=catOf(t)!==c||!!(topic&&w&&!TOPIC[topic].widgets.includes(t))});
+  // Unit labels between widget groups, shown only when every unit is listed.
+  document.querySelectorAll("#tabs .tg").forEach(l=>{let n=l.nextElementSibling,any=false;while(n&&!n.classList.contains("tg")){if(!n.hidden)any=true;n=n.nextElementSibling}l.hidden=!any||!!topic||c!=="widgets"});
+  $("tabs").hidden=tabs.filter(b=>!b.hidden).length<2&&c==="glossary";
+  document.querySelectorAll("#cats button").forEach(b=>b.setAttribute("aria-selected",b.dataset.c===c))}
 // Widget tabs follow unit order (each unit's widgets, its table last); study tabs stay where they are.
 {const order=[];GROUPS.forEach(g=>g.widgets.forEach(w=>{if(!order.includes(w))order.push(w)}));
  const wt=tabs.filter(b=>DATA.widgets[b.dataset.t]),anchor=wt.length?wt[wt.length-1].nextSibling:null,bar=$("tabs");
  order.map(w=>wt.find(b=>b.dataset.t===w)).filter(Boolean).concat(wt.filter(b=>!order.includes(b.dataset.t))).forEach(b=>bar.insertBefore(b,anchor));
+ const seen=new Set();GROUPS.forEach(g=>{const first=g.widgets.map(w=>wt.find(b=>b.dataset.t===w&&!DATA.widgets[w].table&&!seen.has(w))).find(Boolean);
+   g.widgets.forEach(w=>seen.add(w));if(!first)return;const l=document.createElement("span");l.className="tg";l.textContent=g.title;l.setAttribute("aria-hidden","true");bar.insertBefore(l,first)});
  tabs.sort((a,b)=>a.compareDocumentPosition(b)&Node.DOCUMENT_POSITION_FOLLOWING?-1:1)}
+document.querySelectorAll("#cats button").forEach(b=>b.onclick=()=>{const c=b.dataset.c;setCat(c);const l=lastIn[c],tb=l&&tabs.find(x=>x.dataset.t===l);show(tb&&!tb.hidden?l:(tabs.find(x=>!x.hidden)||tabs.find(x=>catOf(x.dataset.t)===c)).dataset.t)});
 function route(){
   const [tab,...kv]=(location.hash||"").slice(1).split("&");const q=Object.fromEntries(kv.map(x=>x.split("=").map(decodeURIComponent)));
   EMBED=EMBED||q.embed==="1";document.documentElement.classList.toggle("embed",EMBED);
