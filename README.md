@@ -19,7 +19,7 @@ Everything is labeled by topic, not by textbook chapter. Each card, problem and 
 | Topic | Widgets |
 | --- | --- |
 | Trigonometry and geometry review | Unit circle, Triangle solver |
-| Calculus review | Derivatives and integrals, Partial derivatives |
+| Calculus review | Derivatives and integrals, Partial derivatives, Derivative and integral tables |
 | Fields and phasors | Phasor rotator, Traveling wave |
 | Transmission lines | Line calculator, Line parameters |
 | Reflection and standing waves | Standing waves, Line calculator |

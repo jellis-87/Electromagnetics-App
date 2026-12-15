@@ -22,7 +22,8 @@
    "blurb": "Derivatives, partial derivatives and integration techniques used throughout the course.",
    "widgets": [
     "calcviz",
-    "partials"
+    "partials",
+    "calctable"
    ],
    "available": true,
    "counts": {
@@ -377,6 +378,10 @@
   },
   "partials": {
    "title": "Partial derivatives",
+   "topic": "calculus"
+  },
+  "calctable": {
+   "title": "Derivative and integral tables",
    "topic": "calculus"
   }
  },
