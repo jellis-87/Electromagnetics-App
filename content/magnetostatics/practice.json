@@ -56,7 +56,7 @@
    "title": "Field of a long wire",
    "prompt": "A long straight wire carries $10\\ \\mathrm{A}$. Find $H$ and $B$ in air $5\\ \\mathrm{cm}$ from it, and compare $B$ with Earth's field of about $50\\ \\mu\\mathrm{T}$.",
    "hints": [
-    "$H=\\dfrac{I}{2\\pi r}$ and $B=\\mu_0H$."
+    "$H=\\dfrac{I}{2\\pi \\rho}$ and $B=\\mu_0H$."
    ],
    "steps": [
     "$$H=\\frac{10}{2\\pi(0.05)}=31.8\\ \\mathrm{A/m}$$",
@@ -85,7 +85,7 @@
    "title": "Finite wire segment",
    "prompt": "A straight wire $1\\ \\mathrm{m}$ long carries $2\\ \\mathrm{A}$. Find $H$ at a point $20\\ \\mathrm{cm}$ from its midpoint, on the perpendicular bisector. How much does treating it as infinitely long overestimate the field?",
    "hints": [
-    "$H=\\dfrac{I}{4\\pi r}(\\cos\\alpha_1-\\cos\\alpha_2)$.",
+    "$H=\\dfrac{I}{4\\pi \\rho}(\\cos\\alpha_1-\\cos\\alpha_2)$.",
     "By symmetry $\\cos\\alpha_1=-\\cos\\alpha_2=\\dfrac{0.5}{\\sqrt{0.5^2+0.2^2}}$."
    ],
    "steps": [
@@ -207,15 +207,15 @@
    "id": "magnetostatics-08",
    "difficulty": 2,
    "title": "Ampère's law in a coax",
-   "prompt": "A coax has a solid inner conductor of radius $1\\ \\mathrm{mm}$ carrying $5\\ \\mathrm{A}$ (spread uniformly) and a thin outer conductor at $4\\ \\mathrm{mm}$ carrying the $5\\ \\mathrm{A}$ return. Find $H$ at $r=0.5\\ \\mathrm{mm}$, $3\\ \\mathrm{mm}$ and $6\\ \\mathrm{mm}$.",
+   "prompt": "A coax has a solid inner conductor of radius $1\\ \\mathrm{mm}$ carrying $5\\ \\mathrm{A}$ (spread uniformly) and a thin outer conductor at $4\\ \\mathrm{mm}$ carrying the $5\\ \\mathrm{A}$ return. Find $H$ at $\\rho=0.5\\ \\mathrm{mm}$, $3\\ \\mathrm{mm}$ and $6\\ \\mathrm{mm}$.",
    "hints": [
-    "Use circles of radius $r$: $H(2\\pi r)=I_{\\mathrm{enc}}$.",
-    "Inside the inner conductor $I_{\\mathrm{enc}}=I\\,r^2/a^2$. Outside everything, the currents cancel."
+    "Use circles of radius $\\rho$: $H(2\\pi \\rho)=I_{\\mathrm{enc}}$.",
+    "Inside the inner conductor $I_{\\mathrm{enc}}=I\\,\\rho^2/a^2$. Outside everything, the currents cancel."
    ],
    "steps": [
-    "$$r=0.5\\ \\mathrm{mm}:\\ H=\\frac{Ir}{2\\pi a^2}=398\\ \\mathrm{A/m}$$",
-    "$$r=3\\ \\mathrm{mm}:\\ H=\\frac{I}{2\\pi r}=265\\ \\mathrm{A/m}$$",
-    "$$r=6\\ \\mathrm{mm}:\\ I_{\\mathrm{enc}}=5-5=0\\ \\Rightarrow\\ H=0$$",
+    "$$\\rho=0.5\\ \\mathrm{mm}:\\ H=\\frac{I\\rho}{2\\pi a^2}=398\\ \\mathrm{A/m}$$",
+    "$$\\rho=3\\ \\mathrm{mm}:\\ H=\\frac{I}{2\\pi \\rho}=265\\ \\mathrm{A/m}$$",
+    "$$\\rho=6\\ \\mathrm{mm}:\\ I_{\\mathrm{enc}}=5-5=0\\ \\Rightarrow\\ H=0$$",
     "A coax keeps its magnetic field inside, which is why it doesn't radiate or pick up interference."
    ],
    "answers": [
@@ -247,7 +247,7 @@
     "A circle inside the core links the current $NI$; one outside links zero net current."
    ],
    "steps": [
-    "$$H(2\\pi r)=NI\\ \\Rightarrow\\ H=\\frac{(200)(1)}{2\\pi(0.05)}=637\\ \\mathrm{A/m}$$",
+    "$$H(2\\pi \\rho)=NI\\ \\Rightarrow\\ H=\\frac{(200)(1)}{2\\pi(0.05)}=637\\ \\mathrm{A/m}$$",
     "Outside, a loop links each turn twice (going up and coming down), so $I_{\\mathrm{enc}}=0$ and $H=0$."
    ],
    "answers": [

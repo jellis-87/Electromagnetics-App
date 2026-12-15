@@ -8,23 +8,23 @@ EPS0=8.854187817e-12; MU0=4e-7*math.pi; ETA0=math.sqrt(MU0/EPS0)
 T=["time-varying"]
 
 C=[
-("Faraday's law, integral form?",D(r"V_{\mathrm{emf}}=\oint_C\mathbf{E}\cdot d\mathbf{l}=-\frac{d\Phi}{dt}=-\frac{d}{dt}\int_S\mathbf{B}\cdot d\mathbf{s}"),"equation",T),
-("Faraday's law, differential form?",D(r"\nabla\times\mathbf{E}=-\frac{\partial\mathbf{B}}{\partial t}"),"equation",T),
-("EMF of a coil with $N$ turns?",D(r"V_{\mathrm{emf}}=-N\frac{d\Phi}{dt}"),"equation",T),
+("What is Faraday's law in integral form?",D(r"V_{\mathrm{emf}}=\oint_C\mathbf{E}\cdot d\mathbf{l}=-\frac{d\Phi}{dt}=-\frac{d}{dt}\int_S\mathbf{B}\cdot d\mathbf{s}"),"equation",T),
+("What is Faraday's law in differential form?",D(r"\nabla\times\mathbf{E}=-\frac{\partial\mathbf{B}}{\partial t}"),"equation",T),
+("What EMF is induced in a coil with $N$ turns?",D(r"V_{\mathrm{emf}}=-N\frac{d\Phi}{dt}"),"equation",T),
 ("What does Lenz's law say?","The induced current flows so that its own magnetic field opposes the change in flux. That is the minus sign in Faraday's law.","concept",T),
-("Three ways to change the flux through a loop?","Change $\\mathbf{B}$ in time (transformer EMF), move or deform the loop in a static $\\mathbf{B}$ (motional EMF), or both.","concept",T),
-("Motional EMF of a conductor moving through $\\mathbf{B}$?",D(r"V_{\mathrm{emf}}=\oint(\mathbf{u}\times\mathbf{B})\cdot d\mathbf{l}")+"For a bar of length $\\ell$ moving at $u$ across $B$: $V=uB\\ell$.","equation",T),
-("Peak EMF of a loop spinning at $\\omega$ in a uniform field?",D(r"V_{\mathrm{peak}}=NBA\omega"),"equation",T),
-("Ideal transformer voltage and current ratios?",D(r"\frac{V_1}{V_2}=\frac{N_1}{N_2},\qquad\frac{I_1}{I_2}=\frac{N_2}{N_1}"),"equation",T),
-("Displacement current density?",D(r"\mathbf{J}_d=\frac{\partial\mathbf{D}}{\partial t}\ \xrightarrow{\text{phasor}}\ j\omega\varepsilon\mathbf{E}"),"equation",T),
-("Ampère's law with Maxwell's correction?",D(r"\nabla\times\mathbf{H}=\mathbf{J}+\frac{\partial\mathbf{D}}{\partial t}"),"equation",T),
+("In what ways can the magnetic flux through a loop change?","Change $\\mathbf{B}$ in time (transformer EMF), move or deform the loop in a static $\\mathbf{B}$ (motional EMF), or both.","concept",T),
+("What is the motional EMF of a conductor moving through $\\mathbf{B}$?",D(r"V_{\mathrm{emf}}=\oint(\mathbf{u}\times\mathbf{B})\cdot d\mathbf{l}")+"For a bar of length $\\ell$ moving at $u$ across $B$: $V=uB\\ell$.","equation",T),
+("What is the peak EMF of a coil spinning at $\\omega$ in a uniform field?",D(r"V_{\mathrm{peak}}=NBA\omega"),"equation",T),
+("What are the voltage and current ratios of an ideal transformer?",D(r"\frac{V_1}{V_2}=\frac{N_1}{N_2},\qquad\frac{I_1}{I_2}=\frac{N_2}{N_1}"),"equation",T),
+("What is the displacement current density?",D(r"\mathbf{J}_d=\frac{\partial\mathbf{D}}{\partial t}\ \xrightarrow{\text{phasor}}\ j\omega\varepsilon\mathbf{E}"),"equation",T),
+("What is Ampère's law with Maxwell's correction?",D(r"\nabla\times\mathbf{H}=\mathbf{J}+\frac{\partial\mathbf{D}}{\partial t}"),"equation",T),
 ("Why did Maxwell add displacement current?","Without it, Ampère's law gives different answers for surfaces that pass between a capacitor's plates. It also makes Ampère's law agree with charge continuity, and it predicts EM waves.","concept",T),
-("Ratio of conduction to displacement current in a material?",D(r"\frac{|J_c|}{|J_d|}=\frac{\sigma}{\omega\varepsilon}")+"Much greater than 1: good conductor. Much less than 1: good dielectric.","equation",T),
-("Charge relaxation time?",D(r"\tau_r=\frac{\varepsilon}{\sigma}")+"Excess charge inside a conductor decays as $e^{-t/\\tau_r}$. Copper: about $10^{-19}$ s.","equation",T),
-("Maxwell's equations in differential form?",D(r"\nabla\cdot\mathbf{D}=\rho_v,\quad\nabla\times\mathbf{E}=-\frac{\partial\mathbf{B}}{\partial t},\quad\nabla\cdot\mathbf{B}=0,\quad\nabla\times\mathbf{H}=\mathbf{J}+\frac{\partial\mathbf{D}}{\partial t}"),"equation",T),
-("Maxwell's curl equations in phasor form?",D(r"\nabla\times\tilde{\mathbf{E}}=-j\omega\mu\tilde{\mathbf{H}},\qquad\nabla\times\tilde{\mathbf{H}}=(\sigma+j\omega\varepsilon)\tilde{\mathbf{E}}"),"equation",T),
+("What is the ratio of conduction current to displacement current in a material?",D(r"\frac{|J_c|}{|J_d|}=\frac{\sigma}{\omega\varepsilon}")+"Much greater than 1: good conductor. Much less than 1: good dielectric.","equation",T),
+("What is the charge relaxation time?",D(r"\tau_r=\frac{\varepsilon}{\sigma}")+"Excess charge inside a conductor decays as $e^{-t/\\tau_r}$. Copper: about $10^{-19}$ s.","equation",T),
+("What are Maxwell's equations in differential form?",D(r"\nabla\cdot\mathbf{D}=\rho_v,\quad\nabla\times\mathbf{E}=-\frac{\partial\mathbf{B}}{\partial t},\quad\nabla\cdot\mathbf{B}=0,\quad\nabla\times\mathbf{H}=\mathbf{J}+\frac{\partial\mathbf{D}}{\partial t}"),"equation",T),
+("What are Maxwell's curl equations in phasor form?",D(r"\nabla\times\tilde{\mathbf{E}}=-j\omega\mu\tilde{\mathbf{H}},\qquad\nabla\times\tilde{\mathbf{H}}=(\sigma+j\omega\varepsilon)\tilde{\mathbf{E}}"),"equation",T),
 ("What do the static equations lose, compared with the dynamic ones?","The coupling terms $\\partial\\mathbf{B}/\\partial t$ and $\\partial\\mathbf{D}/\\partial t$. With them, a changing $\\mathbf{E}$ makes $\\mathbf{H}$ and a changing $\\mathbf{H}$ makes $\\mathbf{E}$, which is what lets waves travel.","concept",T),
-("Complex permittivity of a lossy material?",D(r"\varepsilon_c=\varepsilon-j\frac{\sigma}{\omega}")+"It folds conduction into the displacement term.","equation",T),
+("What is the complex permittivity of a lossy material?",D(r"\varepsilon_c=\varepsilon-j\frac{\sigma}{\omega}")+"It folds conduction into the displacement term.","equation",T),
 ]
 
 G=[

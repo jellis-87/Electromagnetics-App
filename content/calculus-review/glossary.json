@@ -1,0 +1,177 @@
+{
+ "unit": "Calculus review",
+ "format": "Text with inline TeX in $...$ and display TeX in $$...$$. Glossary symbol, units and equation fields are TeX without delimiters; figure names a diagram in tools/glossary_figs.py.",
+ "terms": [
+  {
+   "term": "Derivative",
+   "symbol": "f'(x)",
+   "units": "",
+   "definition": "The instantaneous rate of change of a function: the slope of its tangent line.",
+   "widget": "calcviz",
+   "topics": [
+    "calculus"
+   ],
+   "equation": "f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}",
+   "figure": "tangent"
+  },
+  {
+   "term": "Partial derivative",
+   "symbol": "\\partial f/\\partial x",
+   "units": "",
+   "definition": "Rate of change with respect to one variable while the others are held fixed.",
+   "widget": "partials",
+   "topics": [
+    "calculus"
+   ],
+   "equation": "\\frac{\\partial f}{\\partial x}=\\lim_{h\\to0}\\frac{f(x+h,y)-f(x,y)}{h}"
+  },
+  {
+   "term": "Chain rule",
+   "symbol": "",
+   "units": "",
+   "definition": "How to differentiate a function of a function: the derivative of the outside, evaluated at the inside, times the derivative of the inside.",
+   "widget": null,
+   "topics": [
+    "calculus"
+   ],
+   "equation": "\\frac{d}{dx}f\\big(g(x)\\big)=f'\\big(g(x)\\big)\\,g'(x)"
+  },
+  {
+   "term": "Product rule",
+   "symbol": "",
+   "units": "",
+   "definition": "How to differentiate a product of two functions.",
+   "widget": null,
+   "topics": [
+    "calculus"
+   ],
+   "equation": "(fg)'=f'g+fg'"
+  },
+  {
+   "term": "Antiderivative",
+   "symbol": "F(x)",
+   "units": "",
+   "definition": "A function whose derivative is $f$. Unique up to an added constant.",
+   "widget": "calcviz",
+   "topics": [
+    "calculus"
+   ],
+   "equation": "F'(x)=f(x)",
+   "figure": "family"
+  },
+  {
+   "term": "Indefinite integral",
+   "symbol": "\\int f\\,dx",
+   "units": "",
+   "definition": "The family of all antiderivatives.",
+   "widget": "calcviz",
+   "topics": [
+    "calculus"
+   ],
+   "equation": "\\int f(x)\\,dx=F(x)+C",
+   "figure": "family"
+  },
+  {
+   "term": "Partial fractions",
+   "symbol": "",
+   "units": "",
+   "definition": "Splitting a rational function into simple fractions that integrate to logs and inverse tangents.",
+   "widget": null,
+   "topics": [
+    "calculus"
+   ],
+   "equation": "\\frac{1}{x^2-1}=\\frac12\\left(\\frac{1}{x-1}-\\frac{1}{x+1}\\right)"
+  },
+  {
+   "term": "Definite integral",
+   "symbol": "\\int_a^bf\\,dx",
+   "units": "",
+   "definition": "The signed area under $f$ from $a$ to $b$; the limit of Riemann sums.",
+   "widget": "calcviz",
+   "topics": [
+    "calculus"
+   ],
+   "equation": "\\int_a^bf(x)\\,dx=F(b)-F(a)",
+   "figure": "area"
+  },
+  {
+   "term": "Riemann sum",
+   "symbol": "",
+   "units": "",
+   "definition": "An approximation of an integral by a sum of thin rectangles, $\\sum f(x_i)\\,\\Delta x$.",
+   "widget": "calcviz",
+   "topics": [
+    "calculus"
+   ],
+   "equation": "\\int_a^bf(x)\\,dx=\\lim_{n\\to\\infty}\\sum_{i=1}^nf(x_i)\\,\\Delta x,\\qquad\\Delta x=\\frac{b-a}{n}",
+   "figure": "riemann"
+  },
+  {
+   "term": "Integration by parts",
+   "symbol": "",
+   "units": "",
+   "definition": "Trades one integral for an easier one. Pick $u$ by LIATE: logs, inverse trig, algebraic, trig, exponential.",
+   "widget": null,
+   "topics": [
+    "calculus"
+   ],
+   "equation": "\\int u\\,dv=uv-\\int v\\,du"
+  },
+  {
+   "term": "Substitution",
+   "symbol": "",
+   "units": "",
+   "definition": "Changing variables, $u=g(x)$, to turn an integral into a simpler one.",
+   "widget": null,
+   "topics": [
+    "calculus"
+   ],
+   "equation": "\\int f\\big(g(x)\\big)g'(x)\\,dx=\\int f(u)\\,du,\\qquad u=g(x)"
+  },
+  {
+   "term": "Gradient",
+   "symbol": "\\nabla f",
+   "units": "",
+   "definition": "The vector of partial derivatives. It points uphill, with magnitude equal to the steepest slope.",
+   "widget": "partials",
+   "topics": [
+    "calculus"
+   ],
+   "equation": "\\nabla f=\\hat{\\mathbf{x}}\\frac{\\partial f}{\\partial x}+\\hat{\\mathbf{y}}\\frac{\\partial f}{\\partial y}+\\hat{\\mathbf{z}}\\frac{\\partial f}{\\partial z}",
+   "figure": "gradient"
+  },
+  {
+   "term": "Total differential",
+   "symbol": "df",
+   "units": "",
+   "definition": "The change in $f$ from small changes in all its variables: $\\sum(\\partial f/\\partial x_i)\\,dx_i$.",
+   "widget": "partials",
+   "topics": [
+    "calculus"
+   ],
+   "equation": "df=\\frac{\\partial f}{\\partial x}dx+\\frac{\\partial f}{\\partial y}dy+\\frac{\\partial f}{\\partial z}dz"
+  },
+  {
+   "term": "Jacobian",
+   "symbol": "",
+   "units": "",
+   "definition": "The scale factor between coordinate systems in an integral, such as the $\\rho$ in $\\rho\\,d\\rho\\,d\\phi$.",
+   "widget": null,
+   "topics": [
+    "calculus"
+   ],
+   "equation": "dx\\,dy=\\rho\\,d\\rho\\,d\\phi,\\qquad dx\\,dy\\,dz=R^2\\sin\\theta\\,dR\\,d\\theta\\,d\\phi"
+  },
+  {
+   "term": "Taylor series",
+   "symbol": "",
+   "units": "",
+   "definition": "A power-series expansion of a function about a point, used to approximate it near that point.",
+   "widget": null,
+   "topics": [
+    "calculus"
+   ],
+   "equation": "\\begin{aligned}f(x)=f(a)&+f'(a)(x-a)\\\\&+\\tfrac12f''(a)(x-a)^2+\\cdots\\end{aligned}"
+  }
+ ]
+}

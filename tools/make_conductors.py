@@ -8,19 +8,19 @@ EPS0=8.854187817e-12; QE=1.602176634e-19
 T=["conductors"]
 
 C=[
-("Current through a surface from the current density?",D(r"I=\int_S\mathbf{J}\cdot d\mathbf{s}")+"$\\mathbf{J}$ is in A/m².","equation",T),
-("Point form of Ohm's law?",D(r"\mathbf{J}=\sigma\mathbf{E}"),"equation",T),
-("Current density from moving charge?",D(r"\mathbf{J}=\rho_v\mathbf{u}")+"$\\rho_v$ is the moving charge density and $\\mathbf{u}$ its velocity.","equation",T),
-("Conduction versus convection current?","Conduction current flows in a conductor and obeys $\\mathbf{J}=\\sigma\\mathbf{E}$. Convection current is charge carried through space, such as an electron beam, and does not.","concept",T),
-("Conductivity from carrier densities and mobilities?",D(r"\sigma=-\rho_{ve}\mu_e+\rho_{vh}\mu_h=q(N_e\mu_e+N_h\mu_h)")+"In a metal only electrons matter.","equation",T),
-("Drift velocity of electrons in a field $\\mathbf{E}$?",D(r"\mathbf{u}_e=-\mu_e\mathbf{E}")+"Opposite to $\\mathbf{E}$, and very slow: millimeters per second or less in a metal wire.","equation",T),
-("Resistance of a uniform conductor?",D(r"R=\frac{\ell}{\sigma A}"),"equation",T),
-("Resistance of any shape from fields?",D(r"R=\frac{V}{I}=\frac{-\int_l\mathbf{E}\cdot d\mathbf{l}}{\int_S\sigma\mathbf{E}\cdot d\mathbf{s}}"),"equation",T),
-("Power dissipated in a conductor (Joule's law)?",D(r"P=\int_V\mathbf{E}\cdot\mathbf{J}\,dV=I^2R"),"equation",T),
-("Charge continuity equation?",D(r"\nabla\cdot\mathbf{J}=-\frac{\partial\rho_v}{\partial t}")+"Current leaving a point drains its charge. In steady state $\\nabla\\cdot\\mathbf{J}=0$, which is Kirchhoff's current law.","equation",T),
-("Conductivity of copper, and how it compares to seawater and glass?","Copper: about $5.8\\times10^7$ S/m. Seawater: about 4 S/m. Glass: about $10^{-12}$ S/m.","concept",T),
+("How do you find the current through a surface from the current density $\\mathbf{J}$?",D(r"I=\int_S\mathbf{J}\cdot d\mathbf{s}")+"$\\mathbf{J}$ is in A/m².","equation",T),
+("What is the point form of Ohm's law?",D(r"\mathbf{J}=\sigma\mathbf{E}"),"equation",T),
+("What is the current density of charge $\\rho_v$ moving with velocity $\\mathbf{u}$?",D(r"\mathbf{J}=\rho_v\mathbf{u}")+"$\\rho_v$ is the moving charge density and $\\mathbf{u}$ its velocity.","equation",T),
+("What is the difference between conduction current and convection current?","Conduction current flows in a conductor and obeys $\\mathbf{J}=\\sigma\\mathbf{E}$. Convection current is charge carried through space, such as an electron beam, and does not.","concept",T),
+("How does conductivity depend on carrier densities and mobilities?",D(r"\sigma=-\rho_{ve}\mu_e+\rho_{vh}\mu_h=q(N_e\mu_e+N_h\mu_h)")+"In a metal only electrons matter.","equation",T),
+("What is the drift velocity of electrons in a field $\\mathbf{E}$?",D(r"\mathbf{u}_e=-\mu_e\mathbf{E}")+"Opposite to $\\mathbf{E}$, and very slow: millimeters per second or less in a metal wire.","equation",T),
+("What is the resistance of a uniform conductor of length $\\ell$ and cross-section $A$?",D(r"R=\frac{\ell}{\sigma A}"),"equation",T),
+("How do you find the resistance of a conductor of any shape from its fields?",D(r"R=\frac{V}{I}=\frac{-\int_l\mathbf{E}\cdot d\mathbf{l}}{\int_S\sigma\mathbf{E}\cdot d\mathbf{s}}"),"equation",T),
+("How much power is dissipated in a conductor (Joule's law)?",D(r"P=\int_V\mathbf{E}\cdot\mathbf{J}\,dV=I^2R"),"equation",T),
+("What does the charge continuity equation say?",D(r"\nabla\cdot\mathbf{J}=-\frac{\partial\rho_v}{\partial t}")+"Current leaving a point drains its charge. In steady state $\\nabla\\cdot\\mathbf{J}=0$, which is Kirchhoff's current law.","equation",T),
+("What is the conductivity of copper, and how does it compare with seawater and glass?","Copper: about $5.8\\times10^7$ S/m. Seawater: about 4 S/m. Glass: about $10^{-12}$ S/m.","concept",T),
 ("What is a perfect conductor?","$\\sigma\\to\\infty$. The field inside is zero, so it is an equipotential, and current flows only on its surface.","concept",T),
-("Boundary condition on $\\mathbf{J}$ between two conductors?","Normal $\\mathbf{J}$ is continuous (steady state): $J_{1n}=J_{2n}$. Tangential $\\mathbf{E}$ is continuous, so $\\dfrac{J_{1t}}{\\sigma_1}=\\dfrac{J_{2t}}{\\sigma_2}$.","concept",T),
+("What boundary conditions hold for $\\mathbf{J}$ between two conductors?","Normal $\\mathbf{J}$ is continuous (steady state): $J_{1n}=J_{2n}$. Tangential $\\mathbf{E}$ is continuous, so $\\dfrac{J_{1t}}{\\sigma_1}=\\dfrac{J_{2t}}{\\sigma_2}$.","concept",T),
 ("Why doesn't a static field exist inside a conductor?","Free charges move until their own field cancels the applied field. In a good conductor this takes far less than a nanosecond.","concept",T),
 ]
 
@@ -64,9 +64,9 @@ add(difficulty=2,title="How fast do the electrons move?",
 
 J0=2e6; a=1e-3; I=2*math.pi*J0*a*a/6
 add(difficulty=2,title="Current from a nonuniform current density",
- prompt="In a wire of radius $a=1\\ \\mathrm{mm}$, $\\mathbf{J}=\\hat{\\mathbf{z}}\\,J_0\\left(1-\\dfrac{r}{a}\\right)$ with $J_0=2\\times10^6\\ \\mathrm{A/m^2}$. Find the total current.",
- hints=["$d\\mathbf{s}=\\hat{\\mathbf{z}}\\,r\\,dr\\,d\\phi$ on the cross-section."],
- steps=[D(r"I=\int_0^{2\pi}\!\!\int_0^aJ_0\left(1-\frac{r}{a}\right)r\,dr\,d\phi=2\pi J_0\left(\frac{a^2}{2}-\frac{a^2}{3}\right)=\frac{\pi J_0a^2}{3}"),D(f"I=\\frac{{\\pi(2\\times10^6)(10^{{-3}})^2}}{{3}}={teng(I,'A')}")],
+ prompt="In a wire of radius $a=1\\ \\mathrm{mm}$, $\\mathbf{J}=\\hat{\\mathbf{z}}\\,J_0\\left(1-\\dfrac{\\rho}{a}\\right)$ with $J_0=2\\times10^6\\ \\mathrm{A/m^2}$. Find the total current.",
+ hints=["$d\\mathbf{s}=\\hat{\\mathbf{z}}\\,\\rho\\,d\\rho\\,d\\phi$ on the cross-section."],
+ steps=[D(r"I=\int_0^{2\pi}\!\!\int_0^aJ_0\left(1-\frac{\rho}{a}\right)\rho\,d\rho\,d\phi=2\pi J_0\left(\frac{a^2}{2}-\frac{a^2}{3}\right)=\frac{\pi J_0a^2}{3}"),D(f"I=\\frac{{\\pi(2\\times10^6)(10^{{-3}})^2}}{{3}}={teng(I,'A')}")],
  answers=[{"label":"I","value":teng(I,'A')}],widget="wire")
 
 ni=1.5e16; me,mh=0.135,0.048; sig=ni*QE*(me+mh)
@@ -79,8 +79,8 @@ add(difficulty=2,title="Conductivity of intrinsic silicon",
 s=1e-4; a,b=1e-3,4e-3; Gp=2*math.pi*s/math.log(b/a)
 add(difficulty=3,title="Leakage through a coax dielectric",
  prompt="A coax has $a=1\\ \\mathrm{mm}$, $b=4\\ \\mathrm{mm}$, and a slightly lossy filling with $\\sigma=10^{-4}\\ \\mathrm{S/m}$. Find the leakage conductance per meter and the leakage resistance of a $1\\ \\mathrm{m}$ length.",
- hints=["A leakage current $I$ per meter spreads out radially: $J_r=\\dfrac{I}{2\\pi r}$.","Find $E_r=J_r/\\sigma$, integrate from $a$ to $b$ for $V$, then $G'=I/V$."],
- steps=[D(r"V=\int_a^b\frac{I}{2\pi\sigma r}\,dr=\frac{I}{2\pi\sigma}\ln\frac{b}{a}"),D(r"G'=\frac{I}{V}=\frac{2\pi\sigma}{\ln(b/a)}"),D(f"G'=\\frac{{2\\pi(10^{{-4}})}}{{\\ln4}}={teng(Gp,'S/m')}"),D(f"R=\\frac{{1}}{{G'\\ell}}={teng(1/Gp,'Ω')}")],
+ hints=["A leakage current $I$ per meter spreads out radially: $J_\\rho=\\dfrac{I}{2\\pi \\rho}$.","Find $E_\\rho=J_\\rho/\\sigma$, integrate from $a$ to $b$ for $V$, then $G'=I/V$."],
+ steps=[D(r"V=\int_a^b\frac{I}{2\pi\sigma \rho}\,d\rho=\frac{I}{2\pi\sigma}\ln\frac{b}{a}"),D(r"G'=\frac{I}{V}=\frac{2\pi\sigma}{\ln(b/a)}"),D(f"G'=\\frac{{2\\pi(10^{{-4}})}}{{\\ln4}}={teng(Gp,'S/m')}"),D(f"R=\\frac{{1}}{{G'\\ell}}={teng(1/Gp,'Ω')}")],
  answers=[{"label":"G'","value":teng(Gp,'S/m')},{"label":"R","value":teng(1/Gp,'Ω')}],topics=["conductors","tline"],widget="params")
 
 add(difficulty=1,title="Charge build-up from the continuity equation",

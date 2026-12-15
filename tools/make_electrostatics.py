@@ -22,34 +22,34 @@ def vecu(v,unit,n=3):
     return f"\\left({vec([x/k for x in v],n=n)}\\right)\\ \\mathrm{{{p}{unit}}}"
 
 C=[
-("Coulomb's law: force on $Q_2$ due to $Q_1$?",D(r"\mathbf{F}_{12}=\frac{Q_1Q_2}{4\pi\varepsilon R_{12}^2}\,\hat{\mathbf{R}}_{12}")+"$\\hat{\\mathbf{R}}_{12}$ points from $Q_1$ to $Q_2$. Like charges repel.","equation",T),
-("Electric field of a point charge $Q$ at the origin?",D(r"\mathbf{E}=\hat{\mathbf{R}}\,\frac{Q}{4\pi\varepsilon R^2}"),"equation",T),
-("Field of several point charges?","Superposition: add the vector fields of each charge."+D(r"\mathbf{E}(\mathbf{R})=\frac{1}{4\pi\varepsilon}\sum_i\frac{Q_i(\mathbf{R}-\mathbf{R}_i)}{|\mathbf{R}-\mathbf{R}_i|^3}"),"equation",T),
-("Line, surface and volume charge densities, and their units?","$\\rho_l$ (C/m), $\\rho_s$ (C/m²), $\\rho_v$ (C/m³). Total charge: $Q=\\int\\rho_l\\,dl$, $\\int\\rho_s\\,ds$ or $\\int\\rho_v\\,dV$.","concept",T),
-("Field of an infinite line charge $\\rho_l$?",D(r"\mathbf{E}=\hat{\mathbf{r}}\,\frac{\rho_l}{2\pi\varepsilon r}")+"It falls off as $1/r$, not $1/r^2$.","equation",T),
-("Field of an infinite sheet of charge $\\rho_s$?",D(r"\mathbf{E}=\hat{\mathbf{n}}\,\frac{\rho_s}{2\varepsilon}")+"Uniform, pointing away from the sheet on both sides.","equation",T),
-("Field on the axis of a ring of charge (radius $a$, height $z$)?",D(r"\mathbf{E}=\hat{\mathbf{z}}\,\frac{\rho_l\,a\,z}{2\varepsilon\,(a^2+z^2)^{3/2}}")+"The radial parts cancel by symmetry.","equation",T),
-("Gauss's law, integral form?",D(r"\oint_S\mathbf{D}\cdot d\mathbf{s}=Q_{\mathrm{enc}}"),"equation",T),
-("Gauss's law, differential form?",D(r"\nabla\cdot\mathbf{D}=\rho_v"),"equation",T),
+("What is the force on $Q_2$ due to $Q_1$ (Coulomb's law)?",D(r"\mathbf{F}_{12}=\frac{Q_1Q_2}{4\pi\varepsilon R_{12}^2}\,\hat{\mathbf{R}}_{12}")+"$\\hat{\\mathbf{R}}_{12}$ points from $Q_1$ to $Q_2$. Like charges repel.","equation",T),
+("What is the electric field of a point charge $Q$ at the origin?",D(r"\mathbf{E}=\hat{\mathbf{R}}\,\frac{Q}{4\pi\varepsilon R^2}"),"equation",T),
+("How do you find the field of several point charges?","Superposition: add the vector fields of each charge."+D(r"\mathbf{E}(\mathbf{R})=\frac{1}{4\pi\varepsilon}\sum_i\frac{Q_i(\mathbf{R}-\mathbf{R}_i)}{|\mathbf{R}-\mathbf{R}_i|^3}"),"equation",T),
+("What are line, surface and volume charge densities, and their units?","$\\rho_l$ (C/m), $\\rho_s$ (C/m²), $\\rho_v$ (C/m³). Total charge: $Q=\\int\\rho_l\\,dl$, $\\int\\rho_s\\,ds$ or $\\int\\rho_v\\,dV$.","concept",T),
+("What is the field of an infinite line charge $\\rho_l$?",D(r"\mathbf{E}=\hat{\boldsymbol{\rho}}\,\frac{\rho_l}{2\pi\varepsilon \rho}")+"It falls off as $1/\\rho$, not $1/\\rho^2$.","equation",T),
+("What is the field of an infinite sheet of charge $\\rho_s$?",D(r"\mathbf{E}=\hat{\mathbf{n}}\,\frac{\rho_s}{2\varepsilon}")+"Uniform, pointing away from the sheet on both sides.","equation",T),
+("What is the field on the axis of a ring of charge of radius $a$, at height $z$?",D(r"\mathbf{E}=\hat{\mathbf{z}}\,\frac{\rho_l\,a\,z}{2\varepsilon\,(a^2+z^2)^{3/2}}")+"The radial parts cancel by symmetry.","equation",T),
+("What is Gauss's law in integral form?",D(r"\oint_S\mathbf{D}\cdot d\mathbf{s}=Q_{\mathrm{enc}}"),"equation",T),
+("What is Gauss's law in differential form?",D(r"\nabla\cdot\mathbf{D}=\rho_v"),"equation",T),
 ("When is Gauss's law useful for finding $\\mathbf{E}$?","When symmetry makes $|\\mathbf{D}|$ constant and normal on a closed surface: spheres for point and spherical charges, cylinders for line charges, pillboxes for sheets.","concept",T),
-("Field inside a charged conducting shell or sphere?","Zero. Charge on a conductor sits on its surface, and the static field inside the conductor is zero.","concept",T),
-("Electric potential difference from $A$ to $B$?",D(r"V_{BA}=V_B-V_A=-\int_A^B\mathbf{E}\cdot d\mathbf{l}")+"It does not depend on the path.","equation",T),
+("What is the field inside a charged conducting shell or sphere?","Zero. Charge on a conductor sits on its surface, and the static field inside the conductor is zero.","concept",T),
+("What is the potential difference $V_{BA}$ from point $A$ to point $B$?",D(r"V_{BA}=V_B-V_A=-\int_A^B\mathbf{E}\cdot d\mathbf{l}")+"It does not depend on the path.","equation",T),
 ("How do you get $\\mathbf{E}$ from $V$?",D(r"\mathbf{E}=-\nabla V")+"$\\mathbf{E}$ points downhill in potential.","equation",T),
-("Potential of a point charge (zero at infinity)?",D(r"V=\frac{Q}{4\pi\varepsilon R}"),"equation",T),
+("What is the potential of a point charge, taking zero at infinity?",D(r"V=\frac{Q}{4\pi\varepsilon R}"),"equation",T),
 ("Why is the static electric field conservative?",D(r"\oint_C\mathbf{E}\cdot d\mathbf{l}=0,\qquad\nabla\times\mathbf{E}=0")+"The work around any closed loop is zero.","equation",T),
-("Poisson's and Laplace's equations?",D(r"\nabla^2V=-\frac{\rho_v}{\varepsilon}\qquad\nabla^2V=0\ \text{(no charge)}"),"equation",T),
+("What are Poisson's and Laplace's equations?",D(r"\nabla^2V=-\frac{\rho_v}{\varepsilon}\qquad\nabla^2V=0\ \text{(no charge)}"),"equation",T),
 ("How are equipotential surfaces related to field lines?","They are perpendicular everywhere. Moving along an equipotential takes no work.","concept",T),
-("Work to move charge $q$ from $A$ to $B$?",D(r"W=q\,(V_B-V_A)"),"equation",T),
-("Boundary condition on tangential $\\mathbf{E}$?",D(r"E_{1t}=E_{2t}")+"Tangential $\\mathbf{E}$ is continuous across any boundary.","equation",T),
-("Boundary condition on normal $\\mathbf{D}$?",D(r"\hat{\mathbf{n}}_2\cdot(\mathbf{D}_1-\mathbf{D}_2)=\rho_s")+"$\\hat{\\mathbf{n}}_2$ points from medium 2 into medium 1. With no surface charge, $\\varepsilon_1E_{1n}=\\varepsilon_2E_{2n}$.","equation",T),
-("Fields at the surface of a conductor?","Tangential $\\mathbf{E}$ is zero, and $\\mathbf{E}$ just outside is normal:"+D(r"D_n=\varepsilon E_n=\rho_s"),"concept",T),
-("Refraction of $\\mathbf{E}$ at a charge-free dielectric boundary?",D(r"\frac{\tan\theta_1}{\tan\theta_2}=\frac{\varepsilon_1}{\varepsilon_2}")+"Angles are measured from the normal.","equation",T),
-("Definition of capacitance?",D(r"C=\frac{Q}{V}")+"It depends only on geometry and material, not on $Q$ or $V$.","equation",T),
-("Parallel-plate capacitor?",D(r"C=\frac{\varepsilon A}{d}"),"equation",T),
-("Coaxial capacitance per unit length?",D(r"C'=\frac{2\pi\varepsilon}{\ln(b/a)}"),"equation",T),
-("Energy stored in a capacitor, and the energy density of the field?",D(r"W_e=\tfrac12CV^2,\qquad w_e=\tfrac12\varepsilon E^2"),"equation",T),
+("How much work does it take to move charge $q$ from $A$ to $B$?",D(r"W=q\,(V_B-V_A)"),"equation",T),
+("What boundary condition does tangential $\\mathbf{E}$ satisfy?",D(r"E_{1t}=E_{2t}")+"Tangential $\\mathbf{E}$ is continuous across any boundary.","equation",T),
+("What boundary condition does normal $\\mathbf{D}$ satisfy?",D(r"\hat{\mathbf{n}}_2\cdot(\mathbf{D}_1-\mathbf{D}_2)=\rho_s")+"$\\hat{\\mathbf{n}}_2$ points from medium 2 into medium 1. With no surface charge, $\\varepsilon_1E_{1n}=\\varepsilon_2E_{2n}$.","equation",T),
+("What are $\\mathbf{E}$ and $\\mathbf{D}$ at the surface of a conductor?","Tangential $\\mathbf{E}$ is zero, and $\\mathbf{E}$ just outside is normal:"+D(r"D_n=\varepsilon E_n=\rho_s"),"concept",T),
+("How do field lines bend at a charge-free boundary between two dielectrics?",D(r"\frac{\tan\theta_1}{\tan\theta_2}=\frac{\varepsilon_1}{\varepsilon_2}")+"Angles are measured from the normal.","equation",T),
+("How is capacitance defined?",D(r"C=\frac{Q}{V}")+"It depends only on geometry and material, not on $Q$ or $V$.","equation",T),
+("What is the capacitance of a parallel-plate capacitor?",D(r"C=\frac{\varepsilon A}{d}"),"equation",T),
+("What is the capacitance per unit length of a coaxial line?",D(r"C'=\frac{2\pi\varepsilon}{\ln(b/a)}"),"equation",T),
+("What is the energy stored in a capacitor, and the energy density of the field?",D(r"W_e=\tfrac12CV^2,\qquad w_e=\tfrac12\varepsilon E^2"),"equation",T),
 ("What happens when $E$ exceeds the dielectric strength?","The material breaks down and conducts (an arc or spark). For air it is about $3\\ \\mathrm{MV/m}$.","concept",T),
-("Recipe for capacitance from fields?","Assume $\\pm Q$ on the conductors, find $\\mathbf{E}$ (Gauss's law), integrate to get $V$, then $C=Q/V$.","concept",T),
+("What are the steps to find a capacitance from the fields?","Assume $\\pm Q$ on the conductors, find $\\mathbf{E}$ (Gauss's law), integrate to get $V$, then $C=Q/V$.","concept",T),
 ]
 
 G=[
@@ -111,18 +111,18 @@ add(difficulty=2,title="Ring of charge, on the axis",
 rs,a,z=1e-6,0.2,0.1; Ed=rs/(2*EPS0)*(1-z/math.sqrt(z*z+a*a))
 add(difficulty=3,title="Charged disk, on the axis",
  prompt="A disk of radius $20\\ \\mathrm{cm}$ carries $\\rho_s=1\\ \\mu\\mathrm{C/m^2}$. Find $E$ on its axis $10\\ \\mathrm{cm}$ above the center, and compare with an infinite sheet.",
- hints=["Build the disk from rings of radius $r$ and width $dr$, each with $\\rho_l=\\rho_s\\,dr$.","Use the ring result and integrate from $0$ to $a$."],
- steps=[D(r"E_z=\int_0^a\frac{\rho_s\,r\,z\,dr}{2\varepsilon_0(r^2+z^2)^{3/2}}=\frac{\rho_s}{2\varepsilon_0}\left(1-\frac{z}{\sqrt{z^2+a^2}}\right)"),
+ hints=["Build the disk from rings of radius $\\rho$ and width $d\\rho$, each with $\\rho_l=\\rho_s\\,d\\rho$.","Use the ring result and integrate from $0$ to $a$."],
+ steps=[D(r"E_z=\int_0^a\frac{\rho_s\,\rho\,z\,d\rho}{2\varepsilon_0(\rho^2+z^2)^{3/2}}=\frac{\rho_s}{2\varepsilon_0}\left(1-\frac{z}{\sqrt{z^2+a^2}}\right)"),
         D(f"E_z=\\frac{{10^{{-6}}}}{{2\\varepsilon_0}}\\left(1-\\frac{{0.1}}{{{tr(math.sqrt(z*z+a*a))}}}\\right)={teng(Ed,'V/m')}"),
         D(f"\\text{{Infinite sheet: }}\\frac{{\\rho_s}}{{2\\varepsilon_0}}={teng(rs/(2*EPS0),'V/m')}"),f"The disk gives {tr(100*Ed/(rs/(2*EPS0)))}% of the sheet value at this height. Close in, $z\\ll a$, they agree."],
  answers=[{"label":"E_z","value":teng(Ed,'V/m')},{"label":r"E_{\text{sheet}}","value":teng(rs/(2*EPS0),'V/m')}])
 
 rl,r=10e-9,0.5; El=rl/(2*math.pi*EPS0*r)
 add(difficulty=1,title="Gauss's law for a line charge",
- prompt="Use Gauss's law to find $\\mathbf{E}$ a distance $r$ from an infinite line charge $\\rho_l$, then evaluate it for $\\rho_l=10\\ \\mathrm{nC/m}$ and $r=50\\ \\mathrm{cm}$ in air.",
- hints=["Use a cylinder of radius $r$ and length $\\ell$ around the line. No flux leaves the flat ends."],
- steps=[D(r"\oint\mathbf{D}\cdot d\mathbf{s}=D_r(2\pi r\ell)=\rho_l\ell"),D(r"\mathbf{E}=\hat{\mathbf{r}}\,\frac{\rho_l}{2\pi\varepsilon_0r}"),D(f"E=\\frac{{10\\times10^{{-9}}}}{{2\\pi\\varepsilon_0(0.5)}}={teng(El,'V/m')}")],
- answers=[{"label":r"\mathbf{E}","value":r"\hat{\mathbf{r}}\,\frac{\rho_l}{2\pi\varepsilon_0r}"},{"label":"E","value":teng(El,'V/m')}],widget="gauss")
+ prompt="Use Gauss's law to find $\\mathbf{E}$ a distance $\\rho$ from an infinite line charge $\\rho_l$, then evaluate it for $\\rho_l=10\\ \\mathrm{nC/m}$ and $\\rho=50\\ \\mathrm{cm}$ in air.",
+ hints=["Use a cylinder of radius $\\rho$ and length $\\ell$ around the line. No flux leaves the flat ends."],
+ steps=[D(r"\oint\mathbf{D}\cdot d\mathbf{s}=D_\rho(2\pi \rho\ell)=\rho_l\ell"),D(r"\mathbf{E}=\hat{\boldsymbol{\rho}}\,\frac{\rho_l}{2\pi\varepsilon_0\rho}"),D(f"E=\\frac{{10\\times10^{{-9}}}}{{2\\pi\\varepsilon_0(0.5)}}={teng(El,'V/m')}")],
+ answers=[{"label":r"\mathbf{E}","value":r"\hat{\boldsymbol{\rho}}\,\frac{\rho_l}{2\pi\varepsilon_0\rho}"},{"label":"E","value":teng(El,'V/m')}],widget="gauss")
 
 rv,a=2e-6,0.05; Ein=lambda r:rv*r/(3*EPS0); Eout=lambda r:rv*a**3/(3*EPS0*r*r); Q=rv*4/3*math.pi*a**3
 add(difficulty=2,title="Gauss's law for a charged sphere",
@@ -178,8 +178,8 @@ add(difficulty=1,title="Parallel-plate capacitor",
 a,b,er=0.5e-3,2e-3,2.25; Cc=2*math.pi*er*EPS0/math.log(b/a)
 add(difficulty=2,title="Capacitance of a coax",
  prompt="Find the capacitance per meter of a coax with inner radius $0.5\\ \\mathrm{mm}$, outer radius $2\\ \\mathrm{mm}$ and polyethylene ($\\varepsilon_r=2.25$) between.",
- hints=["Put $\\rho_l$ on the inner conductor and use Gauss's law: $E_r=\\dfrac{\\rho_l}{2\\pi\\varepsilon r}$.","Integrate $E_r$ from $a$ to $b$ for $V$, then $C'=\\rho_l/V$."],
- steps=[D(r"V=\int_a^b\frac{\rho_l}{2\pi\varepsilon r}\,dr=\frac{\rho_l}{2\pi\varepsilon}\ln\frac{b}{a}"),D(r"C'=\frac{\rho_l}{V}=\frac{2\pi\varepsilon}{\ln(b/a)}"),D(f"C'=\\frac{{2\\pi(2.25)\\varepsilon_0}}{{\\ln4}}={teng(Cc,'F/m')}")],
+ hints=["Put $\\rho_l$ on the inner conductor and use Gauss's law: $E_\\rho=\\dfrac{\\rho_l}{2\\pi\\varepsilon \\rho}$.","Integrate $E_\\rho$ from $a$ to $b$ for $V$, then $C'=\\rho_l/V$."],
+ steps=[D(r"V=\int_a^b\frac{\rho_l}{2\pi\varepsilon \rho}\,d\rho=\frac{\rho_l}{2\pi\varepsilon}\ln\frac{b}{a}"),D(r"C'=\frac{\rho_l}{V}=\frac{2\pi\varepsilon}{\ln(b/a)}"),D(f"C'=\\frac{{2\\pi(2.25)\\varepsilon_0}}{{\\ln4}}={teng(Cc,'F/m')}")],
  answers=[{"label":"C'","value":teng(Cc,'F/m')}],widget="capacitor",topics=["electrostatics","tline"])
 
 a,b=0.05,0.1; Cs=4*math.pi*EPS0*a*b/(b-a)

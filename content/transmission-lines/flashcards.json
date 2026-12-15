@@ -22,7 +22,7 @@
   },
   {
    "id": "card-tline-03",
-   "front": "Write $\\gamma$ in terms of $R',L',G',C'$.",
+   "front": "How is $\\gamma$ written in terms of $R'$, $L'$, $G'$ and $C'$?",
    "back": "$$\\gamma=\\alpha+j\\beta=\\sqrt{(R'+j\\omega L')(G'+j\\omega C')}$$",
    "kind": "equation",
    "topics": [
@@ -31,7 +31,7 @@
   },
   {
    "id": "card-tline-04",
-   "front": "Write $Z_0$ in terms of $R',L',G',C'$.",
+   "front": "How is $Z_0$ written in terms of $R'$, $L'$, $G'$ and $C'$?",
    "back": "$$Z_0=\\sqrt{\\frac{R'+j\\omega L'}{G'+j\\omega C'}}$$Lossless: $Z_0=\\sqrt{\\dfrac{L'}{C'}}$",
    "kind": "equation",
    "topics": [
@@ -40,7 +40,7 @@
   },
   {
    "id": "card-tline-05",
-   "front": "Lossless line: $\\beta$ and $u_p$?",
+   "front": "What are $\\beta$ and $u_p$ on a lossless line?",
    "back": "$$\\beta=\\omega\\sqrt{L'C'},\\qquad u_p=\\frac{1}{\\sqrt{L'C'}}=\\frac{\\omega}{\\beta}$$",
    "kind": "equation",
    "topics": [
@@ -58,7 +58,7 @@
   },
   {
    "id": "card-tline-07",
-   "front": "Phase velocity in a non-magnetic dielectric with $\\varepsilon_r$?",
+   "front": "What is the phase velocity on a line filled with a non-magnetic dielectric of permittivity $\\varepsilon_r$?",
    "back": "$$u_p=\\frac{c}{\\sqrt{\\varepsilon_r}}$$",
    "kind": "equation",
    "topics": [
@@ -67,7 +67,7 @@
   },
   {
    "id": "card-tline-08",
-   "front": "General phasor voltage on a lossless line?",
+   "front": "What is the general phasor voltage on a lossless line?",
    "back": "$$V(z)=V_0^+e^{-j\\beta z}+V_0^-e^{j\\beta z}$$",
    "kind": "equation",
    "topics": [
@@ -76,7 +76,7 @@
   },
   {
    "id": "card-tline-09",
-   "front": "General phasor current on a lossless line?",
+   "front": "What is the general phasor current on a lossless line?",
    "back": "$$I(z)=\\frac{V_0^+}{Z_0}e^{-j\\beta z}-\\frac{V_0^-}{Z_0}e^{j\\beta z}$$Note the minus sign on the reflected term.",
    "kind": "equation",
    "topics": [
@@ -85,7 +85,7 @@
   },
   {
    "id": "card-reflection-01",
-   "front": "$\\Gamma_L$ in terms of $Z_L$ and $Z_0$?",
+   "front": "How do you find $\\Gamma_L$ from $Z_L$ and $Z_0$?",
    "back": "$$\\Gamma_L=\\frac{Z_L-Z_0}{Z_L+Z_0}=\\frac{z_L-1}{z_L+1}$$",
    "kind": "equation",
    "topics": [
@@ -94,7 +94,7 @@
   },
   {
    "id": "card-reflection-02",
-   "front": "$\\Gamma_L$ for a matched load, a short, and an open?",
+   "front": "What is $\\Gamma_L$ for a matched load, a short and an open?",
    "back": "Matched: $0$. Short: $-1$. Open: $+1$.",
    "kind": "concept",
    "topics": [
@@ -103,7 +103,7 @@
   },
   {
    "id": "card-reflection-03",
-   "front": "A purely reactive load gives what $|\\Gamma_L|$ and VSWR?",
+   "front": "What $|\\Gamma_L|$ and VSWR does a purely reactive load give?",
    "back": "$|\\Gamma_L|=1$ and $\\mathrm{VSWR}=\\infty$. All power reflects.",
    "kind": "concept",
    "topics": [
@@ -112,7 +112,7 @@
   },
   {
    "id": "card-reflection-04",
-   "front": "VSWR in terms of $|\\Gamma|$?",
+   "front": "How do you find the VSWR from $|\\Gamma|$?",
    "back": "$$S=\\frac{1+|\\Gamma|}{1-|\\Gamma|}$$",
    "kind": "equation",
    "topics": [
@@ -121,7 +121,7 @@
   },
   {
    "id": "card-reflection-05",
-   "front": "$|\\Gamma|$ in terms of VSWR?",
+   "front": "How do you find $|\\Gamma|$ from the VSWR?",
    "back": "$$|\\Gamma|=\\frac{S-1}{S+1}$$",
    "kind": "equation",
    "topics": [
@@ -148,7 +148,7 @@
   },
   {
    "id": "card-reflection-08",
-   "front": "Line impedance at a voltage maximum and at a voltage minimum?",
+   "front": "What is the line impedance at a voltage maximum and at a voltage minimum?",
    "back": "At $V_{\\mathrm{max}}$: $Z_0S$ (real). At $V_{\\mathrm{min}}$: $\\dfrac{Z_0}{S}$ (real).",
    "kind": "concept",
    "topics": [
@@ -157,7 +157,7 @@
   },
   {
    "id": "card-reflection-09",
-   "front": "Transmission coefficient $\\tau$?",
+   "front": "What is the transmission coefficient $\\tau$ at the load?",
    "back": "$\\tau=1+\\Gamma_L$, so $V_L=\\tau V_0^+$.",
    "kind": "equation",
    "topics": [
@@ -166,7 +166,7 @@
   },
   {
    "id": "card-tline-10",
-   "front": "Input impedance of a lossless line of length $\\ell$?",
+   "front": "What is the input impedance of a lossless line of length $\\ell$?",
    "back": "$$Z_{\\mathrm{in}}=Z_0\\,\\frac{Z_L+jZ_0\\tan\\beta\\ell}{Z_0+jZ_L\\tan\\beta\\ell}$$",
    "kind": "equation",
    "topics": [
@@ -175,7 +175,7 @@
   },
   {
    "id": "card-reflection-10",
-   "front": "$\\Gamma$ at distance $d$ from the load?",
+   "front": "What is $\\Gamma$ at distance $d$ from the load?",
    "back": "$$\\Gamma(d)=\\Gamma_Le^{-j2\\beta d}$$",
    "kind": "equation",
    "topics": [
@@ -184,7 +184,7 @@
   },
   {
    "id": "card-tline-11",
-   "front": "Input impedance of a shorted stub?",
+   "front": "What is the input impedance of a shorted stub of length $\\ell$?",
    "back": "$$Z_{\\mathrm{in}}=jZ_0\\tan\\beta\\ell$$",
    "kind": "equation",
    "topics": [
@@ -193,7 +193,7 @@
   },
   {
    "id": "card-tline-12",
-   "front": "Input impedance of an open stub?",
+   "front": "What is the input impedance of an open stub of length $\\ell$?",
    "back": "$$Z_{\\mathrm{in}}=-jZ_0\\cot\\beta\\ell$$",
    "kind": "equation",
    "topics": [
@@ -220,7 +220,7 @@
   },
   {
    "id": "card-tline-15",
-   "front": "A capacitor at the end of a $\\lambda/4$ line looks like…?",
+   "front": "What does a capacitor at the end of a $\\lambda/4$ line look like from the input?",
    "back": "An inductor.",
    "kind": "concept",
    "topics": [
@@ -229,7 +229,7 @@
   },
   {
    "id": "card-matching-01",
-   "front": "Quarter-wave transformer impedance to match $R_L$ to $Z_0$?",
+   "front": "What impedance must a quarter-wave transformer have to match $R_L$ to $Z_0$?",
    "back": "$$Z_1=\\sqrt{Z_0R_L}$$",
    "kind": "equation",
    "topics": [
@@ -247,7 +247,7 @@
   },
   {
    "id": "card-tline-16",
-   "front": "Time-average power delivered to the load on a lossless line?",
+   "front": "What time-average power reaches the load on a lossless line?",
    "back": "$$P_{\\mathrm{av}}=\\frac{|V_0^+|^2}{2Z_0}\\left(1-|\\Gamma_L|^2\\right)$$",
    "kind": "equation",
    "topics": [
@@ -256,7 +256,7 @@
   },
   {
    "id": "card-tline-17",
-   "front": "If $Z_s=Z_0$, what is $|V_0^+|$?",
+   "front": "If the source impedance $Z_s$ equals $Z_0$, what is $|V_0^+|$?",
    "back": "$\\dfrac{V_s}{2}$, whatever the load.",
    "kind": "concept",
    "topics": [
@@ -319,7 +319,7 @@
   },
   {
    "id": "card-matching-04",
-   "front": "Shorted stub admittance?",
+   "front": "What is the normalized admittance of a shorted stub of length $\\ell$?",
    "back": "$$y=-j\\cot\\beta\\ell$$",
    "kind": "equation",
    "topics": [
@@ -328,7 +328,7 @@
   },
   {
    "id": "card-matching-05",
-   "front": "Open stub admittance?",
+   "front": "What is the normalized admittance of an open stub of length $\\ell$?",
    "back": "$$y=+j\\tan\\beta\\ell$$",
    "kind": "equation",
    "topics": [
@@ -346,7 +346,7 @@
   },
   {
    "id": "card-transients-01",
-   "front": "One-way transit time on a line?",
+   "front": "What is the one-way transit time on a line?",
    "back": "$$T=\\frac{\\ell}{u_p}$$",
    "kind": "equation",
    "topics": [
@@ -355,7 +355,7 @@
   },
   {
    "id": "card-transients-02",
-   "front": "First wave launched when a step source switches on?",
+   "front": "What is the first voltage wave launched when a step source switches on?",
    "back": "$$V_1^+=V_s\\,\\frac{Z_0}{R_s+Z_0}$$",
    "kind": "equation",
    "topics": [
@@ -364,7 +364,7 @@
   },
   {
    "id": "card-transients-03",
-   "front": "$\\Gamma_s$ for a source with internal resistance $R_s$?",
+   "front": "What is the source reflection coefficient $\\Gamma_s$ for internal resistance $R_s$?",
    "back": "$$\\Gamma_s=\\frac{R_s-Z_0}{R_s+Z_0}$$",
    "kind": "equation",
    "topics": [
@@ -373,7 +373,7 @@
   },
   {
    "id": "card-transients-04",
-   "front": "Steady-state voltage after all reflections die out?",
+   "front": "What is the steady-state voltage after all the reflections die out?",
    "back": "The DC voltage divider:$$V_\\infty=V_s\\,\\frac{R_L}{R_s+R_L}$$",
    "kind": "concept",
    "topics": [

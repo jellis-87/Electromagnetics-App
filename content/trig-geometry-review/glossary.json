@@ -1,0 +1,208 @@
+{
+ "unit": "Trigonometry and geometry review",
+ "format": "Text with inline TeX in $...$ and display TeX in $$...$$. Glossary symbol, units and equation fields are TeX without delimiters; figure names a diagram in tools/glossary_figs.py.",
+ "terms": [
+  {
+   "term": "Radian",
+   "symbol": "\\text{rad}",
+   "units": "",
+   "definition": "The angle that cuts an arc equal to the radius; $2\\pi$ rad is a full turn.",
+   "widget": "unitcircle",
+   "topics": [
+    "trig"
+   ],
+   "equation": "\\theta=\\frac{s}{r},\\qquad 2\\pi\\ \\text{rad}=360^\\circ,\\qquad 1\\ \\text{rad}\\approx57.3^\\circ",
+   "figure": "radian"
+  },
+  {
+   "term": "Unit circle",
+   "symbol": "",
+   "units": "",
+   "definition": "The circle of radius 1. The point at angle $\\theta$ on it is $(\\cos\\theta,\\sin\\theta)$.",
+   "widget": "unitcircle",
+   "topics": [
+    "trig"
+   ],
+   "equation": "x=\\cos\\theta,\\quad y=\\sin\\theta,\\quad x^2+y^2=1",
+   "figure": "unitcircle"
+  },
+  {
+   "term": "Reference angle",
+   "symbol": "",
+   "units": "",
+   "definition": "The acute angle between the terminal side and the $x$ axis. It sets the magnitude of the trig values.",
+   "widget": "unitcircle",
+   "topics": [
+    "trig"
+   ],
+   "equation": "\\theta_{\\text{ref}}=\\begin{cases}\\theta & \\text{QI}\\\\ 180^\\circ-\\theta & \\text{QII}\\\\ \\theta-180^\\circ & \\text{QIII}\\\\ 360^\\circ-\\theta & \\text{QIV}\\end{cases}",
+   "figure": "refangle"
+  },
+  {
+   "term": "Hypotenuse",
+   "symbol": "",
+   "units": "",
+   "definition": "The side opposite the right angle; the longest side of a right triangle.",
+   "widget": "triangle",
+   "topics": [
+    "trig"
+   ],
+   "equation": "c=\\sqrt{a^2+b^2},\\qquad\\sin\\theta=\\frac{\\text{opp}}{c},\\quad\\cos\\theta=\\frac{\\text{adj}}{c}",
+   "figure": "righttri"
+  },
+  {
+   "term": "Law of cosines",
+   "symbol": "",
+   "units": "",
+   "definition": "Relates the three sides of any triangle to one of its angles. With $C=90^\\circ$ it reduces to Pythagoras.",
+   "widget": "triangle",
+   "topics": [
+    "trig"
+   ],
+   "equation": "c^2=a^2+b^2-2ab\\cos C",
+   "figure": "triangle"
+  },
+  {
+   "term": "Law of sines",
+   "symbol": "",
+   "units": "",
+   "definition": "In any triangle, each side is proportional to the sine of the opposite angle.",
+   "widget": "triangle",
+   "topics": [
+    "trig"
+   ],
+   "equation": "\\frac{a}{\\sin A}=\\frac{b}{\\sin B}=\\frac{c}{\\sin C}",
+   "figure": "triangle"
+  },
+  {
+   "term": "atan2",
+   "symbol": "\\operatorname{atan2}(y,x)",
+   "units": "",
+   "definition": "The angle of the point $(x,y)$ in the correct quadrant, from $-180^\\circ$ to $180^\\circ$.",
+   "widget": "unitcircle",
+   "topics": [
+    "trig"
+   ],
+   "equation": "\\theta=\\tan^{-1}\\frac{y}{x}\\ \\ (x>0)\\qquad\\theta=\\tan^{-1}\\frac{y}{x}\\pm180^\\circ\\ \\ (x<0)",
+   "figure": "atan2"
+  },
+  {
+   "term": "Phase shift",
+   "symbol": "\\phi",
+   "units": "",
+   "definition": "The angle that slides a sinusoid along the time axis: $\\cos(\\omega t+\\phi)$ leads $\\cos\\omega t$ by $\\phi$.",
+   "widget": "unitcircle",
+   "topics": [
+    "trig"
+   ],
+   "equation": "\\cos(\\omega t+\\phi)=\\cos\\!\\big(\\omega(t+\\phi/\\omega)\\big),\\qquad\\Delta t=\\frac{\\phi}{\\omega}",
+   "figure": "phaseshift"
+  },
+  {
+   "term": "Arc length",
+   "symbol": "s",
+   "units": "m",
+   "definition": "$s=r\\theta$ for an angle $\\theta$ in radians.",
+   "widget": null,
+   "topics": [
+    "trig"
+   ],
+   "equation": "s=r\\theta,\\qquad A_{\\text{sector}}=\\tfrac12r^2\\theta",
+   "figure": "radian"
+  },
+  {
+   "term": "Solid angle",
+   "symbol": "\\Omega",
+   "units": "sr",
+   "definition": "Area cut from a sphere by a cone, divided by $R^2$. A full sphere is $4\\pi$ sr.",
+   "widget": null,
+   "topics": [
+    "trig"
+   ],
+   "equation": "\\Omega=\\frac{A}{R^2}=\\iint\\sin\\theta\\,d\\theta\\,d\\phi,\\qquad\\Omega_{\\text{sphere}}=4\\pi\\ \\text{sr}",
+   "figure": "solidangle"
+  },
+  {
+   "term": "Steradian",
+   "symbol": "\\text{sr}",
+   "units": "",
+   "definition": "The unit of solid angle.",
+   "widget": null,
+   "topics": [
+    "trig"
+   ],
+   "equation": "1\\ \\text{sr}:\\ A=R^2\\ \\text{on a sphere of radius }R",
+   "figure": "solidangle"
+  },
+  {
+   "term": "Hyperbolic functions",
+   "symbol": "\\cosh,\\ \\sinh,\\ \\tanh",
+   "units": "",
+   "definition": "Exponential cousins of the trig functions: $\\cosh x=\\tfrac12(e^x+e^{-x})$.",
+   "widget": null,
+   "topics": [
+    "trig"
+   ],
+   "equation": "\\cosh x=\\frac{e^x+e^{-x}}{2}\\qquad\\sinh x=\\frac{e^x-e^{-x}}{2}\\qquad\\tanh x=\\frac{\\sinh x}{\\cosh x}"
+  },
+  {
+   "term": "Similar triangles",
+   "symbol": "",
+   "units": "",
+   "definition": "Triangles with equal angles; their sides are proportional.",
+   "widget": "triangle",
+   "topics": [
+    "trig"
+   ],
+   "equation": "\\frac{a}{a'}=\\frac{b}{b'}=\\frac{c}{c'}",
+   "figure": "similar"
+  },
+  {
+   "term": "Euler's formula",
+   "symbol": "e^{j\\theta}",
+   "units": "",
+   "definition": "Writes a point on the unit circle in the complex plane as a complex exponential.",
+   "widget": "unitcircle",
+   "topics": [
+    "trig"
+   ],
+   "equation": "e^{j\\theta}=\\cos\\theta+j\\sin\\theta\\qquad\\cos\\theta=\\frac{e^{j\\theta}+e^{-j\\theta}}{2}\\qquad\\sin\\theta=\\frac{e^{j\\theta}-e^{-j\\theta}}{2j}",
+   "figure": "polar"
+  },
+  {
+   "term": "Complex exponential",
+   "symbol": "Ae^{j\\theta}",
+   "units": "",
+   "definition": "A complex number written as a magnitude $A$ and an angle $\\theta$; the exponential form of polar form.",
+   "widget": "unitcircle",
+   "topics": [
+    "trig"
+   ],
+   "equation": "Ae^{j\\theta}=A\\cos\\theta+jA\\sin\\theta=A\\angle\\theta",
+   "figure": "polar"
+  },
+  {
+   "term": "De Moivre's theorem",
+   "symbol": "",
+   "units": "",
+   "definition": "Raising $e^{j\\theta}$ to the $n$th power multiplies its angle by $n$.",
+   "widget": null,
+   "topics": [
+    "trig"
+   ],
+   "equation": "\\left(e^{j\\theta}\\right)^n=e^{jn\\theta}=\\cos n\\theta+j\\sin n\\theta"
+  },
+  {
+   "term": "Complementary angles",
+   "symbol": "",
+   "units": "",
+   "definition": "Two angles adding to $90^\\circ$. $\\sin\\theta=\\cos(90^\\circ-\\theta)$.",
+   "widget": "unitcircle",
+   "topics": [
+    "trig"
+   ],
+   "equation": "\\alpha+\\beta=90^\\circ,\\qquad\\sin\\alpha=\\cos\\beta",
+   "figure": "righttri"
+  }
+ ]
+}

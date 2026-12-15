@@ -10,30 +10,30 @@ MU0=4e-7*math.pi
 T=["magnetostatics"]
 
 C=[
-("Magnetic force on a moving charge?",D(r"\mathbf{F}_m=q\,\mathbf{u}\times\mathbf{B}")+"It is perpendicular to the velocity, so it does no work.","equation",T),
-("Lorentz force?",D(r"\mathbf{F}=q\mathbf{E}+q\,\mathbf{u}\times\mathbf{B}"),"equation",T),
-("Force on a straight wire of length $\\ell$ carrying $I$ in a uniform $\\mathbf{B}$?",D(r"\mathbf{F}=I\,\boldsymbol{\ell}\times\mathbf{B}")+"$\\boldsymbol{\\ell}$ points along the current.","equation",T),
-("Biot–Savart law?",D(r"d\mathbf{H}=\frac{I}{4\pi}\,\frac{d\mathbf{l}\times\hat{\mathbf{R}}}{R^2}")+"$\\hat{\\mathbf{R}}$ points from the current element to the field point.","equation",T),
-("$\\mathbf{H}$ of an infinitely long straight wire?",D(r"\mathbf{H}=\hat{\boldsymbol{\phi}}\,\frac{I}{2\pi r}")+"Circles the wire by the right-hand rule.","equation",T),
-("$\\mathbf{H}$ at the center of a circular loop of radius $a$?",D(r"H=\frac{I}{2a}"),"equation",T),
-("$\\mathbf{H}$ on the axis of a circular loop?",D(r"\mathbf{H}=\hat{\mathbf{z}}\,\frac{Ia^2}{2(a^2+z^2)^{3/2}}"),"equation",T),
-("$\\mathbf{H}$ of a finite straight segment, at distance $r$?",D(r"H=\frac{I}{4\pi r}\left(\cos\alpha_1-\cos\alpha_2\right)")+"$\\alpha_1$ and $\\alpha_2$ are the angles from the wire's direction to the lines joining its two ends to the point.","equation",T),
-("Gauss's law for magnetism?",D(r"\oint_S\mathbf{B}\cdot d\mathbf{s}=0,\qquad\nabla\cdot\mathbf{B}=0")+"There are no magnetic charges; field lines always close.","equation",T),
-("Ampère's law, integral form?",D(r"\oint_C\mathbf{H}\cdot d\mathbf{l}=I_{\mathrm{enc}}"),"equation",T),
-("Ampère's law, differential form (statics)?",D(r"\nabla\times\mathbf{H}=\mathbf{J}"),"equation",T),
-("$\\mathbf{H}$ inside a long solenoid with $n$ turns per meter?",D(r"\mathbf{H}=\hat{\mathbf{z}}\,nI")+"Uniform inside and nearly zero outside.","equation",T),
-("$\\mathbf{H}$ inside a toroid with $N$ turns?",D(r"H=\frac{NI}{2\pi r}")+"Zero outside the windings.","equation",T),
-("$\\mathbf{H}$ inside a solid round wire carrying uniform current?",D(r"H=\frac{Ir}{2\pi a^2}\qquad(r\le a)"),"equation",T),
-("Force per unit length between two parallel wires?",D(r"F'=\frac{\mu_0I_1I_2}{2\pi d}")+"Currents in the same direction attract; opposite currents repel.","equation",T),
-("Magnetic flux through a surface?",D(r"\Phi=\int_S\mathbf{B}\cdot d\mathbf{s}")+"In webers (Wb).","equation",T),
-("Definition of inductance?",D(r"L=\frac{\Lambda}{I}=\frac{N\Phi}{I}"),"equation",T),
-("Inductance of a long solenoid?",D(r"L=\frac{\mu N^2A}{\ell}"),"equation",T),
-("Energy stored in an inductor, and the magnetic energy density?",D(r"W_m=\tfrac12LI^2,\qquad w_m=\tfrac12\mu H^2"),"equation",T),
-("Boundary condition on normal $\\mathbf{B}$?",D(r"B_{1n}=B_{2n}"),"equation",T),
-("Boundary condition on tangential $\\mathbf{H}$?",D(r"\hat{\mathbf{n}}_2\times(\mathbf{H}_1-\mathbf{H}_2)=\mathbf{J}_s")+"With no surface current, $H_{1t}=H_{2t}$.","equation",T),
+("What is the magnetic force on a charge $q$ moving with velocity $\\mathbf{u}$ through a field $\\mathbf{B}$?",D(r"\mathbf{F}_m=q\,\mathbf{u}\times\mathbf{B}")+"It is perpendicular to the velocity, so it does no work.","equation",T),
+("What is the total (Lorentz) force on a charge moving through both $\\mathbf{E}$ and $\\mathbf{B}$?",D(r"\mathbf{F}=q\mathbf{E}+q\,\mathbf{u}\times\mathbf{B}"),"equation",T),
+("What is the force on a straight wire of length $\\ell$ carrying $I$ in a uniform $\\mathbf{B}$?",D(r"\mathbf{F}=I\,\boldsymbol{\ell}\times\mathbf{B}")+"$\\boldsymbol{\\ell}$ points along the current.","equation",T),
+("What field $d\\mathbf{H}$ does a current element $I\\,d\\mathbf{l}$ produce (the Biot–Savart law)?",D(r"d\mathbf{H}=\frac{I}{4\pi}\,\frac{d\mathbf{l}\times\hat{\mathbf{R}}}{R^2}")+"$\\hat{\\mathbf{R}}$ points from the current element to the field point.","equation",T),
+("What is $\\mathbf{H}$ around an infinitely long straight wire?",D(r"\mathbf{H}=\hat{\boldsymbol{\phi}}\,\frac{I}{2\pi \rho}")+"Circles the wire by the right-hand rule.","equation",T),
+("What is $\\mathbf{H}$ at the center of a circular loop of radius $a$?",D(r"H=\frac{I}{2a}"),"equation",T),
+("What is $\\mathbf{H}$ on the axis of a circular loop of radius $a$?",D(r"\mathbf{H}=\hat{\mathbf{z}}\,\frac{Ia^2}{2(a^2+z^2)^{3/2}}"),"equation",T),
+("What is $\\mathbf{H}$ at distance $\\rho$ from a finite straight wire segment?",D(r"H=\frac{I}{4\pi \rho}\left(\cos\alpha_1-\cos\alpha_2\right)")+"$\\alpha_1$ and $\\alpha_2$ are the angles from the wire's direction to the lines joining its two ends to the point.","equation",T),
+("What is Gauss's law for magnetism?",D(r"\oint_S\mathbf{B}\cdot d\mathbf{s}=0,\qquad\nabla\cdot\mathbf{B}=0")+"There are no magnetic charges; field lines always close.","equation",T),
+("What is Ampère's law in integral form?",D(r"\oint_C\mathbf{H}\cdot d\mathbf{l}=I_{\mathrm{enc}}"),"equation",T),
+("What is Ampère's law in differential form (statics)?",D(r"\nabla\times\mathbf{H}=\mathbf{J}"),"equation",T),
+("What is $\\mathbf{H}$ inside a long solenoid with $n$ turns per meter?",D(r"\mathbf{H}=\hat{\mathbf{z}}\,nI")+"Uniform inside and nearly zero outside.","equation",T),
+("What is $\\mathbf{H}$ inside a toroid with $N$ turns?",D(r"H=\frac{NI}{2\pi \rho}")+"Zero outside the windings.","equation",T),
+("What is $\\mathbf{H}$ inside a solid round wire carrying a uniform current?",D(r"H=\frac{I\rho}{2\pi a^2}\qquad(\rho\le a)"),"equation",T),
+("What is the force per unit length between two parallel wires?",D(r"F'=\frac{\mu_0I_1I_2}{2\pi d}")+"Currents in the same direction attract; opposite currents repel.","equation",T),
+("How is the magnetic flux through a surface defined?",D(r"\Phi=\int_S\mathbf{B}\cdot d\mathbf{s}")+"In webers (Wb).","equation",T),
+("How is inductance defined?",D(r"L=\frac{\Lambda}{I}=\frac{N\Phi}{I}"),"equation",T),
+("What is the inductance of a long solenoid?",D(r"L=\frac{\mu N^2A}{\ell}"),"equation",T),
+("What is the energy stored in an inductor, and the magnetic energy density?",D(r"W_m=\tfrac12LI^2,\qquad w_m=\tfrac12\mu H^2"),"equation",T),
+("What boundary condition does normal $\\mathbf{B}$ satisfy?",D(r"B_{1n}=B_{2n}"),"equation",T),
+("What boundary condition does tangential $\\mathbf{H}$ satisfy?",D(r"\hat{\mathbf{n}}_2\times(\mathbf{H}_1-\mathbf{H}_2)=\mathbf{J}_s")+"With no surface current, $H_{1t}=H_{2t}$.","equation",T),
 ("What happens to $\\mathbf{B}$ leaving iron into air?","It leaves almost exactly normal to the surface: tangential $H$ is continuous, so tangential $B$ drops by $\\mu_r$.","concept",T),
-("Diamagnetic, paramagnetic and ferromagnetic?","Diamagnetic: $\\mu_r$ slightly below 1 (copper). Paramagnetic: slightly above 1 (aluminum). Ferromagnetic: $\\mu_r\\gg1$ and nonlinear (iron, nickel).","concept",T),
-("Magnetic vector potential?",D(r"\mathbf{B}=\nabla\times\mathbf{A}")+"Possible because $\\nabla\\cdot\\mathbf{B}=0$.","equation",T),
+("How do diamagnetic, paramagnetic and ferromagnetic materials differ?","Diamagnetic: $\\mu_r$ slightly below 1 (copper). Paramagnetic: slightly above 1 (aluminum). Ferromagnetic: $\\mu_r\\gg1$ and nonlinear (iron, nickel).","concept",T),
+("How is the magnetic vector potential $\\mathbf{A}$ defined?",D(r"\mathbf{B}=\nabla\times\mathbf{A}")+"Possible because $\\nabla\\cdot\\mathbf{B}=0$.","equation",T),
 ]
 
 G=[
@@ -46,7 +46,7 @@ G=[
 ("Magnetic flux","\\Phi","\\mathrm{Wb}","$\\Phi=\\int_S\\mathbf{B}\\cdot d\\mathbf{s}$. Through any closed surface it is zero.",None,T),
 ("Magnetic dipole","\\mathbf{m}=I\\mathbf{A}","\\mathrm{A\\,m^2}","A small current loop. Far away its field looks like an electric dipole's field.","biot",T),
 ("Solenoid","","","A helical coil. Inside a long one, $H=nI$ along the axis, where $n$ is turns per meter.","biot",T),
-("Toroid","","","A solenoid bent into a ring. $H=\\dfrac{NI}{2\\pi r}$ inside the windings and zero outside.","ampere",T),
+("Toroid","","","A solenoid bent into a ring. $H=\\dfrac{NI}{2\\pi \\rho}$ inside the windings and zero outside.","ampere",T),
 ("Inductance","L","\\mathrm{H}","Flux linkage per unit current: $L=N\\Phi/I$. Depends only on geometry and $\\mu$.",None,T),
 ("Mutual inductance","M_{12}","\\mathrm{H}","Flux linking circuit 2 per unit current in circuit 1.",None,T),
 ("Magnetic energy","W_m","\\mathrm{J}","Energy stored in the field: $W_m=\\tfrac12\\int\\mu H^2\\,dV=\\tfrac12LI^2$.",None,T),
@@ -81,14 +81,14 @@ add(difficulty=1,title="Force on a current-carrying wire",
 I,r=10,0.05; H=I/(2*math.pi*r)
 add(difficulty=1,title="Field of a long wire",
  prompt="A long straight wire carries $10\\ \\mathrm{A}$. Find $H$ and $B$ in air $5\\ \\mathrm{cm}$ from it, and compare $B$ with Earth's field of about $50\\ \\mu\\mathrm{T}$.",
- hints=["$H=\\dfrac{I}{2\\pi r}$ and $B=\\mu_0H$."],
+ hints=["$H=\\dfrac{I}{2\\pi \\rho}$ and $B=\\mu_0H$."],
  steps=[D(f"H=\\frac{{10}}{{2\\pi(0.05)}}={teng(H,'A/m')}"),D(f"B=\\mu_0H={teng(MU0*H,'T')}"),f"That is {tr(100*MU0*H/50e-6)}% of Earth's field, enough to deflect a compass."],
  answers=[{"label":"H","value":teng(H,'A/m')},{"label":"B","value":teng(MU0*H,'T')}],widget="ampere")
 
 I,L,r=2,0.5,0.2; c1=L/math.hypot(r,L); H=I/(4*math.pi*r)*2*c1
 add(difficulty=2,title="Finite wire segment",
  prompt="A straight wire $1\\ \\mathrm{m}$ long carries $2\\ \\mathrm{A}$. Find $H$ at a point $20\\ \\mathrm{cm}$ from its midpoint, on the perpendicular bisector. How much does treating it as infinitely long overestimate the field?",
- hints=["$H=\\dfrac{I}{4\\pi r}(\\cos\\alpha_1-\\cos\\alpha_2)$.","By symmetry $\\cos\\alpha_1=-\\cos\\alpha_2=\\dfrac{0.5}{\\sqrt{0.5^2+0.2^2}}$."],
+ hints=["$H=\\dfrac{I}{4\\pi \\rho}(\\cos\\alpha_1-\\cos\\alpha_2)$.","By symmetry $\\cos\\alpha_1=-\\cos\\alpha_2=\\dfrac{0.5}{\\sqrt{0.5^2+0.2^2}}$."],
  steps=[D(f"\\cos\\alpha_1=\\frac{{0.5}}{{\\sqrt{{0.29}}}}={tr(c1)}"),D(f"H=\\frac{{2}}{{4\\pi(0.2)}}(2)({tr(c1)})={teng(H,'A/m')}"),D(f"H_\\infty=\\frac{{2}}{{2\\pi(0.2)}}={teng(I/(2*math.pi*r),'A/m')}"),f"The infinite-wire formula is {tr(100*(1/c1-1))}% too high here."],
  answers=[{"label":"H","value":teng(H,'A/m')},{"label":r"H_\infty","value":teng(I/(2*math.pi*r),'A/m')}],widget="biot")
 
@@ -115,16 +115,16 @@ add(difficulty=1,title="Long solenoid",
 
 I,a,b=5,1e-3,4e-3; H1=I*0.5e-3/(2*math.pi*a*a); H2=I/(2*math.pi*3e-3)
 add(difficulty=2,title="Ampère's law in a coax",
- prompt="A coax has a solid inner conductor of radius $1\\ \\mathrm{mm}$ carrying $5\\ \\mathrm{A}$ (spread uniformly) and a thin outer conductor at $4\\ \\mathrm{mm}$ carrying the $5\\ \\mathrm{A}$ return. Find $H$ at $r=0.5\\ \\mathrm{mm}$, $3\\ \\mathrm{mm}$ and $6\\ \\mathrm{mm}$.",
- hints=["Use circles of radius $r$: $H(2\\pi r)=I_{\\mathrm{enc}}$.","Inside the inner conductor $I_{\\mathrm{enc}}=I\\,r^2/a^2$. Outside everything, the currents cancel."],
- steps=[D(f"r=0.5\\ \\mathrm{{mm}}:\\ H=\\frac{{Ir}}{{2\\pi a^2}}={teng(H1,'A/m')}"),D(f"r=3\\ \\mathrm{{mm}}:\\ H=\\frac{{I}}{{2\\pi r}}={teng(H2,'A/m')}"),D(r"r=6\ \mathrm{mm}:\ I_{\mathrm{enc}}=5-5=0\ \Rightarrow\ H=0"),"A coax keeps its magnetic field inside, which is why it doesn't radiate or pick up interference."],
+ prompt="A coax has a solid inner conductor of radius $1\\ \\mathrm{mm}$ carrying $5\\ \\mathrm{A}$ (spread uniformly) and a thin outer conductor at $4\\ \\mathrm{mm}$ carrying the $5\\ \\mathrm{A}$ return. Find $H$ at $\\rho=0.5\\ \\mathrm{mm}$, $3\\ \\mathrm{mm}$ and $6\\ \\mathrm{mm}$.",
+ hints=["Use circles of radius $\\rho$: $H(2\\pi \\rho)=I_{\\mathrm{enc}}$.","Inside the inner conductor $I_{\\mathrm{enc}}=I\\,\\rho^2/a^2$. Outside everything, the currents cancel."],
+ steps=[D(f"\\rho=0.5\\ \\mathrm{{mm}}:\\ H=\\frac{{I\\rho}}{{2\\pi a^2}}={teng(H1,'A/m')}"),D(f"\\rho=3\\ \\mathrm{{mm}}:\\ H=\\frac{{I}}{{2\\pi \\rho}}={teng(H2,'A/m')}"),D(r"\rho=6\ \mathrm{mm}:\ I_{\mathrm{enc}}=5-5=0\ \Rightarrow\ H=0"),"A coax keeps its magnetic field inside, which is why it doesn't radiate or pick up interference."],
  answers=[{"label":r"H(0.5\ \mathrm{mm})","value":teng(H1,'A/m')},{"label":r"H(3\ \mathrm{mm})","value":teng(H2,'A/m')},{"label":r"H(6\ \mathrm{mm})","value":"0"}],widget="ampere")
 
 N,I,r=200,1,0.05; H=N*I/(2*math.pi*r)
 add(difficulty=1,title="Toroid",
  prompt="A toroid has $200$ turns carrying $1\\ \\mathrm{A}$. Find $H$ inside the core at a mean radius of $5\\ \\mathrm{cm}$, and outside it.",
  hints=["A circle inside the core links the current $NI$; one outside links zero net current."],
- steps=[D(f"H(2\\pi r)=NI\\ \\Rightarrow\\ H=\\frac{{(200)(1)}}{{2\\pi(0.05)}}={teng(H,'A/m')}"),"Outside, a loop links each turn twice (going up and coming down), so $I_{\\mathrm{enc}}=0$ and $H=0$."],
+ steps=[D(f"H(2\\pi \\rho)=NI\\ \\Rightarrow\\ H=\\frac{{(200)(1)}}{{2\\pi(0.05)}}={teng(H,'A/m')}"),"Outside, a loop links each turn twice (going up and coming down), so $I_{\\mathrm{enc}}=0$ and $H=0$."],
  answers=[{"label":r"H_{\text{inside}}","value":teng(H,'A/m')},{"label":r"H_{\text{outside}}","value":"0"}],widget="ampere")
 
 I1,I2,d=10,20,0.05; Fp=MU0*I1*I2/(2*math.pi*d)

@@ -1,6 +1,6 @@
 {
  "unit": "Polarization",
- "format": "Text with inline TeX in $...$ and display TeX in $$...$$. Glossary symbol and units fields are TeX without delimiters.",
+ "format": "Text with inline TeX in $...$ and display TeX in $$...$$. Glossary symbol, units and equation fields are TeX without delimiters; figure names a diagram in tools/glossary_figs.py.",
  "terms": [
   {
    "term": "Polarization",
@@ -10,7 +10,9 @@
    "widget": "polarization",
    "topics": [
     "polarization"
-   ]
+   ],
+   "equation": "\\tilde{\\mathbf{E}}(z)=\\left(\\hat{\\mathbf{x}}a_x+\\hat{\\mathbf{y}}a_ye^{j\\delta}\\right)e^{-jkz}",
+   "figure": "pol-ell"
   },
   {
    "term": "Linear polarization",
@@ -20,7 +22,9 @@
    "widget": "polarization",
    "topics": [
     "polarization"
-   ]
+   ],
+   "equation": "\\delta=0\\ \\text{or}\\ \\pm180^\\circ:\\qquad\\mathbf{E}(0,t)=\\left(\\hat{\\mathbf{x}}a_x\\pm\\hat{\\mathbf{y}}a_y\\right)\\cos\\omega t",
+   "figure": "pol-lin"
   },
   {
    "term": "Circular polarization",
@@ -30,7 +34,9 @@
    "widget": "polarization",
    "topics": [
     "polarization"
-   ]
+   ],
+   "equation": "a_x=a_y=a,\\ \\delta=\\pm90^\\circ:\\qquad|\\mathbf{E}|=a,\\quad\\psi(t)=\\mp\\omega t",
+   "figure": "pol-circ"
   },
   {
    "term": "Elliptical polarization",
@@ -40,7 +46,9 @@
    "widget": "polarization",
    "topics": [
     "polarization"
-   ]
+   ],
+   "equation": "\\mathbf{E}(0,t)=\\hat{\\mathbf{x}}a_x\\cos\\omega t+\\hat{\\mathbf{y}}a_y\\cos(\\omega t+\\delta)",
+   "figure": "pol-ell"
   },
   {
    "term": "Left-hand circular (LHC)",
@@ -50,7 +58,9 @@
    "widget": "polarization",
    "topics": [
     "polarization"
-   ]
+   ],
+   "equation": "\\tilde{\\mathbf{E}}=a\\left(\\hat{\\mathbf{x}}+j\\hat{\\mathbf{y}}\\right)e^{-jkz}",
+   "figure": "pol-circ"
   },
   {
    "term": "Right-hand circular (RHC)",
@@ -60,7 +70,9 @@
    "widget": "polarization",
    "topics": [
     "polarization"
-   ]
+   ],
+   "equation": "\\tilde{\\mathbf{E}}=a\\left(\\hat{\\mathbf{x}}-j\\hat{\\mathbf{y}}\\right)e^{-jkz}",
+   "figure": "pol-circ"
   },
   {
    "term": "Phase difference",
@@ -70,7 +82,8 @@
    "widget": "polarization",
    "topics": [
     "polarization"
-   ]
+   ],
+   "equation": "\\delta=\\phi_y-\\phi_x"
   },
   {
    "term": "Auxiliary angle",
@@ -80,7 +93,8 @@
    "widget": "polarization",
    "topics": [
     "polarization"
-   ]
+   ],
+   "equation": "\\psi_0=\\tan^{-1}\\frac{a_y}{a_x},\\qquad0\\le\\psi_0\\le90^\\circ"
   },
   {
    "term": "Rotation angle",
@@ -90,7 +104,9 @@
    "widget": "polarization",
    "topics": [
     "polarization"
-   ]
+   ],
+   "equation": "\\tan2\\gamma=\\tan2\\psi_0\\cos\\delta,\\qquad-90^\\circ\\le\\gamma\\le90^\\circ",
+   "figure": "pol-ell"
   },
   {
    "term": "Ellipticity angle",
@@ -100,7 +116,9 @@
    "widget": "polarization",
    "topics": [
     "polarization"
-   ]
+   ],
+   "equation": "\\sin2\\chi=\\sin2\\psi_0\\sin\\delta,\\qquad\\tan\\chi=\\pm\\frac{1}{R},\\qquad-45^\\circ\\le\\chi\\le45^\\circ",
+   "figure": "pol-ell"
   },
   {
    "term": "Axial ratio",
@@ -110,7 +128,9 @@
    "widget": "polarization",
    "topics": [
     "polarization"
-   ]
+   ],
+   "equation": "R=\\frac{a_\\xi}{a_\\eta}=\\frac{\\text{major axis}}{\\text{minor axis}},\\qquad1\\le R\\le\\infty",
+   "figure": "pol-ell"
   }
  ]
 }

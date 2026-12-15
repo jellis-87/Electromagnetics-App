@@ -1,0 +1,330 @@
+{
+ "unit": "Calculus review",
+ "format": "Text with inline TeX in $...$ and display TeX in $$...$$. Glossary symbol, units and equation fields are TeX without delimiters; figure names a diagram in tools/glossary_figs.py.",
+ "cards": [
+  {
+   "id": "card-calculus-01",
+   "front": "How is the derivative $f'(x)$ defined as a limit?",
+   "back": "$$f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$$The slope of the tangent line, or the instantaneous rate of change.",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-02",
+   "front": "What is the derivative of $x^n$ (the power rule)?",
+   "back": "$$\\frac{d}{dx}x^n=nx^{n-1}$$Works for any real $n$, including negative and fractional powers.",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-03",
+   "front": "What is the derivative of a product $f(x)\\,g(x)$?",
+   "back": "$$(fg)'=f'g+fg'$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-04",
+   "front": "What is the derivative of a quotient $f(x)/g(x)$?",
+   "back": "$$\\left(\\frac{f}{g}\\right)'=\\frac{f'g-fg'}{g^2}$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-05",
+   "front": "How do you differentiate a function of a function, $f(g(x))$ (the chain rule)?",
+   "back": "$$\\frac{d}{dx}f\\big(g(x)\\big)=f'\\big(g(x)\\big)\\,g'(x)$$Derivative of the outside, evaluated at the inside, times the derivative of the inside.",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-06",
+   "front": "What are the derivatives of $\\sin x$, $\\cos x$ and $\\tan x$?",
+   "back": "$$(\\sin x)'=\\cos x,\\quad(\\cos x)'=-\\sin x,\\quad(\\tan x)'=\\sec^2x$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-07",
+   "front": "What are the derivatives of $e^{ax}$ and $\\ln x$?",
+   "back": "$$\\frac{d}{dx}e^{ax}=ae^{ax},\\qquad\\frac{d}{dx}\\ln x=\\frac1x$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-08",
+   "front": "What are $\\partial/\\partial t$ and $\\partial/\\partial z$ of $\\cos(\\omega t-\\beta z)$?",
+   "back": "$$\\frac{\\partial}{\\partial t}=-\\omega\\sin(\\omega t-\\beta z),\\qquad\\frac{\\partial}{\\partial z}=\\beta\\sin(\\omega t-\\beta z)$$Chain rule, holding the other variable fixed.",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-09",
+   "front": "What is a partial derivative?",
+   "back": "The rate of change of a function of several variables with respect to one of them, holding all the others constant. $\\partial f/\\partial x$ is the slope of the slice of $f$ along $x$.",
+   "kind": "concept",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-10",
+   "front": "Do mixed partial derivatives depend on the order?",
+   "back": "$$\\frac{\\partial^2f}{\\partial x\\,\\partial y}=\\frac{\\partial^2f}{\\partial y\\,\\partial x}$$No, for any smooth function (Clairaut's theorem).",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-11",
+   "front": "How do you write the total differential $df$ of $f(x,y,z)$?",
+   "back": "$$df=\\frac{\\partial f}{\\partial x}dx+\\frac{\\partial f}{\\partial y}dy+\\frac{\\partial f}{\\partial z}dz=\\nabla f\\cdot d\\mathbf{l}$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-12",
+   "front": "How do you estimate the change in $f$ caused by a small change $\\Delta x$?",
+   "back": "$$\\Delta f\\approx f'(x)\\,\\Delta x,\\qquad\\frac{\\Delta f}{f}\\approx n\\frac{\\Delta x}{x}\\ \\text{ for }f\\propto x^n$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-13",
+   "front": "What does the fundamental theorem of calculus say?",
+   "back": "$$\\int_a^bf'(x)\\,dx=f(b)-f(a),\\qquad\\frac{d}{dx}\\int_a^xf(t)\\,dt=f(x)$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-14",
+   "front": "What is the integration by parts formula, and how do you pick $u$?",
+   "back": "$$\\int u\\,dv=uv-\\int v\\,du$$Pick $u$ by LIATE: logs, inverse trig, algebraic, trig, exponential.",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-15",
+   "front": "How does a substitution $u=g(x)$ change an integral?",
+   "back": "$$\\int f\\big(g(x)\\big)g'(x)\\,dx=\\int f(u)\\,du,\\quad u=g(x)$$Change the limits too for a definite integral.",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-16",
+   "front": "What are the antiderivatives of $x^n$, $1/x$ and $e^{ax}$?",
+   "back": "$$\\int x^n\\,dx=\\frac{x^{n+1}}{n+1},\\quad\\int\\frac{dx}{x}=\\ln|x|,\\quad\\int e^{ax}dx=\\frac{e^{ax}}{a}$$Plus a constant $C$.",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-17",
+   "front": "What is $\\int x e^{ax}\\,dx$?",
+   "back": "$$\\int xe^{ax}\\,dx=\\frac{e^{ax}}{a^2}(ax-1)+C$$By parts with $u=x$.",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-18",
+   "front": "What is the average of $\\sin^2$ or $\\cos^2$ over one period?",
+   "back": "$$\\frac1T\\int_0^T\\cos^2(\\omega t+\\phi)\\,dt=\\frac12$$Why time-average power has a factor $\\tfrac12$.",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-19",
+   "front": "What is $\\int\\dfrac{dx}{x^2+a^2}$?",
+   "back": "$$\\int\\frac{dx}{x^2+a^2}=\\frac1a\\tan^{-1}\\frac{x}{a}+C$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-20",
+   "front": "What is $\\int\\dfrac{dx}{(x^2+a^2)^{3/2}}$? (It appears in the field of a line of charge.)",
+   "back": "$$\\int\\frac{dx}{(x^2+a^2)^{3/2}}=\\frac{x}{a^2\\sqrt{x^2+a^2}}+C$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-21",
+   "front": "What is $\\int\\dfrac{x\\,dx}{(x^2+a^2)^{3/2}}$? (It appears in the field on the axis of a disk.)",
+   "back": "$$\\int\\frac{x\\,dx}{(x^2+a^2)^{3/2}}=-\\frac{1}{\\sqrt{x^2+a^2}}+C$$Substitute $u=x^2+a^2$.",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-22",
+   "front": "What is $\\int\\dfrac{dx}{\\sqrt{x^2+a^2}}$? (It appears in the potential of a line of charge.)",
+   "back": "$$\\int\\frac{dx}{\\sqrt{x^2+a^2}}=\\ln\\left(x+\\sqrt{x^2+a^2}\\right)+C$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-23",
+   "front": "What is the area element in polar coordinates, and the volume element in cylindrical and spherical coordinates?",
+   "back": "$$dA=\\rho\\,d\\rho\\,d\\phi,\\quad dv=\\rho\\,d\\rho\\,d\\phi\\,dz,\\quad dv=R^2\\sin\\theta\\,dR\\,d\\theta\\,d\\phi$$The extra factors are Jacobians.",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-24",
+   "front": "Which small-$x$ approximations (Taylor series about $x=0$) are worth knowing?",
+   "back": "$$e^x\\approx1+x,\\quad\\sin x\\approx x,\\quad\\cos x\\approx1-\\frac{x^2}{2},\\quad(1+x)^n\\approx1+nx$$For $|x|\\ll1$. Used for far-field and low-loss approximations.",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-25",
+   "front": "How does L'Hôpital's rule evaluate a $0/0$ or $\\infty/\\infty$ limit?",
+   "back": "$$\\lim\\frac{f}{g}=\\lim\\frac{f'}{g'}$$When the limit is $0/0$ or $\\infty/\\infty$.",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-26",
+   "front": "What does an indefinite integral $\\int f(x)\\,dx$ mean?",
+   "back": "The whole family of antiderivatives $F(x)+C$: every function whose derivative is $f$. They differ only by the constant $C$, which shifts the curve up or down.",
+   "kind": "concept",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-27",
+   "front": "Why does an indefinite integral need $+C$?",
+   "back": "The derivative of a constant is zero, so $F(x)$ and $F(x)+C$ have the same derivative. An initial condition such as $F(0)=2$ fixes $C$.",
+   "kind": "concept",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-28",
+   "front": "How do you check an indefinite integral?",
+   "back": "Differentiate your answer. You should get back the integrand exactly.",
+   "kind": "concept",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-29",
+   "front": "How do you integrate a sum $af+bg$ (linearity)?",
+   "back": "$$\\int\\big(af+bg\\big)\\,dx=a\\int f\\,dx+b\\int g\\,dx$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-30",
+   "front": "What are $\\int\\sin ax\\,dx$ and $\\int\\cos ax\\,dx$?",
+   "back": "$$\\int\\sin ax\\,dx=-\\frac{\\cos ax}{a}+C,\\qquad\\int\\cos ax\\,dx=\\frac{\\sin ax}{a}+C$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-31",
+   "front": "What are $\\int\\sec^2x\\,dx$ and $\\int\\tan x\\,dx$?",
+   "back": "$$\\int\\sec^2x\\,dx=\\tan x+C,\\qquad\\int\\tan x\\,dx=-\\ln|\\cos x|+C$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-32",
+   "front": "What is $\\int\\dfrac{dx}{ax+b}$?",
+   "back": "$$\\int\\frac{dx}{ax+b}=\\frac1a\\ln|ax+b|+C$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-33",
+   "front": "What are $\\int\\sin^2x\\,dx$ and $\\int\\cos^2x\\,dx$?",
+   "back": "$$\\int\\sin^2x\\,dx=\\frac x2-\\frac{\\sin2x}{4}+C$$$$\\int\\cos^2x\\,dx=\\frac x2+\\frac{\\sin2x}{4}+C$$From the half-angle identities.",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-34",
+   "front": "What is $\\int\\dfrac{dx}{\\sqrt{a^2-x^2}}$?",
+   "back": "$$\\int\\frac{dx}{\\sqrt{a^2-x^2}}=\\sin^{-1}\\frac xa+C$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-35",
+   "front": "What is $\\int\\dfrac{dx}{x^2-a^2}$? (Use partial fractions.)",
+   "back": "$$\\int\\frac{dx}{x^2-a^2}=\\frac{1}{2a}\\ln\\left|\\frac{x-a}{x+a}\\right|+C$$",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "card-calculus-36",
+   "front": "What is $\\int e^{ax}\\sin bx\\,dx$?",
+   "back": "$$\\int e^{ax}\\sin bx\\,dx=\\frac{e^{ax}\\left(a\\sin bx-b\\cos bx\\right)}{a^2+b^2}+C$$By parts twice; the original integral reappears and you solve for it.",
+   "kind": "equation",
+   "topics": [
+    "calculus"
+   ]
+  }
+ ]
+}

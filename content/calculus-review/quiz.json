@@ -1,0 +1,246 @@
+{
+ "unit": "calculus-review",
+ "format": "Text with inline TeX in $...$. The correct choice is at index answer; the app shuffles the choices.",
+ "questions": [
+  {
+   "id": "quiz-calculus-01",
+   "question": "What is $\\dfrac{d}{dx}\\left(x^2e^{3x}\\right)$?",
+   "choices": [
+    "$(2x+3x^2)e^{3x}$",
+    "$6xe^{3x}$",
+    "$2xe^{3x}$",
+    "$x^2e^{3x}$"
+   ],
+   "answer": 0,
+   "explain": "Product rule: $2x\\cdot e^{3x}+x^2\\cdot3e^{3x}$.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-02",
+   "question": "What is $\\dfrac{d}{dt}\\sin(\\omega t+\\phi)$?",
+   "choices": [
+    "$\\omega\\cos(\\omega t+\\phi)$",
+    "$\\cos(\\omega t+\\phi)$",
+    "$-\\omega\\cos(\\omega t+\\phi)$",
+    "$\\omega\\sin(\\omega t+\\phi)$"
+   ],
+   "answer": 0,
+   "explain": "Chain rule: the inside $\\omega t+\\phi$ has derivative $\\omega$.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-03",
+   "question": "For $f=x^2y^3$, what is $\\partial f/\\partial y$?",
+   "choices": [
+    "$3x^2y^2$",
+    "$2xy^3$",
+    "$6xy^2$",
+    "$5x^2y^3$"
+   ],
+   "answer": 0,
+   "explain": "Hold $x$ constant: $x^2$ is just a coefficient.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-04",
+   "question": "For $f=e^{xy}$, what is $\\partial^2f/\\partial x\\,\\partial y$?",
+   "choices": [
+    "$(1+xy)e^{xy}$",
+    "$xye^{xy}$",
+    "$e^{xy}$",
+    "$x^2e^{xy}$"
+   ],
+   "answer": 0,
+   "explain": "$\\partial f/\\partial x=ye^{xy}$; then $\\partial/\\partial y$ by the product rule gives $e^{xy}+xye^{xy}$.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-05",
+   "question": "In $\\int x\\cos x\\,dx$ by parts, the best choice of $u$ is",
+   "choices": [
+    "$u=x$",
+    "$u=\\cos x$",
+    "$u=x\\cos x$",
+    "$u=1$"
+   ],
+   "answer": 0,
+   "explain": "Choosing the algebraic factor makes $du=dx$ simpler, and $v=\\sin x$ is easy (LIATE).",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-06",
+   "question": "What is $\\int xe^{x}\\,dx$?",
+   "choices": [
+    "$(x-1)e^x+C$",
+    "$xe^x+C$",
+    "$\\tfrac12x^2e^x+C$",
+    "$(x+1)e^x+C$"
+   ],
+   "answer": 0,
+   "explain": "By parts: $xe^x-\\int e^xdx$.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-07",
+   "question": "What is $\\displaystyle\\int_0^{2\\pi}\\cos^2\\theta\\,d\\theta$?",
+   "choices": [
+    "$\\pi$",
+    "$2\\pi$",
+    "$0$",
+    "$\\pi/2$"
+   ],
+   "answer": 0,
+   "explain": "The average of $\\cos^2$ is $\\tfrac12$, times the interval $2\\pi$.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-08",
+   "question": "To integrate over a disk in polar coordinates, $dA=$",
+   "choices": [
+    "$\\rho\\,d\\rho\\,d\\phi$",
+    "$d\\rho\\,d\\phi$",
+    "$\\rho^2\\,d\\rho\\,d\\phi$",
+    "$d\\rho\\,d\\phi/\\rho$"
+   ],
+   "answer": 0,
+   "explain": "A patch has sides $d\\rho$ and $\\rho\\,d\\phi$.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-09",
+   "question": "Which substitution suits $\\int\\dfrac{x\\,dx}{(x^2+a^2)^{3/2}}$?",
+   "choices": [
+    "$u=x^2+a^2$",
+    "$u=x$",
+    "$x=a\\sin\\theta$",
+    "$u=(x^2+a^2)^{3/2}$"
+   ],
+   "answer": 0,
+   "explain": "Then $du=2x\\,dx$ and the integral becomes $\\tfrac12\\int u^{-3/2}du$.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-10",
+   "question": "For small $x$, $\\sqrt{1+x}\\approx$",
+   "choices": [
+    "$1+x/2$",
+    "$1+x$",
+    "$1+2x$",
+    "$1-x/2$"
+   ],
+   "answer": 0,
+   "explain": "$(1+x)^n\\approx1+nx$ with $n=\\tfrac12$.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-11",
+   "question": "What is $\\int\\cos 2x\\,dx$?",
+   "choices": [
+    "$\\tfrac12\\sin 2x+C$",
+    "$2\\sin 2x+C$",
+    "$-\\tfrac12\\sin 2x+C$",
+    "$\\sin 2x+C$"
+   ],
+   "answer": 0,
+   "explain": "Undo the chain rule: $\\frac{d}{dx}\\sin 2x=2\\cos 2x$, so divide by 2.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-12",
+   "question": "What is $\\int\\dfrac{dx}{x}$?",
+   "choices": [
+    "$\\ln|x|+C$",
+    "$-\\dfrac{1}{x^2}+C$",
+    "$\\ln x^2+C$",
+    "$\\dfrac{x^0}{0}+C$"
+   ],
+   "answer": 0,
+   "explain": "The power rule fails at $n=-1$; the logarithm fills the gap, with $|x|$ so it also works for $x<0$.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-13",
+   "question": "Why does an indefinite integral carry $+C$?",
+   "choices": [
+    "Every function with the same derivative differs by a constant",
+    "$C$ is the value of the integral at $x=0$",
+    "It accounts for rounding error",
+    "It is only needed for definite integrals"
+   ],
+   "answer": 0,
+   "explain": "$\\frac{d}{dx}C=0$, so $F(x)+C$ is a whole family of antiderivatives.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-14",
+   "question": "What is $\\int\\sec^2\\theta\\,d\\theta$?",
+   "choices": [
+    "$\\tan\\theta+C$",
+    "$\\sec\\theta\\tan\\theta+C$",
+    "$\\tfrac13\\sec^3\\theta+C$",
+    "$-\\cot\\theta+C$"
+   ],
+   "answer": 0,
+   "explain": "$\\frac{d}{d\\theta}\\tan\\theta=\\sec^2\\theta$.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-15",
+   "question": "What is $\\int\\sin^2x\\,dx$?",
+   "choices": [
+    "$\\dfrac{x}{2}-\\dfrac{\\sin 2x}{4}+C$",
+    "$\\dfrac{\\sin^3x}{3}+C$",
+    "$\\dfrac{x}{2}+\\dfrac{\\sin 2x}{4}+C$",
+    "$-\\cos^2x+C$"
+   ],
+   "answer": 0,
+   "explain": "Use $\\sin^2x=\\tfrac12(1-\\cos 2x)$ and integrate term by term.",
+   "topics": [
+    "calculus"
+   ]
+  },
+  {
+   "id": "quiz-calculus-16",
+   "question": "How can you check an indefinite integral?",
+   "choices": [
+    "Differentiate the answer and compare with the integrand",
+    "Integrate the answer again",
+    "Set $C=0$ and evaluate at $x=0$",
+    "Compare it with the area under the curve"
+   ],
+   "answer": 0,
+   "explain": "If $F'(x)=f(x)$, then $F$ is an antiderivative of $f$.",
+   "topics": [
+    "calculus"
+   ]
+  }
+ ]
+}

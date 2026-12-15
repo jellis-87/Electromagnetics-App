@@ -1,6 +1,6 @@
 {
  "unit": "Magnetostatics",
- "format": "Text with inline TeX in $...$ and display TeX in $$...$$. Glossary symbol and units fields are TeX without delimiters.",
+ "format": "Text with inline TeX in $...$ and display TeX in $$...$$. Glossary symbol, units and equation fields are TeX without delimiters; figure names a diagram in tools/glossary_figs.py.",
  "terms": [
   {
    "term": "Magnetic force",
@@ -10,7 +10,9 @@
    "widget": null,
    "topics": [
     "magnetostatics"
-   ]
+   ],
+   "equation": "\\mathbf{F}_m=q\\mathbf{u}\\times\\mathbf{B},\\qquad d\\mathbf{F}_m=I\\,d\\mathbf{l}\\times\\mathbf{B}",
+   "figure": "lorentz"
   },
   {
    "term": "Lorentz force",
@@ -20,7 +22,9 @@
    "widget": null,
    "topics": [
     "magnetostatics"
-   ]
+   ],
+   "equation": "\\mathbf{F}=q\\left(\\mathbf{E}+\\mathbf{u}\\times\\mathbf{B}\\right)",
+   "figure": "lorentz"
   },
   {
    "term": "Biot–Savart law",
@@ -30,7 +34,9 @@
    "widget": "biot",
    "topics": [
     "magnetostatics"
-   ]
+   ],
+   "equation": "d\\mathbf{H}=\\frac{I\\,d\\mathbf{l}\\times\\hat{\\mathbf{R}}}{4\\pi R^2},\\qquad\\mathbf{H}=\\frac{I}{4\\pi}\\int\\frac{d\\mathbf{l}\\times\\hat{\\mathbf{R}}}{R^2}",
+   "figure": "biot"
   },
   {
    "term": "Ampère's law",
@@ -40,7 +46,9 @@
    "widget": "ampere",
    "topics": [
     "magnetostatics"
-   ]
+   ],
+   "equation": "\\oint_C\\mathbf{H}\\cdot d\\mathbf{l}=I_{\\mathrm{enc}},\\qquad\\nabla\\times\\mathbf{H}=\\mathbf{J}",
+   "figure": "amperian"
   },
   {
    "term": "Amperian loop",
@@ -50,7 +58,9 @@
    "widget": "ampere",
    "topics": [
     "magnetostatics"
-   ]
+   ],
+   "equation": "H_\\phi\\cdot2\\pi \\rho=I\\ \\Rightarrow\\ \\mathbf{H}=\\hat{\\boldsymbol{\\phi}}\\frac{I}{2\\pi \\rho}",
+   "figure": "amperian"
   },
   {
    "term": "Right-hand rule",
@@ -60,7 +70,9 @@
    "widget": "biot",
    "topics": [
     "magnetostatics"
-   ]
+   ],
+   "equation": "\\hat{\\mathbf{x}}\\times\\hat{\\mathbf{y}}=\\hat{\\mathbf{z}},\\quad\\hat{\\mathbf{y}}\\times\\hat{\\mathbf{z}}=\\hat{\\mathbf{x}},\\quad\\hat{\\mathbf{z}}\\times\\hat{\\mathbf{x}}=\\hat{\\mathbf{y}}",
+   "figure": "amperian"
   },
   {
    "term": "Magnetic flux",
@@ -70,7 +82,9 @@
    "widget": null,
    "topics": [
     "magnetostatics"
-   ]
+   ],
+   "equation": "\\Phi=\\int_S\\mathbf{B}\\cdot d\\mathbf{s}\\ [\\mathrm{Wb}],\\qquad\\oint_S\\mathbf{B}\\cdot d\\mathbf{s}=0",
+   "figure": "bflux"
   },
   {
    "term": "Magnetic dipole",
@@ -80,7 +94,9 @@
    "widget": "biot",
    "topics": [
     "magnetostatics"
-   ]
+   ],
+   "equation": "\\mathbf{m}=\\hat{\\mathbf{n}}IA,\\qquad\\mathbf{H}=\\frac{m}{4\\pi R^3}\\left(\\hat{\\mathbf{R}}\\,2\\cos\\theta+\\hat{\\boldsymbol{\\theta}}\\sin\\theta\\right)",
+   "figure": "loop"
   },
   {
    "term": "Solenoid",
@@ -90,17 +106,21 @@
    "widget": "biot",
    "topics": [
     "magnetostatics"
-   ]
+   ],
+   "equation": "\\mathbf{H}=\\hat{\\mathbf{z}}\\,nI=\\hat{\\mathbf{z}}\\frac{NI}{\\ell},\\qquad L=\\mu n^2\\ell A",
+   "figure": "solenoid"
   },
   {
    "term": "Toroid",
    "symbol": "",
    "units": "",
-   "definition": "A solenoid bent into a ring. $H=\\dfrac{NI}{2\\pi r}$ inside the windings and zero outside.",
+   "definition": "A solenoid bent into a ring. $H=\\dfrac{NI}{2\\pi \\rho}$ inside the windings and zero outside.",
    "widget": "ampere",
    "topics": [
     "magnetostatics"
-   ]
+   ],
+   "equation": "\\mathbf{H}=\\hat{\\boldsymbol{\\phi}}\\frac{NI}{2\\pi \\rho}\\ \\ (a<\\rho<b),\\qquad\\mathbf{H}=0\\ \\text{outside}",
+   "figure": "toroid"
   },
   {
    "term": "Inductance",
@@ -110,7 +130,8 @@
    "widget": null,
    "topics": [
     "magnetostatics"
-   ]
+   ],
+   "equation": "L=\\frac{\\Lambda}{I}=\\frac{N\\Phi}{I}\\quad[\\mathrm{H}]"
   },
   {
    "term": "Mutual inductance",
@@ -120,7 +141,8 @@
    "widget": null,
    "topics": [
     "magnetostatics"
-   ]
+   ],
+   "equation": "M_{12}=\\frac{N_2\\Phi_{12}}{I_1}=M_{21}"
   },
   {
    "term": "Magnetic energy",
@@ -130,7 +152,8 @@
    "widget": null,
    "topics": [
     "magnetostatics"
-   ]
+   ],
+   "equation": "W_m=\\frac12\\int_V\\mu H^2\\,dv=\\frac12LI^2"
   },
   {
    "term": "Ferromagnetic material",
@@ -140,7 +163,8 @@
    "widget": "mboundary",
    "topics": [
     "magnetostatics"
-   ]
+   ],
+   "equation": "\\mathbf{B}=\\mu_0(\\mathbf{H}+\\mathbf{M}),\\qquad\\mu_r\\gg1"
   },
   {
    "term": "Magnetic boundary conditions",
@@ -150,7 +174,8 @@
    "widget": "mboundary",
    "topics": [
     "magnetostatics"
-   ]
+   ],
+   "equation": "B_{1n}=B_{2n},\\qquad\\hat{\\mathbf{n}}_2\\times(\\mathbf{H}_1-\\mathbf{H}_2)=\\mathbf{J}_s"
   },
   {
    "term": "Magnetic vector potential",
@@ -160,7 +185,8 @@
    "widget": null,
    "topics": [
     "magnetostatics"
-   ]
+   ],
+   "equation": "\\mathbf{B}=\\nabla\\times\\mathbf{A},\\qquad\\mathbf{A}=\\frac{\\mu}{4\\pi}\\int_V\\frac{\\mathbf{J}}{R'}\\,dv'"
   }
  ]
 }

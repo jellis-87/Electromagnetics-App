@@ -1,6 +1,6 @@
 {
  "unit": "Time-varying fields",
- "format": "Text with inline TeX in $...$ and display TeX in $$...$$. Glossary symbol and units fields are TeX without delimiters.",
+ "format": "Text with inline TeX in $...$ and display TeX in $$...$$. Glossary symbol, units and equation fields are TeX without delimiters; figure names a diagram in tools/glossary_figs.py.",
  "terms": [
   {
    "term": "Faraday's law",
@@ -10,7 +10,9 @@
    "widget": "faraday",
    "topics": [
     "time-varying"
-   ]
+   ],
+   "equation": "V_{\\mathrm{emf}}=\\oint_C\\mathbf{E}\\cdot d\\mathbf{l}=-\\frac{d\\Phi}{dt}=-\\frac{d}{dt}\\int_S\\mathbf{B}\\cdot d\\mathbf{s},\\qquad\\nabla\\times\\mathbf{E}=-\\frac{\\partial\\mathbf{B}}{\\partial t}",
+   "figure": "faraday"
   },
   {
    "term": "Electromotive force",
@@ -20,7 +22,9 @@
    "widget": "faraday",
    "topics": [
     "time-varying"
-   ]
+   ],
+   "equation": "V_{\\mathrm{emf}}=\\oint_C\\mathbf{E}\\cdot d\\mathbf{l}=-N\\frac{d\\Phi}{dt}",
+   "figure": "faraday"
   },
   {
    "term": "Lenz's law",
@@ -30,7 +34,9 @@
    "widget": "faraday",
    "topics": [
     "time-varying"
-   ]
+   ],
+   "equation": "V_{\\mathrm{emf}}=-\\frac{d\\Phi}{dt}\\quad(\\text{the minus sign})",
+   "figure": "faraday"
   },
   {
    "term": "Transformer EMF",
@@ -40,7 +46,8 @@
    "widget": "faraday",
    "topics": [
     "time-varying"
-   ]
+   ],
+   "equation": "V_{\\mathrm{emf}}^{\\mathrm{tr}}=-N\\int_S\\frac{\\partial\\mathbf{B}}{\\partial t}\\cdot d\\mathbf{s}"
   },
   {
    "term": "Motional EMF",
@@ -50,7 +57,9 @@
    "widget": "faraday",
    "topics": [
     "time-varying"
-   ]
+   ],
+   "equation": "V_{\\mathrm{emf}}^{m}=\\oint_C(\\mathbf{u}\\times\\mathbf{B})\\cdot d\\mathbf{l}=uB\\ell\\ \\text{(sliding bar)}",
+   "figure": "slidebar"
   },
   {
    "term": "Displacement current",
@@ -60,7 +69,9 @@
    "widget": "dispcur",
    "topics": [
     "time-varying"
-   ]
+   ],
+   "equation": "\\mathbf{J}_d=\\frac{\\partial\\mathbf{D}}{\\partial t},\\qquad I_d=\\int_S\\frac{\\partial\\mathbf{D}}{\\partial t}\\cdot d\\mathbf{s},\\qquad\\nabla\\times\\mathbf{H}=\\mathbf{J}+\\frac{\\partial\\mathbf{D}}{\\partial t}",
+   "figure": "dispcap"
   },
   {
    "term": "Relaxation time",
@@ -70,7 +81,8 @@
    "widget": "dispcur",
    "topics": [
     "time-varying"
-   ]
+   ],
+   "equation": "\\rho_v(t)=\\rho_{v0}e^{-t/\\tau_r},\\qquad\\tau_r=\\frac{\\varepsilon}{\\sigma}"
   },
   {
    "term": "Good conductor",
@@ -80,7 +92,8 @@
    "widget": "dispcur",
    "topics": [
     "time-varying"
-   ]
+   ],
+   "equation": "\\frac{\\sigma}{\\omega\\varepsilon}\\gg1\\ \\ (\\text{say }>100)"
   },
   {
    "term": "Low-loss dielectric",
@@ -90,7 +103,8 @@
    "widget": "dispcur",
    "topics": [
     "time-varying"
-   ]
+   ],
+   "equation": "\\frac{\\sigma}{\\omega\\varepsilon}\\ll1\\ \\ (\\text{say }<0.01)"
   },
   {
    "term": "Loss tangent",
@@ -100,7 +114,8 @@
    "widget": "dispcur",
    "topics": [
     "time-varying"
-   ]
+   ],
+   "equation": "\\tan\\delta=\\frac{|\\mathbf{J}_c|}{|\\mathbf{J}_d|}=\\frac{\\sigma}{\\omega\\varepsilon}=\\frac{\\varepsilon''}{\\varepsilon'}"
   },
   {
    "term": "Maxwell's equations",
@@ -110,7 +125,8 @@
    "widget": null,
    "topics": [
     "time-varying"
-   ]
+   ],
+   "equation": "\\nabla\\cdot\\mathbf{D}=\\rho_v\\qquad\\nabla\\times\\mathbf{E}=-\\frac{\\partial\\mathbf{B}}{\\partial t}\\qquad\\nabla\\cdot\\mathbf{B}=0\\qquad\\nabla\\times\\mathbf{H}=\\mathbf{J}+\\frac{\\partial\\mathbf{D}}{\\partial t}"
   },
   {
    "term": "Quasi-static",
@@ -120,7 +136,8 @@
    "widget": null,
    "topics": [
     "time-varying"
-   ]
+   ],
+   "equation": "\\ell\\ll\\lambda\\quad(\\text{rule of thumb: }\\ell<\\lambda/10)"
   }
  ]
 }

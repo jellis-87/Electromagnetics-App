@@ -1,45 +1,52 @@
-# ECE 343 Electromagnetics Companion
+# Electromagnetics
 
-A phone-first companion app for ECE 343 (Intro to Electromagnetics): interactive visualization widgets, calculators, definitions, flashcards and practice problems, organized by topic. iPhone first, then Android. Standalone and offline.
+A phone-first study app for electromagnetics: interactive visualization widgets, calculators, definitions, flashcards, multiple-choice quizzes and practice problems, organized by topic. iPhone first, then Android. Standalone and offline.
 
 ## What's here
 
 | Path | Contents |
 | --- | --- |
 | `ios/` | The iPhone app (SwiftUI). `project.yml` is the XcodeGen spec; the Xcode project is generated from it. |
-| `web/widgets.html` | Every widget plus the flashcard, practice and glossary viewers in one page. Open it in a browser; it is also published as the Widget Bench preview. |
+| `web/widgets.html` | Every widget plus the flashcard, quiz, practice and glossary viewers in one page. Open it in a browser; it is also published as the Widget Bench preview. |
 | `web/www/` | The same page packaged for the app: `index.html`, `content.json`, and offline copies of MathJax and the fonts in `vendor/`. Generated; do not edit. |
-| `content/` | App content as JSON, shared by the iOS and Android builds. `topics.json` lists the topics; each unit folder holds flashcards, practice problems and glossary terms. |
+| `content/` | App content as JSON, shared by the iOS and Android builds. `topics.json` lists the topics; each unit folder holds flashcards, quiz questions, practice problems and glossary terms. |
 | `tools/` | Scripts that generate the content, compute every numeric answer, and build the web bundle. |
 
 ## Topics
 
-Everything is labeled by topic, not by textbook chapter. Each card, problem and term has a `topics` list; the first entry is its primary topic.
+Everything is labeled by topic, not by textbook chapter. Each card, problem and term has a `topics` list; the first entry is its primary topic. Topics are collected into five units (`groups` in `content/topics.json`). The app's topic picker shows the units, with each unit's topics underneath, and every study tool can be filtered to a whole unit or to one topic.
 
-| Topic | Widgets |
-| --- | --- |
-| Fields and phasors | Phasor rotator, Traveling wave |
-| Transmission lines | Line calculator, Line parameters |
-| Reflection and standing waves | Standing waves, Line calculator |
-| Smith chart | Smith chart (Z, Y, ZY) |
-| Impedance matching | Stub matching, Smith chart |
-| Transients | Bounce diagram |
-| Vector calculus | Coordinate explorer, Divergence and curl |
-| Electrostatics | Point charges, Gauss's law, Dielectric boundary, Capacitor builder |
-| Current and conductors | Conductor and resistance |
-| Magnetostatics | Biot–Savart builder, Ampère's law, Magnetic boundary |
-| Time-varying fields | Faraday and Lenz, Conduction vs displacement |
-| Plane waves | Plane wave in a medium, Skin depth, Traveling wave |
-| Polarization | Polarization ellipse |
-| Reflection at boundaries | Normal incidence, Oblique incidence |
+| Unit | Topic | Widgets |
+| --- | --- | --- |
+| **Math toolkit** | Trigonometry and geometry review | Unit circle, Triangle solver |
+|  | Calculus review | Derivatives and integrals, Partial derivatives |
+|  | Vector calculus | Coordinate explorer, Differential elements, Divergence and curl |
+|  | *Reference* | Math tables |
+| **Waves and transmission lines** | Fields and phasors | Phasor rotator, Traveling wave |
+|  | Transmission lines | Line calculator, Line parameters |
+|  | Reflection and standing waves | Standing waves, Line calculator |
+|  | Smith chart | Smith chart |
+|  | Impedance matching | Stub matching, Smith chart |
+|  | Transients | Bounce diagram |
+|  | *Reference* | Wave and transmission line tables |
+| **Electrostatics and current** | Electrostatics | Point charges, Gauss's law, Dielectric boundary, Capacitor builder |
+|  | Current and conductors | Conductor and resistance |
+|  | *Reference* | Electrostatics and current tables |
+| **Magnetics and induction** | Magnetostatics | Biot–Savart builder, Ampère's law, Magnetic boundary |
+|  | Time-varying fields | Faraday and Lenz, Conduction vs displacement |
+|  | *Reference* | Magnetics and induction tables |
+| **Plane waves** | Plane waves | Plane wave in a medium, Skin depth, Traveling wave |
+|  | Polarization | Polarization ellipse |
+|  | Reflection at boundaries | Normal incidence, Oblique incidence |
+|  | *Reference* | Plane wave tables |
 
 Every topic in the course now has content.
 
-Topics are listed in course order. Content so far: 235 flashcards, 167 glossary terms, 141 practice problems (16 from the course practice sets with worked keys, 125 new).
+Units start with the math toolkit, then follow the course. Content so far: 308 flashcards, 132 quiz questions, 200 glossary terms, 186 practice problems (16 from the course practice sets with worked keys, 170 new).
 
 ## The iPhone app
 
-Native SwiftUI screens handle navigation: Topics, Widgets, Flashcards, Practice and Glossary tabs. Widgets, problem pages, flashcards and the glossary render in a `WKWebView` that loads the bundled `web/www/index.html` with a route in the URL fragment, for example `#smith&embed=1`, `#practice&id=matching-02&embed=1` or `#cards&topic=transients&embed=1`. Embed mode hides the page's own header and tabs. When a page wants to open a widget it posts `{widget: id}` to the `app` message handler and the app pushes that widget.
+Native SwiftUI screens handle navigation: Topics, Widgets, Study (flashcards, quiz and practice problems) and Glossary tabs. Widgets, problem pages, flashcards and the glossary render in a `WKWebView` that loads the bundled `web/www/index.html` with a route in the URL fragment, for example `#smith&embed=1`, `#practice&id=matching-02&embed=1` `#cards&topic=transients&embed=1` or `#quiz&topic=polarization&embed=1`. Embed mode hides the page's own header and tabs. When a page wants to open a widget it posts `{widget: id}` to the `app` message handler and the app pushes that widget.
 
 Building needs a Mac with Xcode 16 or later:
 
@@ -58,7 +65,7 @@ Each CI run also uploads a simulator build, `ECE343-simulator-<commit>`, under t
 
 ## Content format
 
-Text fields hold inline TeX in `$...$` and display TeX in `$$...$$`. Answer `label`/`value` and glossary `symbol`/`units` fields are TeX without delimiters. Pages render math with MathJax 3 (SVG output), loaded from the bundled copy when offline.
+Text fields hold inline TeX in `$...$` and display TeX in `$$...$$`. Answer `label`/`value` and glossary `symbol`/`units`/`equation` fields are TeX without delimiters. Every glossary term has a display `equation`, and many have a `figure`, the name of an SVG diagram. Both live in `tools/glossary_extra.py`, and the diagrams are drawn by `tools/glossary_figs.py`. `build_web.py` puts each diagram used into `figures` in the content bundle. Reference tables (formulas, constants and material values) live in `tools/tables_data.py`; `build_web.py` turns each entry of `TABLES` into a "... tables" widget for its topics, and `tools/check_tables.py` checks the formulas symbolically and numerically. About 100 practice problems also get a setup diagram from `tools/problem_figs.py`, keyed by problem id. Each one shows only the values the problem gives and marks the unknowns with "?". Pages render math with MathJax 3 (SVG output), loaded from the bundled copy when offline.
 
 Each practice problem has `prompt`, `hints`, `steps`, `answers`, `topics`, an optional `note` (used where the course key looks wrong), and `widget`, the id of the widget that explores it.
 
@@ -77,6 +84,9 @@ python3 tools/make_timevarying.py
 python3 tools/make_planewaves.py
 python3 tools/make_polarization.py
 python3 tools/make_boundaries.py
+python3 tools/make_trig.py
+python3 tools/make_calculus.py
+python3 tools/make_quiz.py         # multiple-choice questions for every topic
 python3 tools/build_web.py      # rebuilds web/widgets.html and web/www/
 python3 tools/vendor_web.py     # only when updating MathJax or the fonts (needs npm)
 ```
