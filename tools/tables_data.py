@@ -121,27 +121,67 @@ VEC = {
    ("Spherical", r"dv = R^2\sin\theta\,dR\,d\theta\,d\phi"),
   ]],
  ]],
- "o": ["Gradient, divergence, curl", [
-  ["Gradient", [
-   ("Cartesian", H(r"\nabla V = @x\frac{\partial V}{\partial x} + @y\frac{\partial V}{\partial y} + @z\frac{\partial V}{\partial z}")),
-   ("Cylindrical", H(r"\nabla V = @r\frac{\partial V}{\partial r} + @p\frac{1}{r}\frac{\partial V}{\partial \phi} + @z\frac{\partial V}{\partial z}")),
-   ("Spherical", H(r"\nabla V = @R\frac{\partial V}{\partial R} + @t\frac{1}{R}\frac{\partial V}{\partial \theta} + @p\frac{1}{R\sin\theta}\frac{\partial V}{\partial \phi}")),
+ "ox": ["Cartesian operators", [
+  ["Gradient of a scalar", [
+   ("Gradient", H(r"\nabla V = @x\frac{\partial V}{\partial x} + @y\frac{\partial V}{\partial y} + @z\frac{\partial V}{\partial z}")),
    ("Directional derivative", H(r"\frac{dV}{dl} = \nabla V\cdot\hat{\mathbf{a}}_l")),
   ]],
-  ["Divergence", [
-   ("Cartesian", r"\nabla\cdot\mathbf{A} = \frac{\partial A_x}{\partial x} + \frac{\partial A_y}{\partial y} + \frac{\partial A_z}{\partial z}"),
-   ("Cylindrical", r"\nabla\cdot\mathbf{A} = \frac{1}{r}\frac{\partial (rA_r)}{\partial r} + \frac{1}{r}\frac{\partial A_\phi}{\partial \phi} + \frac{\partial A_z}{\partial z}"),
-   ("Spherical", r"\begin{aligned}\nabla\cdot\mathbf{A} &= \frac{1}{R^2}\frac{\partial (R^2A_R)}{\partial R} + \frac{1}{R\sin\theta}\frac{\partial (A_\theta\sin\theta)}{\partial \theta}\\ &\quad + \frac{1}{R\sin\theta}\frac{\partial A_\phi}{\partial \phi}\end{aligned}"),
+  ["Divergence of a vector", [
+   ("Divergence", r"\nabla\cdot\mathbf{A} = \frac{\partial A_x}{\partial x} + \frac{\partial A_y}{\partial y} + \frac{\partial A_z}{\partial z}"),
   ]],
-  ["Curl", [
-   ("Cartesian", H(r"\begin{aligned}\nabla\times\mathbf{A} &= @x\left(\frac{\partial A_z}{\partial y} - \frac{\partial A_y}{\partial z}\right)\\ &\quad + @y\left(\frac{\partial A_x}{\partial z} - \frac{\partial A_z}{\partial x}\right)\\ &\quad + @z\left(\frac{\partial A_y}{\partial x} - \frac{\partial A_x}{\partial y}\right)\end{aligned}")),
-   ("Cylindrical", H(r"\begin{aligned}\nabla\times\mathbf{A} &= @r\left(\frac{1}{r}\frac{\partial A_z}{\partial \phi} - \frac{\partial A_\phi}{\partial z}\right)\\ &\quad + @p\left(\frac{\partial A_r}{\partial z} - \frac{\partial A_z}{\partial r}\right)\\ &\quad + @z\,\frac{1}{r}\left(\frac{\partial (rA_\phi)}{\partial r} - \frac{\partial A_r}{\partial \phi}\right)\end{aligned}")),
-   ("Spherical", H(r"\begin{aligned}\nabla\times\mathbf{A} &= @R\,\frac{1}{R\sin\theta}\left(\frac{\partial (A_\phi\sin\theta)}{\partial \theta} - \frac{\partial A_\theta}{\partial \phi}\right)\\ &\quad + @t\,\frac{1}{R}\left(\frac{1}{\sin\theta}\frac{\partial A_R}{\partial \phi} - \frac{\partial (RA_\phi)}{\partial R}\right)\\ &\quad + @p\,\frac{1}{R}\left(\frac{\partial (RA_\theta)}{\partial R} - \frac{\partial A_R}{\partial \theta}\right)\end{aligned}")),
+  ["Curl of a vector", [
+   ("Curl", H(r"\begin{aligned}\nabla\times\mathbf{A} &= @x\left(\frac{\partial A_z}{\partial y} - \frac{\partial A_y}{\partial z}\right)\\ &\quad + @y\left(\frac{\partial A_x}{\partial z} - \frac{\partial A_z}{\partial x}\right)\\ &\quad + @z\left(\frac{\partial A_y}{\partial x} - \frac{\partial A_x}{\partial y}\right)\end{aligned}")),
   ]],
-  ["Laplacian", [
-   ("Cartesian", r"\nabla^2 V = \frac{\partial^2 V}{\partial x^2} + \frac{\partial^2 V}{\partial y^2} + \frac{\partial^2 V}{\partial z^2}"),
-   ("Cylindrical", r"\nabla^2 V = \frac{1}{r}\frac{\partial}{\partial r}\left(r\frac{\partial V}{\partial r}\right) + \frac{1}{r^2}\frac{\partial^2 V}{\partial \phi^2} + \frac{\partial^2 V}{\partial z^2}"),
-   ("Spherical", r"\begin{aligned}\nabla^2 V &= \frac{1}{R^2}\frac{\partial}{\partial R}\left(R^2\frac{\partial V}{\partial R}\right) \\ &\quad + \frac{1}{R^2\sin\theta}\frac{\partial}{\partial \theta}\left(\sin\theta\frac{\partial V}{\partial \theta}\right)\\ &\quad + \frac{1}{R^2\sin^2\theta}\frac{\partial^2 V}{\partial \phi^2}\end{aligned}"),
+  ["Laplacian of a scalar", [
+   ("Laplacian", r"\nabla^2 V = \frac{\partial^2 V}{\partial x^2} + \frac{\partial^2 V}{\partial y^2} + \frac{\partial^2 V}{\partial z^2}"),
+  ]],
+  ["Laplacian of a vector", [
+   ("Vector Laplacian", H(r"\nabla^2\mathbf{A} = @x\,\nabla^2 A_x + @y\,\nabla^2 A_y + @z\,\nabla^2 A_z")),
+   ("Any system", H(r"\nabla^2\mathbf{A} = \nabla(\nabla\cdot\mathbf{A}) - \nabla\times(\nabla\times\mathbf{A})")),
+  ]],
+ ]],
+ "oy": ["Cylindrical operators", [
+  ["Gradient of a scalar", [
+   ("Gradient", H(r"\nabla V = @r\frac{\partial V}{\partial r} + @p\frac{1}{r}\frac{\partial V}{\partial \phi} + @z\frac{\partial V}{\partial z}")),
+   ("Directional derivative", H(r"\frac{dV}{dl} = \nabla V\cdot\hat{\mathbf{a}}_l")),
+  ]],
+  ["Divergence of a vector", [
+   ("Divergence", r"\nabla\cdot\mathbf{A} = \frac{1}{r}\frac{\partial (rA_r)}{\partial r} + \frac{1}{r}\frac{\partial A_\phi}{\partial \phi} + \frac{\partial A_z}{\partial z}"),
+  ]],
+  ["Curl of a vector", [
+   ("Curl", H(r"\begin{aligned}\nabla\times\mathbf{A} &= @r\left(\frac{1}{r}\frac{\partial A_z}{\partial \phi} - \frac{\partial A_\phi}{\partial z}\right)\\ &\quad + @p\left(\frac{\partial A_r}{\partial z} - \frac{\partial A_z}{\partial r}\right)\\ &\quad + @z\,\frac{1}{r}\left(\frac{\partial (rA_\phi)}{\partial r} - \frac{\partial A_r}{\partial \phi}\right)\end{aligned}")),
+  ]],
+  ["Laplacian of a scalar", [
+   ("Laplacian", r"\nabla^2 V = \frac{1}{r}\frac{\partial}{\partial r}\left(r\frac{\partial V}{\partial r}\right) + \frac{1}{r^2}\frac{\partial^2 V}{\partial \phi^2} + \frac{\partial^2 V}{\partial z^2}"),
+  ]],
+  ["Laplacian of a vector", [
+   ("r̂ part", r"(\nabla^2\mathbf{A})_r = \nabla^2 A_r - \frac{A_r}{r^2} - \frac{2}{r^2}\frac{\partial A_\phi}{\partial \phi}"),
+   ("φ̂ part", r"(\nabla^2\mathbf{A})_\phi = \nabla^2 A_\phi - \frac{A_\phi}{r^2} + \frac{2}{r^2}\frac{\partial A_r}{\partial \phi}"),
+   ("ẑ part", r"(\nabla^2\mathbf{A})_z = \nabla^2 A_z"),
+   ("Components", r"\text{each }\nabla^2 A_i\text{ on the right is a scalar Laplacian}"),
+   ("Any system", H(r"\nabla^2\mathbf{A} = \nabla(\nabla\cdot\mathbf{A}) - \nabla\times(\nabla\times\mathbf{A})")),
+  ]],
+ ]],
+ "oz": ["Spherical operators", [
+  ["Gradient of a scalar", [
+   ("Gradient", H(r"\nabla V = @R\frac{\partial V}{\partial R} + @t\frac{1}{R}\frac{\partial V}{\partial \theta} + @p\frac{1}{R\sin\theta}\frac{\partial V}{\partial \phi}")),
+   ("Directional derivative", H(r"\frac{dV}{dl} = \nabla V\cdot\hat{\mathbf{a}}_l")),
+  ]],
+  ["Divergence of a vector", [
+   ("Divergence", r"\begin{aligned}\nabla\cdot\mathbf{A} &= \frac{1}{R^2}\frac{\partial (R^2A_R)}{\partial R} + \frac{1}{R\sin\theta}\frac{\partial (A_\theta\sin\theta)}{\partial \theta}\\ &\quad + \frac{1}{R\sin\theta}\frac{\partial A_\phi}{\partial \phi}\end{aligned}"),
+  ]],
+  ["Curl of a vector", [
+   ("Curl", H(r"\begin{aligned}\nabla\times\mathbf{A} &= @R\,\frac{1}{R\sin\theta}\left(\frac{\partial (A_\phi\sin\theta)}{\partial \theta} - \frac{\partial A_\theta}{\partial \phi}\right)\\ &\quad + @t\,\frac{1}{R}\left(\frac{1}{\sin\theta}\frac{\partial A_R}{\partial \phi} - \frac{\partial (RA_\phi)}{\partial R}\right)\\ &\quad + @p\,\frac{1}{R}\left(\frac{\partial (RA_\theta)}{\partial R} - \frac{\partial A_R}{\partial \theta}\right)\end{aligned}")),
+  ]],
+  ["Laplacian of a scalar", [
+   ("Laplacian", r"\begin{aligned}\nabla^2 V &= \frac{1}{R^2}\frac{\partial}{\partial R}\left(R^2\frac{\partial V}{\partial R}\right) \\ &\quad + \frac{1}{R^2\sin\theta}\frac{\partial}{\partial \theta}\left(\sin\theta\frac{\partial V}{\partial \theta}\right)\\ &\quad + \frac{1}{R^2\sin^2\theta}\frac{\partial^2 V}{\partial \phi^2}\end{aligned}"),
+  ]],
+  ["Laplacian of a vector", [
+   ("R̂ part", r"\begin{aligned}(\nabla^2\mathbf{A})_R &= \nabla^2 A_R - \frac{2A_R}{R^2} - \frac{2}{R^2\sin\theta}\frac{\partial (A_\theta\sin\theta)}{\partial \theta}\\ &\quad - \frac{2}{R^2\sin\theta}\frac{\partial A_\phi}{\partial \phi}\end{aligned}"),
+   ("θ̂ part", r"\begin{aligned}(\nabla^2\mathbf{A})_\theta &= \nabla^2 A_\theta - \frac{A_\theta}{R^2\sin^2\theta} + \frac{2}{R^2}\frac{\partial A_R}{\partial \theta}\\ &\quad - \frac{2\cos\theta}{R^2\sin^2\theta}\frac{\partial A_\phi}{\partial \phi}\end{aligned}"),
+   ("φ̂ part", r"\begin{aligned}(\nabla^2\mathbf{A})_\phi &= \nabla^2 A_\phi - \frac{A_\phi}{R^2\sin^2\theta} + \frac{2}{R^2\sin\theta}\frac{\partial A_R}{\partial \phi}\\ &\quad + \frac{2\cos\theta}{R^2\sin^2\theta}\frac{\partial A_\theta}{\partial \phi}\end{aligned}"),
+   ("Components", r"\text{each }\nabla^2 A_i\text{ on the right is a scalar Laplacian}"),
+   ("Any system", H(r"\nabla^2\mathbf{A} = \nabla(\nabla\cdot\mathbf{A}) - \nabla\times(\nabla\times\mathbf{A})")),
   ]],
  ]],
  "a": ["Vector algebra and theorems", [

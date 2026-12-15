@@ -192,4 +192,31 @@ for _ in range(10):
     rot = (ex[:-1]*ey[1:] - ey[:-1]*ex[1:]).mean()   # >0: counterclockwise seen from +z
     # left hand, thumb along +z: fingers curl clockwise seen from +z, so left-handed means rot < 0
     if abs(math.sin(dl)) > 0.05: check((rot < 0) == (math.sin(dl) > 0), "handedness")
+
+# Vector Laplacian components match grad(div A) - curl(curl A) built from the table's own operators.
+def _vector_laplacian():
+    import sympy as sp
+    from sympy import symbols, Function, diff, simplify, expand, sin, cos
+    r,ph,z,R,th=symbols('r phi z R theta',positive=True)
+    # cylindrical
+    Ar,Ap,Az=[Function(n)(r,ph,z) for n in ('Ar','Ap','Az')]
+    grad=lambda V:[diff(V,r),diff(V,ph)/r,diff(V,z)]
+    div=lambda A:diff(r*A[0],r)/r+diff(A[1],ph)/r+diff(A[2],z)
+    curl=lambda A:[diff(A[2],ph)/r-diff(A[1],z),diff(A[0],z)-diff(A[2],r),(diff(r*A[1],r)-diff(A[0],ph))/r]
+    lap=lambda V:diff(r*diff(V,r),r)/r+diff(V,ph,2)/r**2+diff(V,z,2)
+    A=[Ar,Ap,Az];g=grad(div(A));c=curl(curl(A));ref=[g[i]-c[i] for i in range(3)]
+    mine=[lap(Ar)-Ar/r**2-2/r**2*diff(Ap,ph),lap(Ap)-Ap/r**2+2/r**2*diff(Ar,ph),lap(Az)]
+    [check(simplify(expand(ref[i]-mine[i]))==0, "cyl vector Laplacian") for i in range(3)]
+    AR,At,Ap=[Function(n)(R,th,ph) for n in ('AR','At','Ap')]
+    s=sin(th)
+    grad=lambda V:[diff(V,R),diff(V,th)/R,diff(V,ph)/(R*s)]
+    div=lambda A:diff(R**2*A[0],R)/R**2+diff(A[1]*s,th)/(R*s)+diff(A[2],ph)/(R*s)
+    curl=lambda A:[(diff(A[2]*s,th)-diff(A[1],ph))/(R*s),(diff(A[0],ph)/s-diff(R*A[2],R))/R,(diff(R*A[1],R)-diff(A[0],th))/R]
+    lap=lambda V:diff(R**2*diff(V,R),R)/R**2+diff(s*diff(V,th),th)/(R**2*s)+diff(V,ph,2)/(R**2*s**2)
+    A=[AR,At,Ap];g=grad(div(A));c=curl(curl(A));ref=[g[i]-c[i] for i in range(3)]
+    mine=[lap(AR)-2*AR/R**2-2/(R**2*s)*diff(At*s,th)-2/(R**2*s)*diff(Ap,ph),
+          lap(At)-At/(R**2*s**2)+2/R**2*diff(AR,th)-2*cos(th)/(R**2*s**2)*diff(Ap,ph),
+          lap(Ap)-Ap/(R**2*s**2)+2/(R**2*s)*diff(AR,ph)+2*cos(th)/(R**2*s**2)*diff(At,ph)]
+    [check(simplify(expand(ref[i]-mine[i]))==0, "sph vector Laplacian") for i in range(3)]
+_vector_laplacian()
 print("all", ok, "checks passed")
